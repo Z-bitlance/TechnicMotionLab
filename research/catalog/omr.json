@@ -1,0 +1,634 @@
+[
+  {
+    "id": "8094-1",
+    "cn": "机械臂",
+    "eng": "TECHNIC Control Centre",
+    "variant": "Robotic Arm",
+    "year": 1990,
+    "author": "Takeshi Takahashi [RainbowDolphin]",
+    "url": "https://library.ldraw.org/omr/sets/1689",
+    "source": "https://library.ldraw.org/media/omr_models/1859/8094-1_Robotic-Arm.mpd",
+    "motors": {
+      "9V": 2
+    },
+    "parts": {
+      "2838c01": 2
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "8094-1",
+    "cn": "平面绘图仪",
+    "eng": "TECHNIC Control Centre",
+    "variant": "Plotter",
+    "year": 1990,
+    "author": "Takeshi Takahashi [RainbowDolphin]",
+    "url": "https://library.ldraw.org/omr/sets/1689",
+    "source": "https://library.ldraw.org/media/omr_models/1860/8094-1_Plotter.mpd",
+    "motors": {
+      "9V": 2
+    },
+    "parts": {
+      "2838c01": 2
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "8094-1",
+    "cn": "移动绘图仪",
+    "eng": "TECHNIC Control Centre",
+    "variant": "Robot Plotter",
+    "year": 1990,
+    "author": "Takeshi Takahashi [RainbowDolphin]",
+    "url": "https://library.ldraw.org/omr/sets/1689",
+    "source": "https://library.ldraw.org/media/omr_models/1861/8094-1_Robot-Plotter.mpd",
+    "motors": {
+      "9V": 2
+    },
+    "parts": {
+      "2838c01": 2
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "8094-1",
+    "cn": "移动起重机",
+    "eng": "TECHNIC Control Centre",
+    "variant": "Mobile Crane",
+    "year": 1990,
+    "author": "Takeshi Takahashi [RainbowDolphin]",
+    "url": "https://library.ldraw.org/omr/sets/1689",
+    "source": "https://library.ldraw.org/media/omr_models/1862/8094-1_Mobile-Crane.mpd",
+    "motors": {
+      "9V": 2
+    },
+    "parts": {
+      "2838c01": 2
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "8110-1",
+    "cn": "乌尼莫克卡车",
+    "eng": "Mercedes-Benz Unimog U400",
+    "variant": "",
+    "year": 2011,
+    "author": "Tomas Kralicek [RabbiT_CZ]",
+    "url": "https://library.ldraw.org/omr/sets/1097",
+    "source": "https://library.ldraw.org/media/omr_models/1464/8110-1.mpd",
+    "motors": {
+      "PF M": 1
+    },
+    "parts": {
+      "58120": 1
+    },
+    "repeated": 1,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "8258-1",
+    "cn": "伸缩臂吊车",
+    "eng": "Crane Truck",
+    "variant": "",
+    "year": 2009,
+    "author": "Max Martin Richter [MMR1988]",
+    "url": "https://library.ldraw.org/omr/sets/847",
+    "source": "https://library.ldraw.org/media/omr_models/964/8258-1.mpd",
+    "motors": {
+      "PF XL": 1
+    },
+    "parts": {
+      "58121": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "8275-1",
+    "cn": "遥控推土机",
+    "eng": "Motorized Bulldozer",
+    "variant": "",
+    "year": 2007,
+    "author": "Max Martin Richter [MMR1988]",
+    "url": "https://library.ldraw.org/omr/sets/851",
+    "source": "https://library.ldraw.org/media/omr_models/971/8275-1.mpd",
+    "motors": {
+      "PF XL": 2,
+      "PF M": 2
+    },
+    "parts": {
+      "58121": 2,
+      "58120": 2
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "9397-1",
+    "cn": "扫雪车",
+    "eng": "Logging Truck",
+    "variant": "Snowplow",
+    "year": 2012,
+    "author": "Oh-Seong KWON [widetent]",
+    "url": "https://library.ldraw.org/omr/sets/863",
+    "source": "https://library.ldraw.org/media/omr_models/994/9397-1_Snowplow.mpd",
+    "motors": {
+      "PF M": 1
+    },
+    "parts": {
+      "58120": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "41999-1",
+    "cn": "四驱越野车",
+    "eng": "4 x 4 Crawler Exclusive Edition",
+    "variant": "",
+    "year": 2013,
+    "author": "Orion Pobursky [OrionP]",
+    "url": "https://library.ldraw.org/omr/sets/1190",
+    "source": "https://library.ldraw.org/media/omr_models/1474/41999-1.mpd",
+    "motors": {
+      "PF Servo": 1,
+      "PF L": 2,
+      "PF M": 1
+    },
+    "parts": {
+      "99498": 1,
+      "99499": 2,
+      "58120": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 4,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "42042-1",
+    "cn": "履带起重机",
+    "eng": "Crawler Crane",
+    "variant": "",
+    "year": 2015,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/52",
+    "source": "https://library.ldraw.org/media/omr_models/55/42042-1.mpd",
+    "motors": {
+      "PF L": 1
+    },
+    "parts": {
+      "99499": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "42042-1",
+    "cn": "塔式起重机",
+    "eng": "Crawler Crane",
+    "variant": "Tower Crane",
+    "year": 2015,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/52",
+    "source": "https://library.ldraw.org/media/omr_models/56/42042-1_Tower-Crane.mpd",
+    "motors": {
+      "PF L": 1
+    },
+    "parts": {
+      "99499": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "42043-1",
+    "cn": "阿洛克斯工程车",
+    "eng": "Mercedes-Benz Arocs 3245",
+    "variant": "",
+    "year": 2015,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/53",
+    "source": "https://library.ldraw.org/media/omr_models/57/42043-1.mpd",
+    "motors": {
+      "PF L": 1
+    },
+    "parts": {
+      "99499": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "42043-1",
+    "cn": "平板拖车",
+    "eng": "Mercedes-Benz Arocs 3245",
+    "variant": "Flatbed Trailer",
+    "year": 2015,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/53",
+    "source": "https://library.ldraw.org/media/omr_models/58/42043-1_Flatbed-Trailer.mpd",
+    "motors": {
+      "PF L": 1
+    },
+    "parts": {
+      "99499": 1
+    },
+    "repeated": 1,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "42052-1",
+    "cn": "共轴直升机",
+    "eng": "Heavy Lift Helicopter",
+    "variant": "",
+    "year": 2016,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/107",
+    "source": "https://library.ldraw.org/media/omr_models/121/42052-1.mpd",
+    "motors": {
+      "PF M": 1
+    },
+    "parts": {
+      "58120": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "42054-1",
+    "cn": "拖拉机与木材抓斗",
+    "eng": "CLAAS XERION 5000 TRAC VC",
+    "variant": "",
+    "year": 2016,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/300",
+    "source": "https://library.ldraw.org/media/omr_models/328/42054-1.mpd",
+    "motors": {
+      "PF M": 1
+    },
+    "parts": {
+      "58120": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": true
+  },
+  {
+    "id": "42055-1",
+    "cn": "斗轮挖掘机",
+    "eng": "Bucket Wheel Excavator",
+    "variant": "",
+    "year": 2016,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/302",
+    "source": "https://library.ldraw.org/media/omr_models/330/42055-1.mpd",
+    "motors": {
+      "PF XL": 1
+    },
+    "parts": {
+      "58121": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": true
+  },
+  {
+    "id": "42065-1",
+    "cn": "履带赛车",
+    "eng": "RC Tracked Racer",
+    "variant": "",
+    "year": 2017,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/349",
+    "source": "https://library.ldraw.org/media/omr_models/384/42065-1.mpd",
+    "motors": {
+      "PF M": 2
+    },
+    "parts": {
+      "58120": 2
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": true
+  },
+  {
+    "id": "42066-1",
+    "cn": "喷气竞速机",
+    "eng": "Air Race Jet",
+    "variant": "",
+    "year": 2017,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/350",
+    "source": "https://library.ldraw.org/media/omr_models/385/42066-1.mpd",
+    "motors": {
+      "PF M": 1
+    },
+    "parts": {
+      "58120": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": true
+  },
+  {
+    "id": "42070-1",
+    "cn": "六轮越野救援车",
+    "eng": "6x6 All Terrain Tow Truck",
+    "variant": "",
+    "year": 2017,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/515",
+    "source": "https://library.ldraw.org/media/omr_models/555/42070-1.mpd",
+    "motors": {
+      "PF M": 1,
+      "PF XL": 1
+    },
+    "parts": {
+      "58120": 1,
+      "58121": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": true
+  },
+  {
+    "id": "42080-1",
+    "cn": "森林采伐机",
+    "eng": "Forest Machine",
+    "variant": "",
+    "year": 2018,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/548",
+    "source": "https://library.ldraw.org/media/omr_models/599/42080-1.mpd",
+    "motors": {
+      "PF L": 1
+    },
+    "parts": {
+      "99499": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": true
+  },
+  {
+    "id": "42082-1",
+    "cn": "越野起重机",
+    "eng": "Rough Terrain Crane",
+    "variant": "",
+    "year": 2018,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/550",
+    "source": "https://library.ldraw.org/media/omr_models/601/42082-1.mpd",
+    "motors": {
+      "PF L": 1
+    },
+    "parts": {
+      "99499": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": true
+  },
+  {
+    "id": "42095-1",
+    "cn": "遥控特技履带车",
+    "eng": "Remote-Controlled Stunt Racer",
+    "variant": "",
+    "year": 2019,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/929",
+    "source": "https://library.ldraw.org/media/omr_models/1088/42095-1.mpd",
+    "motors": {
+      "PF L": 2
+    },
+    "parts": {
+      "99499": 2
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "42099-1",
+    "cn": "四驱极限越野车",
+    "eng": "4x4 X-treme Off-Roader",
+    "variant": "",
+    "year": 2019,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/1003",
+    "source": "https://library.ldraw.org/media/omr_models/1197/42099-1.mpd",
+    "motors": {
+      "C+ XL": 2,
+      "C+ L": 1
+    },
+    "parts": {
+      "22172": 2,
+      "22169": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "42100-1",
+    "cn": "利勃海尔矿用挖掘机",
+    "eng": "Liebherr R 9800 Excavator",
+    "variant": "",
+    "year": 2019,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/1038",
+    "source": "https://library.ldraw.org/media/omr_models/1238/42100-1.mpd",
+    "motors": {
+      "C+ XL": 3,
+      "C+ L": 4
+    },
+    "parts": {
+      "22172": 3,
+      "22169": 4
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": true
+  },
+  {
+    "id": "42109-1",
+    "cn": "遥控拉力赛车",
+    "eng": "App-Controlled Top Gear Rally Car",
+    "variant": "",
+    "year": 2020,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/1167",
+    "source": "https://library.ldraw.org/media/omr_models/1444/42109-1.mpd",
+    "motors": {
+      "C+ XL": 1,
+      "C+ L": 1
+    },
+    "parts": {
+      "22172": 1,
+      "22169": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "42113-1",
+    "cn": "倾转旋翼机",
+    "eng": "Bell Boeing V-22 Osprey",
+    "variant": "",
+    "year": 2020,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/1224",
+    "source": "https://library.ldraw.org/media/omr_models/1527/42113-1.mpd",
+    "motors": {
+      "C+ L": 1
+    },
+    "parts": {
+      "22169": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "42114-1",
+    "cn": "沃尔沃铰接式卡车",
+    "eng": "6x6 Volvo Articulated Hauler",
+    "variant": "",
+    "year": 2020,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/1225",
+    "source": "https://library.ldraw.org/media/omr_models/1528/42114-1.mpd",
+    "motors": {
+      "C+ XL": 1,
+      "C+ L": 1,
+      "PU L angular": 1
+    },
+    "parts": {
+      "22172": 1,
+      "22169": 1,
+      "69730": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": true
+  },
+  {
+    "id": "42124-1",
+    "cn": "遥控越野车",
+    "eng": "Off-Road Buggy",
+    "variant": "",
+    "year": 2021,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/1364",
+    "source": "https://library.ldraw.org/media/omr_models/1679/42124-1.mpd",
+    "motors": {
+      "C+ L": 2
+    },
+    "parts": {
+      "22169": 2
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": true
+  },
+  {
+    "id": "42129-1",
+    "cn": "四驱越野卡车",
+    "eng": "4x4 Mercedes-Benz Zetros Trial Truck",
+    "variant": "",
+    "year": 2021,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/1436",
+    "source": "https://library.ldraw.org/media/omr_models/1780/42129-1.mpd",
+    "motors": {
+      "C+ L": 3
+    },
+    "parts": {
+      "22169": 3
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": true
+  },
+  {
+    "id": "42131-1",
+    "cn": "履带推土机",
+    "eng": "Cat D11 Bulldozer",
+    "variant": "",
+    "year": 2021,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/1437",
+    "source": "https://library.ldraw.org/media/omr_models/1781/42131-1.mpd",
+    "motors": {
+      "PU L angular": 2,
+      "C+ L": 2
+    },
+    "parts": {
+      "69730": 2,
+      "22169": 2
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": true
+  },
+  {
+    "id": "31313-1",
+    "cn": "蝎式机器人",
+    "eng": "Mindstorms EV3",
+    "variant": "Spike3r",
+    "year": 2013,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/1018",
+    "source": "https://library.ldraw.org/media/omr_models/1215/31313-1_Spike3r.mpd",
+    "motors": {
+      "EV3 L": 1,
+      "EV3 M": 1
+    },
+    "parts": {
+      "95658": 1,
+      "99455": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  },
+  {
+    "id": "31313-1",
+    "cn": "履带机器人",
+    "eng": "Mindstorms EV3",
+    "variant": "Track3r",
+    "year": 2013,
+    "author": "Philippe Hurbain [Philo]",
+    "url": "https://library.ldraw.org/omr/sets/1018",
+    "source": "https://library.ldraw.org/media/omr_models/1216/31313-1_Track3r.mpd",
+    "motors": {
+      "EV3 L": 2,
+      "EV3 M": 1
+    },
+    "parts": {
+      "95658": 2,
+      "99455": 1
+    },
+    "repeated": 0,
+    "path_cap_count": 0,
+    "noncommercial_metadata": false
+  }
+]

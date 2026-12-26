@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数据格式与下载 · 运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#guide">← 返回工坊</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　23</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html" aria-current="page">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　23</div>
+<h1>数据格式与下载</h1>
+<ul class="notetoc"><li><a href="#s0">逐帧记录</a></li><li><a href="#s1">控制输入</a></li><li><a href="#s2">数据汇总</a></li></ul><p><a href="../index.html#compare">对比页</a>能直接读取每段试跑附带的驾驶 CSV。选两份记录后可切换指标、拖动游标、查看两组差值。文件只在当前标签页内存里处理。</p>
+<h2 id="s0">逐帧记录</h2><p>先下载 <a download href="../trials/11.csv">P11 四路联动</a> 和 <a download href="../trials/13.csv">P13 调速上坡</a>，再打开对比页点「载入驾驶 CSV」。每行是一帧对应的仿真采样点。起点和回放倍率可能不同，以时间列对齐。</p>
+<div class="tableScroll"><table><thead><tr><th>字段</th><th>含义</th><th>单位</th></tr></thead><tbody>
+<tr><td>frame / seconds</td><td>画面帧号和仿真时刻</td><td>帧 / s</td></tr>
+<tr><td>model / mode / terrain</td><td>机组、控制器和场地</td><td>代号</td></tr>
+<tr><td>x_m / y_m / path_m</td><td>前向坐标、左向坐标和累计路程</td><td>m</td></tr>
+<tr><td>bus_V / pack_A / Wh</td><td>母线电压、电池电流和消耗电量</td><td>V / A / Wh</td></tr>
+<tr><td>port_A … port_D</td><td>四路遥控输入，带正负方向</td><td>归一化</td></tr>
+<tr><td>1_rpm / 1_Nm / 1_W</td><td>第一台电机的轴速、扭矩和功率</td><td>rpm / N·m / W</td></tr>
+<tr><td>signal / value / unit</td><td>各机组特有指标、读数和单位</td><td>见 unit</td></tr></tbody></table></div>
+<p>建议从样例中保留完整表头、机组编号的前导零和 UTF-8 编码。每个文件只写一台机组，时间严格递增，所有数值列填写有限数字。零件索引、工况汇总和电机测点模板的格式不同，无法作为驾驶记录载入。</p>
+<h2 id="s1">控制输入</h2><p><a download href="../trials/11.json">P11 输入文件</a>使用 <code>TL-DRIVE/1</code>。<code>key</code> 是机组，<code>hz</code> 是固定求解频率，<code>configs</code> 记录电源、地形、载荷和接线，<code>inputs</code> 保存步数、通道指令、连接状态和配置序号。<a href="../index.html#grade">坡中起步</a>的单格指令包含 180 步，即 0.75 秒。JSON 用于桌面仿真，网页回放读取已计算的结果。</p>
+<h2 id="s2">数据汇总</h2>
+<ul><li><a download href="../parts.csv">零件网格索引</a>　·　<a href="../models.json">机组与来源</a>　·　<a href="../research/catalog/omr.json">静态装配索引</a></li>
+<li><a download href="../physics/calibration.csv">电机标定</a>　·　<a download href="../physics/comparison.csv">跨来源对照</a>　·　<a href="benchfit.html">测点模板</a></li>
+<li><a download href="../physics/benchmark.csv">255 组工况</a>　·　<a download href="../physics/grade.csv">504 组坡道数据</a>　·　<a href="../footing.json">步态间隙</a></li></ul><footer class="spaced"><a href="intake.html">‹　如何读装配文件</a><span></span></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

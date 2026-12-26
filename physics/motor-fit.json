@@ -1,0 +1,82 @@
+{
+  "templates": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "07",
+    "08",
+    "09",
+    "11",
+    "12"
+  ],
+  "demo_note": "Synthetic 42065 M pair, 1.05 and 0.95 speed gain. No physical test.",
+  "electrical_corners": [
+    {
+      "trim": [
+        0.75,
+        0.65,
+        0.65
+      ],
+      "stress_cases": 16896,
+      "max_iterations": 14,
+      "mean_iterations": 3.6075994318181817,
+      "worst_error_V": 1.9287160624159583e-06
+    },
+    {
+      "trim": [
+        1.25,
+        1.45,
+        1.5
+      ],
+      "stress_cases": 16896,
+      "max_iterations": 24,
+      "mean_iterations": 4.692945075757576,
+      "worst_error_V": 1.952514007363959e-06
+    },
+    {
+      "trim": [
+        0.75,
+        0.65,
+        1.5
+      ],
+      "stress_cases": 16896,
+      "max_iterations": 24,
+      "mean_iterations": 4.591145833333333,
+      "worst_error_V": 1.9629188274805642e-06
+    },
+    {
+      "trim": [
+        1.25,
+        0.65,
+        0.65
+      ],
+      "stress_cases": 16896,
+      "max_iterations": 13,
+      "mean_iterations": 3.683001893939394,
+      "worst_error_V": 1.9026759066065324e-06
+    }
+  ],
+  "max_sampled_efficiency_at_gain_limit": 0.614413,
+  "drift-A": {
+    "seconds": 2.0,
+    "x_m": 0.9470831568910696,
+    "y_m": -0.2572038157726283,
+    "yaw_deg": -32.26573341314125,
+    "1_rpm": 284.4770176542365,
+    "2_rpm": 261.5223839970504,
+    "pack_A": 0.3688652354247902,
+    "Wh": 0.001702211923869295
+  },
+  "drift-B": {
+    "seconds": 2.0,
+    "x_m": 0.9491958902514049,
+    "y_m": 0.013547336656022233,
+    "yaw_deg": 0.013881651706459974,
+    "1_rpm": 261.12627767636985,
+    "2_rpm": 259.84135801657425,
+    "pack_A": 0.3555392060997745,
+    "Wh": 0.0016314714464251683
+  }
+}

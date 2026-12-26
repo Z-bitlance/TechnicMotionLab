@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12 · 六足机的可拆控制模块 · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#lab">← 返回工坊</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　06</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html" aria-current="page">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　06</div>
+<h1>12 · 六足机的可拆控制模块</h1>
+<ul class="notetoc"><li><a href="#s0">在工坊里试换线</a></li><li><a href="#s1">原车和改装件</a></li><li><a href="#s2">复核</a></li></ul><p class="minor">本章记录 Blender 工程的建模与核验过程。网页可查看影片、图解和数据，场景操作需在桌面工坊进行。</p><p><a href="../research/pods/insect-routing.svg">接线与孔位大图</a> · <a href="../research/pods/Modules.webp">控制模块总览</a> · <a href="../research/pods/insect-checks.json">装配检查</a></p>
+<p><img loading="lazy" src="../research/pods/insect-routing.svg" alt="接收器与双路调速器的俯视走线、六销支架的侧视孔位"></p>
+ <h2 id="s0">在工坊里试换线</h2>
+<p>六条腿由<strong>同一台 PF L 88003</strong>带动，默认使用 A。切换 RF 和 ESP 时，观察原电池盒位置。两个版本都把端口放在机背朝上的一面。图中机尾向右，一次只用图中一条路径。</p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>控制器</th>
+<th>可选端口</th>
+<th>分线夹槽位</th>
+<th>三维中心线长</th>
+<th>装上 / 拆下</th>
+<th>整机质量变化</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>RF 四通道电池盒</td>
+<td>A 或 B</td>
+<td>外槽，距中线 16 mm</td>
+<td>168.63 mm</td>
+<td>67 / 192 g</td>
+<td>−125 g</td>
+</tr>
+<tr>
+<td>RF 四通道电池盒</td>
+<td>C 或 D</td>
+<td>外槽，距中线 16 mm</td>
+<td>120.67 mm</td>
+<td>67 / 192 g</td>
+<td>−125 g</td>
+</tr>
+<tr>
+<td>ESP32-C3 与 TB6612FNG</td>
+<td>A 或 B</td>
+<td>内槽，距中线 7.82 mm</td>
+<td>106.39 mm</td>
+<td>71 / 192 g</td>
+<td>−121 g</td>
+</tr>
+</tbody></table></div>
+<ol>
+<li><strong>切到 RF，选择 D。</strong> 插头从远端 A 口移到靠近分线夹的 D 口，线束绕行距离随之缩短。选择反向时，插头位置保持不变，驱动方向改变。</li>
+<li><strong>切到 ESP，选择 B。</strong> 电机的两根有效导线一起接到 B 端子组，A 保持空闲。模型用红黑色区分两根导线。要看主板，选中“护罩铰轴”，把局部 X 从 0° 调到 −100°。</li>
+<li><strong>复用底座。</strong> 两种模块都用四块 3020 拼成 8 × 4 扣合面。编辑模型时，断开线束后沿机身局部 +Z 提起“无线电池”或“双路调速器”。要在其他工程中使用不带线束的本体，参见<a href="pods.html">模块资产库</a>。</li>
+</ol>
+ <h2 id="s1">原车和改装件</h2>
+<p><a rel="noreferrer" target="_blank" href="https://frankvandermost.com/mocs/insect-walker-v2/">Frank van der Most 的 Insect Walker v2</a>提供<a rel="noreferrer" target="_blank" href="https://bricksafe.com/files/Frank_van_der_Most/insect-walker-v2/Lego%20Insect%20walker%20v2.ldr">署名 LDraw 装配文件</a>。<a rel="noreferrer" target="_blank" href="https://frankvandermost.com/mocs/insect-walker/">初版机械说明</a>解释了三对腿如何交替支撑。未发现覆盖这台整机设计的明确开放许可。无线电池盒、调速器、转接架、分线夹与两线走向由本项目另行设计。</p>
+<ul>
+<li><strong>支撑。</strong> 保留原装配第 634–639 行的六枚竖销、641 与 642 行的两根 3L 梁。两组销孔的中心距为 10 L，即 80 mm。第 632 行的 8881 电池盒及相应旧线束在换装时隐藏。四个 <code>s/919s01</code> 耳座与原电池盒的孔位重合，下层每端各接三枚原销。上层靠近电机的耳座承托分线夹。</li>
+<li><strong>基准。</strong> 1 L 为 8 mm。机身局部 +X 指向头部。8881 中心为 <code>(8, 0, 6)</code> L。改装模块的扣合面中心为 <code>(8, 0, 4.82)</code> L，模块局部 +X 朝机尾，+Z 朝上。托架跟随机身起伏。L 电机输出轴与机身分开运动。</li>
+<li><strong>出线。</strong> 依据第 585 行电机和 LDraw 定子 <code>10089c01</code> 的出线口，从 <code>(−8.15, 0, 5)</code> L 引出。两根直径 0.868 mm 的导线先上下并排，从两根 32209 锁轴间通过，再分向所选槽位。原装 PF 线为四芯，换装演示只画普通电机的两根有效导线。线色、端口、板件与接线均用于仿真。</li>
+<li><strong>质量。</strong> 原 8881 加六节 AA 按 192 g 估计。两种方案都计入 11 g 托架与线束，另加内置电池的 RF 本体 56 g 或 ESP 本体 60 g。参见<a href="pods.html">硬件规格与估算依据</a>及供仿真使用的参数。上表是模型质量预算，尚未实物称量。</li>
+</ul>
+ <h2 id="s2">复核</h2>
+<p>检查程序在独立 Blender 后台进程中装入两套模块。它核对六组端口选择和十二组接线与极性组合、六枚原装销、双线间距、插头位置及保存重开后的换线。ESP 的 A、B 两种接线都从 0° 至 −100° 每度检查保护架与线束和转接架的相对位置。</p>
+<p><a href="../research/pods/insect-checks.json">本次记录</a>覆盖第 1–241 帧。对 232 个静态网格和 411 个运动网格共初筛 5,361,282 对包围盒，42 对进入网格精查。除两套托架与原销孔的配合、六种走线与电机出线口的连接外，未发现新增交叉。两种模块向上取出的空间均通过检查。</p>
+<p>在重开的副本里，使用工坊的实时驱动与物理计算代码重复三轮换装。共选择模块 6 次、选择端口 18 次，并做 36 次正反向测试。每次给选定通道 75% 的比例指令，核对拨杆角度、电机转向、输出轴转角和机身挂点。以作者报告的约 650 g 原车质量为基准，RF 与 ESP 的仿真总质量分别为 525 g 和 529 g。</p>
+<p>模型内双线中心最小距离约 1.127 mm。将圆形截面外扩为保守的方形包络，分线夹槽壁到导线外缘的最小余量估计为 RF 0.4667 mm、ESP 0.856 mm。按相邻三个采样点估算的最小弯曲半径约 3.26 mm。换插口会直接切换已建好的线束形状，没有模拟余线收放、材料疲劳、拔插力、壳内布线或通电。</p>
+<p>整机检查以模块闭合、接线就位为准。拆卸检查使用已断开线束的闭合本体向上延伸的包围盒，排除与托盘的正常扣合。粗筛阈值为 0.024 mm。校验只覆盖采样姿态，不能据此判断实物制造公差或帧间连续运动。</p>
+
+
+
+<footer class="spaced"><a href="pods-dozer.html">‹　四通道推土机装配</a><a href="car.html">›　01　遥控车底盘</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

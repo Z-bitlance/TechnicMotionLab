@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>04　42065 履带赛车 · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#04">← 回到 42065 履带赛车</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　10</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html" aria-current="page">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　10</div>
+<h1>04　42065 履带赛车</h1>
+<ul class="notetoc"><li><a href="#s0">复现依据</a></li><li><a href="#s1">观察顺序</a></li><li><a href="#s2">约束与检验</a></li></ul><p class="minor">本章记录 Blender 工程的建模与核验过程。网页可查看影片、图解和数据，场景操作需在桌面工坊进行。</p><p><a href="../motion/04.mp4">8 秒循环</a> · <a href="../stills/04.webp">高清图</a> · <a href="https://library.ldraw.org/media/omr_models/384/42065-1.mpd" rel="noreferrer" target="_blank">原始装配</a></p>
+<p>两台 M 电机分开驱动两条履带。车头朝局部 +X，左侧是 +Y。左电机带动左后链轮，右电机带动右前链轮。左右输出端朝向相反，读数已换算为向前行驶为正，因此两边直行时数值同号。车架留在展示台上，履带绕各自的链轮运动。</p>
+ <h2 id="s0">复现依据</h2>
+<ul>
+<li><a rel="noreferrer" target="_blank" href="https://www.lego.com/en-us/product/rc-tracked-racer-42065">LEGO 42065 官方产品页</a>和<a rel="noreferrer" target="_blank" href="https://www.lego.com/en-us/service/building-instructions/42065">搭建图纸</a>给出车型、控制方式和套装结构。</li>
+<li><a rel="noreferrer" target="_blank" href="https://library.ldraw.org/omr/sets/349">LDraw OMR 42065-1</a> 由 Philippe Hurbain（Philo）制作。<a rel="noreferrer" target="_blank" href="https://library.ldraw.org/media/omr_models/384/42065-1.mpd">原始 MPD</a>内标有 <a rel="noreferrer" target="_blank" href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>。本工程保留作者的车架、供电、接收器、车壳和由 344 段 u9190 组成的线束，重新编组、配色、分离转件并求解运动。源文件未包含的贴纸没有补绘。</li>
+<li>两个 8883 电机组件各拆成 59143c01 外壳和 47157 输出套。把 8885 遥控器移至车旁，展开 58122 组件，以 58136 拨杆铰点驱动两支延长杆。拨杆幅度取 ±11.25°，体现指令方向。遥控信号、惯性和真实马达曲线没有建模。</li>
+</ul>
+ <h2 id="s1">观察顺序</h2>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>帧段</th>
+<th align="right">左履带</th>
+<th align="right">右履带</th>
+<th>对应动作</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1–60</td>
+<td align="right">+13 节</td>
+<td align="right">+13 节</td>
+<td>两路同向</td>
+</tr>
+<tr>
+<td>61–120</td>
+<td align="right">+7 节</td>
+<td align="right">−7 节</td>
+<td>反向回转</td>
+</tr>
+<tr>
+<td>121–180</td>
+<td align="right">−13 节</td>
+<td align="right">−13 节</td>
+<td>同时倒车</td>
+</tr>
+<tr>
+<td>181–240</td>
+<td align="right">−7 节</td>
+<td align="right">+7 节</td>
+<td>相反方向回转</td>
+</tr>
+</tbody></table></div>
+<p>每段 2 秒，段内用半个余弦周期加减速。第 31、91、151、211 帧分别展示四种拨杆组合。点「拆看传动」可移去遮挡的车身、电器和遥控器，切换到「链轮与履带」观察橙色标记。标记是网格表面配色。</p>
+ <h2 id="s2">约束与检验</h2>
+<p>源子模型名虽含 38，实际有 37 个 57518 链节实例。两边共 74 节。每节铰轴相隔 1.5L（12 mm）。沿源路径做周期 Catmull–Rom 插值后，联立 37 个相邻间距约束，迭代校正全部铰点，最后一节也要闭合到第一节。朝向由相邻点之差确定。用履带最底部凸筋的真实顶点高度补偿整个车架的 Z 坐标，遥控器独立留在原处。</p>
+<p>10 齿链轮每前进一节转 36°，电机与主动链轮同轴。上、下托带轮按 1.5L 名义滚动半径折算。相对源静态摆位，前后轮各采用 −0.5°、+15° 的初相偏移。相位扫描比较了不同初相下的网格相交情况。链节铰点对齐不代表齿面或相邻卡扣完全没有局部相交。</p>
+<p><a href="../verification.json">整体验证</a>第 04 组检查 241 帧的实际节距、相邻链节端点、左右电机与主动链轮的角差和四段拨杆方向。面板的 mm/s 由每圈 120 mm 计算，是履带相对车身的线速度。地面滑移、整车平移和实际转弯半径仍需实测。</p>
+
+<footer class="spaced"><a href="spider.html">‹　03　Klann 八足蜘蛛</a><a href="walker.html">›　05　Walker1 四足</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

@@ -1,0 +1,204 @@
+{
+  "analytic": {
+    "samples": 2049,
+    "max_constraint_error_studs_or_rad": 9.912071163853398e-13,
+    "max_derivative_error_m_per_rad": 9.48030521273624e-12,
+    "ground_points_per_tool": [
+      15,
+      12
+    ],
+    "max_surface_derivative_error_m_per_rad": 9.764897169941417e-12,
+    "C": {
+      "motor_rad": [
+        0.0,
+        108.0707872834889
+      ],
+      "x_mm": [
+        214.34595358964037,
+        216.85559523053064
+      ],
+      "z_mm": [
+        6.984316355430039,
+        53.29456077263477
+      ],
+      "dz_dmotor_mm": [
+        0.32938611754313707,
+        0.4678268242543808
+      ]
+    },
+    "D": {
+      "motor_rad": [
+        0.0,
+        29.663101019322305
+      ],
+      "x_mm": [
+        -240.20376030869218,
+        -235.67655473651018
+      ],
+      "z_mm": [
+        0.0,
+        28.68849354283718
+      ],
+      "dz_dmotor_mm": [
+        0.7038091298895562,
+        1.425850139757675
+      ]
+    },
+    "angle_degrees": {
+      "blade_crank": [
+        -8.0,
+        78.00000000000001
+      ],
+      "blade_arm": [
+        0.44302664639911904,
+        12.307619604853407
+      ],
+      "ripper_carrier": [
+        26.8772030775491,
+        49.0
+      ],
+      "ripper_crank_on_carrier": [
+        73.91342983961745,
+        97.93194645837622
+      ]
+    }
+  },
+  "blender": "5.3.1",
+  "mode": "reopened scene",
+  "assigned_mpd_instances": 358,
+  "meshes": 360,
+  "mass": {
+    "nominal_density_g_per_cm3": 1.05,
+    "moving_groups_g": {
+      "C.crank": 6.772,
+      "C.rod": 32.591,
+      "C.blade": 273.648,
+      "D.carrier": 12.097,
+      "D.crank": 3.02,
+      "D.worm": 2.072,
+      "D.rod": 2.157,
+      "D.lower": 13.577,
+      "D.rake": 43.938
+    },
+    "C": {
+      "moving_mass_g": 313.011,
+      "gravity_equivalent_at_tip_g": [
+        219.3963516570339,
+        247.8943232090209
+      ],
+      "centroid_inertia_equivalent_at_tip_g": [
+        210.10461549747055,
+        238.46035634248852
+      ]
+    },
+    "D": {
+      "moving_mass_g": 76.862,
+      "gravity_equivalent_at_tip_g": [
+        58.72887605757777,
+        60.577771496736645
+      ],
+      "centroid_inertia_equivalent_at_tip_g": [
+        56.44243682158085,
+        65.98087961111747
+      ]
+    }
+  },
+  "motion": {
+    "frames": 241,
+    "max_error": {
+      "clone_local_matrix": 0.0,
+      "motor_rad": 3.674678254128594e-06,
+      "mesh_height_mm": 7.325420725123877e-06,
+      "marker_mm": 7.495663396639429e-06,
+      "contact_vertex_mm": 1.1360864108075209e-05,
+      "pin_mm": 2.048886276107211e-05,
+      "cardan_axis": 6.22290770024847e-07,
+      "cardan_pin_dot": 6.258487701416016e-07,
+      "shaft_rad": 3.674678254128594e-06
+    },
+    "track_heave_mm": [
+      -9.536743306171047e-08,
+      0.024763407185673714
+    ],
+    "world_clearance_mm": [
+      [
+        6.984316632889616,
+        53.294558146215934
+      ],
+      [
+        -6.889940856069643e-06,
+        28.71325093761709
+      ]
+    ],
+    "peak_motor_rpm": [
+      294.85872005431685,
+      177.03904970186412
+    ],
+    "checked_surface_vertices": {
+      "C.blade": 64139,
+      "D.rake": 42673
+    }
+  },
+  "surface": {
+    "travel_samples": 98,
+    "radial_inset_diagnostic_mm": [
+      0.0,
+      0.025,
+      0.05,
+      0.1,
+      0.25
+    ],
+    "sleeve_lateral_separation_mm": 0.001,
+    "gear_overlapping_samples": {
+      "544 / 672": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "675 / 543": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "530 / 527": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "3734 / 3789": [
+        17,
+        0,
+        0,
+        0,
+        0
+      ],
+      "89 / 3412": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "7171 / 7213": [
+        25,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "stop_overlapping_samples": {
+      "7176 / 7177": 0,
+      "6714 / 6705": 0,
+      "6714 / 6760": 0,
+      "6714 / 6703": 0,
+      "6714 / 6722": 0
+    }
+  }
+}

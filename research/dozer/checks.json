@@ -1,0 +1,113 @@
+{
+  "frames": [
+    1,
+    241
+  ],
+  "blender": "5.3.1",
+  "mesh_count": 1409,
+  "part_meshes": 1403,
+  "source_dat_references": 3029,
+  "wires": 6,
+  "wire_sections": 1630,
+  "actions": 150,
+  "shaft_nodes": 31,
+  "links_per_track": 43,
+  "active_nodes_when_other_motors_are_held": {
+    "A": 57,
+    "B": 72,
+    "C": 9,
+    "D": 11
+  },
+  "omr_matching": "every original path and line present, four motor housings and hubs split",
+  "motor_hubs": {
+    "A": "11  A · 左后 XL / 输出",
+    "B": "11  B · 右前 XL / 输出",
+    "C": "11  C · 前铲 M / 输出",
+    "D": "11  D · 松土 M / 输出"
+  },
+  "maximum_error": {
+    "baked_vs_live_matrix": 9.685754776000977e-07,
+    "shaft_angle_rad": 9.533049265542104e-07,
+    "motor_angle_rad": 3.674678254128594e-06,
+    "pin_pitch_mm": 7.3593708425079285e-06,
+    "plate_endpoint_mm": 7.62939453125e-06,
+    "engaged_hinge_mm": 3.812274073311528e-06,
+    "rod_ball_closure_mm": 8.740569486533813e-06,
+    "rod_length_mm": 5.245209599991085e-06,
+    "rod_crank_mm": 7.62939453125e-06,
+    "cylinder_axis_mm": 3.814697265625e-06,
+    "pitch_polygon_travel_delta_mm": 0.02787998582521789,
+    "f1_f241_world_matrix": 0,
+    "unbounded_XL_angle_rad": 0.00021484375065483619,
+    "M_limit_rad": 1.7610279599011847e-06,
+    "return_to_neutral_matrix": 0,
+    "one_rev_six_pitches_mm": 0,
+    "one_belt_lap_mm": 0
+  },
+  "complete_envelope_mm": {
+    "minimum": [
+      -268.215753,
+      -123.199998,
+      -6e-06
+    ],
+    "maximum": [
+      230.403923,
+      123.200001,
+      220.444875
+    ]
+  },
+  "support_z_mm": [
+    -6.16496190275484e-06,
+    1.721633532625333e-06
+  ],
+  "chassis_heave_mm": [
+    -9.536743306171047e-08,
+    0.024763407185673714
+  ],
+  "piston_stroke_mm": [
+    7.999658,
+    7.999545,
+    7.999602,
+    7.999523,
+    7.999658,
+    7.999545
+  ],
+  "readout_limits": [
+    {
+      "label": "左 XL",
+      "unit": "rpm",
+      "minimum": -54.9528,
+      "maximum": 54.9528
+    },
+    {
+      "label": "右 XL",
+      "unit": "rpm",
+      "minimum": -54.9528,
+      "maximum": 54.9528
+    },
+    {
+      "label": "前铲 M",
+      "unit": "rpm",
+      "minimum": -294.8576,
+      "maximum": 294.8576
+    },
+    {
+      "label": "松土 M",
+      "unit": "rpm",
+      "minimum": -177.0388,
+      "maximum": 177.0388
+    },
+    {
+      "label": "铲刃净高",
+      "unit": "mm",
+      "minimum": 6.9843,
+      "maximum": 53.2946
+    },
+    {
+      "label": "耙尖净高",
+      "unit": "mm",
+      "minimum": 0.0,
+      "maximum": 28.6885
+    }
+  ]
+}

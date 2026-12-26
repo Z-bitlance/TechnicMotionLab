@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>基础遥控底盘 · 8883 后驱与 88004 转向 · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#01">← 回到 遥控车底盘</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　07</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html" aria-current="page">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　07</div>
+<h1>基础遥控底盘 · 8883 后驱与 88004 转向</h1>
+<ul class="notetoc"><li><a href="#s0">资料与改动</a></li><li><a href="#s1">如何读动画</a></li><li><a href="#s2">验证范围</a></li></ul><p class="minor">本章记录 Blender 工程的建模与核验过程。网页可查看影片、图解和数据，场景操作需在桌面工坊进行。</p><p><a href="../research/car/RC-drivetrain.mp4">播放 8 秒同步特写</a> · <a href="../research/car/checks.json">运动与装配检查结果</a></p>
+<p><img loading="lazy" src="../research/car/preview.webp" alt="整车、后桥差速器和前桥转向齿条在第 3 秒同步右转"></p>
+<p>在遥控车的逐帧演示里拖到 <strong>第 31 帧</strong>，左前轮向左转，右后轮比左后轮快约 7.9 转/分。再拖到 <strong>第 91 帧</strong>，快慢顺序对调。红齿标记后驱和转向的两个主动轮，橙齿标记差速器外壳，两个橙色圆帽跟着齿条移动。标记只涂在这台车的独立网格上。</p>
+<p>车头朝局部 +X，左侧为 +Y。隐藏车内集合 <code>06 Power + IR</code> 与 <code>07 Panels</code> 可露出传动路径。单独保留 <code>02 PF Motors</code> 和 <code>03 Differential</code> 可看后桥，把 <code>03</code> 换成 <code>04 Rack steering</code> 可看前桥。特写还隐藏了部分遮挡齿轮的横梁和插销。</p>
+ <h2 id="s0">资料与改动</h2>
+<ul>
+<li><strong>原型</strong>来自 <a rel="noreferrer" target="_blank" href="https://littekidcreations.wordpress.com/2020/06/13/lego-technic-basic-remote-control-chassis/">PrithvitheSmiley 于 2020 年发布的遥控底盘</a>。作者说明使用 42075 的零件，前后桥均无悬架。中部红色舱内的 M 电机朝后驱动后轮，伺服电机朝前负责转向，顶部六节 AA 电池盒供电，车载红外接收器接收遥控指令。博文未给出完整装配文件或明确的开放授权。</li>
+<li><strong>车桥结构</strong>参照 <a rel="noreferrer" target="_blank" href="https://www.lego.com/en-us/service/building-instructions/42075">LEGO 42075 官方图纸入口</a> 的<a rel="noreferrer" target="_blank" href="https://assets.prod.dbix.i.lego.com/pdf/42075/6279792.pdf">第一册 6279792</a>。步骤 22–29 用来核对前桥导向框、平行转臂和齿面向下的齿条。步骤 34–37 用来核对后桥 5×7 框、20 齿输入、28 齿差速器和三枚 12 齿锥齿轮。可对照 <a rel="noreferrer" target="_blank" href="https://www.protechnic.ch/lego-technic-set-42075-parts.html">42075 零件表</a>。博主未逐件确认沿用了哪些车桥零件。</li>
+<li><strong>为观察运动重新布置</strong>了电机支座、纵梁、插销、轮距与轴距。电池盒和接收器分列两侧，露出两台电机。电缆走线、指示齿、配色、灯饰和翼片由本项目设计。车架固定，直接驱动刚性车桥，未加入手持遥控器。尺寸和转速仅描述本模型，尚未用实物试装。</li>
+<li><strong>元件数据</strong>取自 <a rel="noreferrer" target="_blank" href="https://library.ldraw.org/">LDraw 零件库</a>，详见<a href="../library/LDraw-Credits.txt">逐件作者和许可</a>。模型有 148 个零件网格和 12 条线缆曲线。电机外壳和输出件分别计数，网格数不能直接用作采购件数。完整编号及数量见 <a href="../research/car/checks.json">checks.json</a> 的 <code>parts_by_ldraw_number</code>。</li>
+</ul>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>组件</th>
+<th>本车采用的 LDraw 数据</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>PF M 8883，组件 58120</td>
+<td>59143c01、47157</td>
+<td>输出件带动 3L 轴，纵向输入后桥</td>
+</tr>
+<tr>
+<td>PF Servo 88004，组件 99498</td>
+<td>10130c01、10152</td>
+<td>贯通输出件带动 8L 轴和 12 齿小齿轮</td>
+</tr>
+<tr>
+<td>后桥</td>
+<td>64179、18575、62821、3 × 6589</td>
+<td>直角减速与左右半轴差速</td>
+</tr>
+<tr>
+<td>前桥</td>
+<td>64178、32270、87761、42003、48989</td>
+<td>7L 齿条与两根 2L 转向臂</td>
+</tr>
+<tr>
+<td>电源及接收</td>
+<td>58119、58123、3 × 58124c01</td>
+<td>8881 电池盒、8884 接收器与三组四芯线</td>
+</tr>
+<tr>
+<td>四轮</td>
+<td>56145、15413</td>
+<td>30.4 × 20 轮圈与 49.5 × 20 mm 轮胎</td>
+</tr>
+</tbody></table></div>
+ <h2 id="s1">如何读动画</h2>
+<p>场景按 30 帧/秒播放第 1–240 帧。第 241 帧与第 1 帧重合，仅用于闭环。影片每半帧采样一次，输出 1920 × 1080、60 帧/秒。画面内的帧号是视频帧号。下表取自 Blender 动画采样，正转表示前进，正转角表示前轮朝车身左侧偏转。</p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th align="right">Blender 帧号</th>
+<th align="right">视频帧号</th>
+<th align="right">M 转/分</th>
+<th align="right">左后轮转/分</th>
+<th align="right">右后轮转/分</th>
+<th align="right">前轮转角</th>
+<th align="right">齿条横移</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 秒</td>
+<td align="right">31</td>
+<td align="right">61</td>
+<td align="right">+58.3</td>
+<td align="right">+37.7</td>
+<td align="right">+45.6</td>
+<td align="right">+20.1°</td>
+<td align="right">−5.49 mm</td>
+</tr>
+<tr>
+<td>2 秒</td>
+<td align="right">61</td>
+<td align="right">121</td>
+<td align="right">+82.5</td>
+<td align="right">+58.9</td>
+<td align="right">+58.9</td>
+<td align="right">0°</td>
+<td align="right">0 mm</td>
+</tr>
+<tr>
+<td>3 秒</td>
+<td align="right">91</td>
+<td align="right">181</td>
+<td align="right">+58.3</td>
+<td align="right">+45.6</td>
+<td align="right">+37.7</td>
+<td align="right">−20.1°</td>
+<td align="right">+5.49 mm</td>
+</tr>
+<tr>
+<td>4 秒</td>
+<td align="right">121</td>
+<td align="right">241</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0°</td>
+<td align="right">0 mm</td>
+</tr>
+<tr>
+<td>5 秒</td>
+<td align="right">151</td>
+<td align="right">301</td>
+<td align="right">−58.3</td>
+<td align="right">−45.6</td>
+<td align="right">−37.7</td>
+<td align="right">−20.1°</td>
+<td align="right">+5.49 mm</td>
+</tr>
+</tbody></table></div>
+<p><strong>后桥。</strong> M 电机局部输出轴朝向车尾，因而局部旋转值与影片的前进符号相反。前 4 秒输出轴共转 3.5 圈，差速器外壳转 2.5 圈。后 4 秒反向回到起点。外壳转速等于两后轮转速的平均值，行星轮相对外壳的自转速度取左、右后轮转速差的一半。转弯时按轴距 200 mm、轮距 104 mm 和前轮转角估计两侧虚拟路程，前轮只随路程滚动。</p>
+<p><strong>前桥。</strong> 1L = 20 LDU = 8 mm。根据 87761 数字齿条重复齿形，齿距取 3.2 mm。伺服角为 α 弧度时，齿条横移量为 <code>y = −12 × 3.2 × α / (2π)</code> mm。两侧转臂同长 16 mm，前轮转角 <code>θ = asin(−y/16)</code>，齿条另有 <code>16 × (1−cos θ)</code> mm 的纵向随动，以保持两端销孔对齐。前轮采用平行转向，实际转弯会有侧向擦滑。</p>
+<p><strong>速度和档位。</strong> <a rel="noreferrer" target="_blank" href="https://www.lego.com/en-gr/themes/power-functions/element-spec">LEGO Power Functions 元件说明</a> 列出 M 电机空载约 380 转/分，<a rel="noreferrer" target="_blank" href="https://www.lego.com/en-us/product/power-functions-servo-motor-88004">88004 产品页</a> 说明伺服轴左右各可转 90°，共 15 个位置。为方便观察，本片将 M 电机峰值放慢至约 82.46 转/分。伺服演示假设左右各七档等分，选取回中与左右第四档，档位切换间使用平滑过渡，峰值约 ±51.43°。普通开关式红外遥控器可能直接打满，影片未模拟实际遥控器、电流、扭矩或负载响应。</p>
+ <h2 id="s2">验证范围</h2>
+<p>验证脚本 在 Blender 5.3.1 中检查了含闭环端点的 241 个整数帧。首尾世界矩阵一致，转向销轴中心最大数值误差约 0.000009 mm。对轮胎、半轴附近齿轮、齿条、转向节和转向轴等指定零件共筛查 449,224 组零件与帧的组合，进入 6,940 次网格包围体层次检测。转向节止推面和三枚锥齿轮的部分接触在沿轴线试移 0.01 mm 后消失，结果记录于 <a href="../research/car/checks.json">检查报告</a>。试移只发生在检查副本中。</p>
+<p><strong>限制。</strong> 这是按传动比和几何约束驱动的台架动画。齿轮与齿条以名义中心距装配，LDraw 的 18575 与 62821、32270 与 87761 两对显示齿面存在局部相交。检查排除了有意配合的接触对，未覆盖连续碰撞、轴销预紧、齿侧间隙或制造公差。轮胎离散胎纹的最低点与基准面间距约为 0.002–0.168 mm。</p>
+ 
+
+
+
+
+
+<footer class="spaced"><a href="pods-insect.html">‹　六足机模块与线束</a><a href="biped.html">›　02　双足行走器</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

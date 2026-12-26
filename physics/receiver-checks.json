@@ -1,0 +1,171 @@
+{
+  "solver_Hz": 240,
+  "backend": "Python, synthetic input events and scene stubs",
+  "scope": "sim_ui, playground.Run, receiver, solver and journal replay",
+  "exclusions": "Blender drawing, physical plug meshes, real electronics",
+  "defaults": {
+    "permutations_per_mode": 24,
+    "modes": [
+      "RF",
+      "ESP"
+    ],
+    "outputs": "ABCD",
+    "inversions_cleared": 4,
+    "invalid_route_preserves_log": true
+  },
+  "keys": {
+    "keys": [
+      "W",
+      "S",
+      "A",
+      "D",
+      "R",
+      "F",
+      "T",
+      "G",
+      "Y",
+      "H",
+      "U",
+      "J"
+    ],
+    "modifiers": [
+      "ctrl",
+      "alt",
+      "oskey"
+    ],
+    "key_sequences": 72,
+    "repeat_after_space_blocked": true,
+    "focus_or_escape_pauses": 4
+  },
+  "pointers": {
+    "camera": "synthetic affine",
+    "presses_and_releases": 28,
+    "models": [
+      "01",
+      "11"
+    ],
+    "both_directions": true,
+    "release_outside_window": true,
+    "hidden_hud_releases": 14,
+    "esp_inert_clicks": {
+      "title": 2,
+      "channel_text": 6,
+      "row_gap": 4
+    },
+    "esp_clamped_drags": 12
+  },
+  "tools": {
+    "orders_per_mode": 24,
+    "modes": [
+      "RF",
+      "ESP"
+    ],
+    "blade_and_ripper_held": true,
+    "individual_port_release_isolated": true
+  },
+  "loss": {
+    "linked_ticks": 24,
+    "timeout_ms": 600,
+    "play_slices_ticks": [
+      [
+        240
+      ],
+      [
+        3
+      ],
+      [
+        1
+      ],
+      [
+        5,
+        12,
+        17,
+        2
+      ]
+    ],
+    "log_shapes": [
+      "native",
+      "coalesced"
+    ],
+    "direct_matches": 8,
+    "exact_replay_matches": 64,
+    "observations": [
+      {
+        "mode": "RF",
+        "lost_ticks": 130,
+        "timeout": false,
+        "A": 1,
+        "x_mm": 273.011643
+      },
+      {
+        "mode": "RF",
+        "lost_ticks": 144,
+        "timeout": false,
+        "A": 1,
+        "x_mm": 304.822936
+      },
+      {
+        "mode": "RF",
+        "lost_ticks": 145,
+        "timeout": true,
+        "A": 0.0,
+        "x_mm": 307.099232
+      },
+      {
+        "mode": "RF",
+        "lost_ticks": 160,
+        "timeout": true,
+        "A": 0.0,
+        "x_mm": 339.279574
+      },
+      {
+        "mode": "ESP",
+        "lost_ticks": 130,
+        "timeout": false,
+        "A": 1.0,
+        "x_mm": 269.511769
+      },
+      {
+        "mode": "ESP",
+        "lost_ticks": 144,
+        "timeout": false,
+        "A": 1.0,
+        "x_mm": 301.086563
+      },
+      {
+        "mode": "ESP",
+        "lost_ticks": 145,
+        "timeout": true,
+        "A": 0.0,
+        "x_mm": 303.346314
+      },
+      {
+        "mode": "ESP",
+        "lost_ticks": 160,
+        "timeout": true,
+        "A": 0.0,
+        "x_mm": 335.296057
+      }
+    ]
+  },
+  "reversal": {
+    "esp_guard_ms": 200,
+    "guard_ticks": 48,
+    "prior_neutral_ticks": [
+      0,
+      17,
+      47,
+      48,
+      60
+    ],
+    "reversal_paths": [
+      "command",
+      "invert",
+      "swap",
+      "mode"
+    ],
+    "cases": 20,
+    "rf_immediate": true
+  },
+  "passed": true
+}

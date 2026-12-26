@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>逐轴校正与履带跑偏试验 · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#guide">← 返回工坊</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　03</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html" aria-current="page">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　03</div>
+<h1>逐轴校正与履带跑偏试验</h1>
+<ul class="notetoc"><li><a href="#s0">两分钟试一遍</a></li><li><a href="#s1">按机组取模板</a></li><li><a href="#s2">计算口径</a></li></ul><p><a href="../index.html#curves">工作点曲线</a> · <a href="../index.html#compare">对比两条轨迹</a> · <a href="physics.html">电机与接地模型</a> · <a href="../physics/motor-fit.json">核验数据</a></p>
+<p>同型号、同电压的两台电机仍可能以不同转速运行。<a rel="noreferrer" target="_blank" href="https://nonsensewars.wordpress.com/about/motor-testing/">Nonsense Wars 的多样本台架图</a>展示了 M、L 和 XL 在不同扭矩下的测量差异。工坊保留 <a rel="noreferrer" target="_blank" href="https://www.philohome.com/motors/motorcomp.htm">Philo 的公开曲线</a>作默认值。若手上有稳定运行的轴端数据，可按实际电机分别校正，方便比较换线、调 PWM 和换电池的影响。</p>
+ <h2 id="s0">两分钟试一遍</h2>
+<ol><li>打开<a href="../index.html#compare">对比页</a>，点「对比两条轨迹」。两段记录来自 04 履带赛车的 ESP32 直道仿真，开路电压 7.4 V，内阻及线阻 0.28 Ω。</li>
+<li>使用<a download="" href="../physics/motor-fit/04-demo-synthetic.csv">合成测点</a>，设左 M 转速倍率 1.050，右 M 为 0.950，电流和扭矩倍率均为 1。两次记录从相同初始状态出发。</li>
+<li>试验 A 两侧满输入，试验 B 仅把左侧改为 92.5%。比较两秒后的航向、横移和两侧轴速，再看俯视轨迹。下方给出了同一组原始读数和输入。</li></ol><div class="tableScroll"><table>
+<thead>
+<tr>
+<th>试验及输入</th>
+<th align="right">两秒后进给</th>
+<th align="right">横向偏移，向左为正</th>
+<th align="right">航向</th>
+<th align="right">左 / 右轴速</th>
+<th>逐段读数</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../physics/drift-A.json" download="">A　双路 100%</a></td>
+<td align="right">947.1 mm</td>
+<td align="right">−257.2 mm</td>
+<td align="right">−32.266°</td>
+<td align="right">284.5 / 261.5 rpm</td>
+<td><a href="../physics/drift-A.csv" download="">A 表</a></td>
+</tr>
+<tr>
+<td><a href="../physics/drift-B.json" download="">B　左侧 92.5%</a></td>
+<td align="right">949.2 mm</td>
+<td align="right">+13.5 mm</td>
+<td align="right">+0.014°</td>
+<td align="right">261.1 / 259.8 rpm</td>
+<td><a href="../physics/drift-B.csv" download="">B 表</a></td>
+</tr>
+</tbody></table></div>
+<p>两秒末航向接近零，起步时的侧移仍然存在。地面条件、负载、速度及目标时间改变，补偿值也会改变。示例是固定占空比的开环试验，真实车辆还会受履带松紧和左右阻力影响。</p>
+<p><img loading="lazy" src="../console/pilot-trim-pair.webp" alt="模拟校正后的左右履带及基准轨迹"></p>
+ <h2 id="s1">按机组取模板</h2>
+<p>模板为 UTF-8 CSV，已填入参考台架数据。另存一份再修改。每根需要校正的轴至少保留一个空载点和一个稳态加载点。只想校正其中一台时，删去其他电机的数据行，缺省轴使用公开曲线。再次导入会用整张新表替换本机组上一次的校正。</p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>模板</th>
+<th>轴号按机构职责固定</th>
+<th>模板</th>
+<th>轴号按机构职责固定</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../physics/motor-fit/01.csv" download="">01 遥控车</a></td>
+<td>1 后驱 M</td>
+<td><a href="../physics/motor-fit/02.csv" download="">02 双足</a></td>
+<td>1 行走 M，2 尾拨 M</td>
+</tr>
+<tr>
+<td><a href="../physics/motor-fit/03.csv" download="">03 蜘蛛</a></td>
+<td>1 左 M，2 右 M</td>
+<td><a href="../physics/motor-fit/04.csv" download="">04 履带赛车</a></td>
+<td>1 左 M，2 右 M</td>
+</tr>
+<tr>
+<td><a href="../physics/motor-fit/05.csv" download="">05 四足</a></td>
+<td>1 XL</td>
+<td><a href="../physics/motor-fit/07.csv" download="">07 直升机</a></td>
+<td>1 M</td>
+</tr>
+<tr>
+<td><a href="../physics/motor-fit/08.csv" download="">08 起重机</a></td>
+<td>1 L</td>
+<td><a href="../physics/motor-fit/09.csv" download="">09 斗轮</a></td>
+<td>1 XL</td>
+</tr>
+<tr>
+<td><a href="../physics/motor-fit/11.csv" download="">11 推土机</a></td>
+<td>1 左 XL，2 右 XL，3 铲 M，4 耙 M</td>
+<td><a href="../physics/motor-fit/12.csv" download="">12 六足</a></td>
+<td>1 L</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><code>axis</code> 是上表的轴号。可以填 <code>*</code> 表示所有同类型电机，具体轴号的整组数据优先。更换接收器端口不改变轴号。</li>
+<li><code>motor</code> 为 M、L、XL 或 8883、88003、8882。01 的转向和 06 的直线仪用位置伺服 88004，继续使用伺服负载模型。</li>
+<li><code>terminal_V</code> 是运行时的电机端电压，范围 4.5–9 V。请使用已有稳定直流工况数据。空载电池标称电压、单独的 PWM 百分比和瞬态峰值都不能代替它。</li>
+<li><code>torque_Ncm</code> 和 <code>rpm</code> 是同一输出轴的扭矩与转速绝对值。扭矩单位 N·cm，空载为零。使用电机自带减速器的输出轴，避免把外接齿轮比再计一次。只接受正转速。无需提供堵转点。</li>
+<li><code>current_A</code> 为电机端电流，单位 A。没测量时留空。多路总电池电流不能用作单轴电流。</li>
+</ul>
+<p><img loading="lazy" src="../console/pilot-trim.webp" alt="导入后的三个倍率"></p>
+ <h2 id="s2">计算口径</h2>
+<ol>
+<li>在各个空载电压上，用实测转速除以基础曲线的空载转速，以中位数作为转速倍率 <code>s</code>。</li>
+<li>把每个带载转速除以 <code>s</code>，在对应电压曲线上反查参考扭矩和电流。实测扭矩与参考扭矩的比值取中位数，得到倍率 <code>t</code>。电流倍率 <code>c</code> 使用有读数的各个测点，全部为空时取 1。</li>
+<li>对该轴所有电压下的转速、扭矩、电流分别乘 <code>s、t、c</code>，保留原曲线形状。所有通道仍参与每一步的电池内阻和桥臂压降联立计算。按「复位」从静止重新开始。若选择继续驾驶，原角度和速度会保留，下一步才应用新曲线。</li>
+<li>为避免把异常输入用作完整电机模型，工坊只接受 0.75–1.25 倍转速、0.65–1.45 倍扭矩、0.65–1.50 倍电流，且 <code>s × t / c ≤ 1.25</code>。带载转速须在修正后空载转速的 12%–92% 之间。回代最大转速误差不得超过相应空载值的 12%，电流差不得超过两者较大值的 35%。这些是本拟合器的适用范围。它只描述相近直流电机的差异，无法据此估测其他齿轮箱、芯片保护或温升。</li>
+<li>回代残差只描述输入测点与拟合结果的吻合程度。建议另留不同电压和负载的记录作验证。导出的 JSON 保存倍率，CSV 的 <code>1_rpm_gain</code>、<code>1_torque_gain</code>、<code>1_current_gain</code> 等列可查当前倍率。导入校正只在本地处理。</li>
+</ol>
+
+<footer class="spaced"><a href="physics.html">‹　电机与接地模型</a><a href="pods.html">›　可拆装控制模块</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

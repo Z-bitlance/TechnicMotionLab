@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11 · 8275 前铲与松土器 · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#guide">← 返回工坊</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　20</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html" aria-current="page">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　20</div>
+<h1>11 · 8275 前铲与松土器</h1>
+<ul class="notetoc"><li><a href="#s0">图纸与装配来源</a></li><li><a href="#s1">轴系和闭合条件</a></li><li><a href="#s2">触地点与载荷近似</a></li><li><a href="#s3">复核结果</a></li></ul><p class="minor">本章记录 Blender 工程的建模与核验过程。网页可查看影片、图解和数据，场景操作需在桌面工坊进行。</p><p><a href="../research/dozer/tools.html">拖动两路电机，查看侧视机构与高度曲线</a>　·　<a href="../research/dozer/tools.svg">静态结构图</a>　·　<a href="../research/dozer/tools_report.json">校验数据</a>　·　计算与装配源码</p>
+<p>在 Blender 中，前铲由通道 C 驱动，后耙由通道 D 驱动。两只 PF M 8883 都有独立的定子和输出轴套。可隐藏车壳、支架和电气组，观察橙色齿标。要单看一端，可保留前铲的 08、09 组，或松土器的 10、11 组。</p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>平地底盘基准</th>
+<th align="right">C · 推铲</th>
+<th align="right">D · 松土器</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>电机行程，正向抬升</td>
+<td align="right">0 至 17.20 圈</td>
+<td align="right">0 至 4.72 圈</td>
+</tr>
+<tr>
+<td>刃口或耙尖离地</td>
+<td align="right">6.98 至 53.29 mm</td>
+<td align="right">0 至 28.69 mm</td>
+</tr>
+<tr>
+<td>摇臂或上动臂角</td>
+<td align="right">−8° 至 78°</td>
+<td align="right">26.88° 至 49°</td>
+</tr>
+<tr>
+<td>每弧度的瞬时抬升</td>
+<td align="right">0.329 至 0.468 mm</td>
+<td align="right">0.704 至 1.426 mm</td>
+</tr>
+<tr>
+<td>低点横向外缘</td>
+<td align="right">±104 mm</td>
+<td align="right">±52 mm</td>
+</tr>
+</tbody></table></div>
+<p>这些数值来自数字装配的几何求解。演示还会叠加履带多边形滚动产生的底盘起伏，逐帧最大约 0.025 mm。</p>
+ <h2 id="s0">图纸与装配来源</h2>
+<ul>
+<li><a rel="noreferrer" target="_blank" href="https://www.lego.com/zh-cn/service/building-instructions/8275">LEGO 8275 官方搭建图</a>用于核对轴、离合轮、蜗杆、万向节和销孔的装配顺序。<a rel="noreferrer" target="_blank" href="https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4533636.pdf">第一册 4533636</a>第 18–21、43–45、60–61 页包含车架内的传动件。<a rel="noreferrer" target="_blank" href="https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4529125.pdf">第二册 4529125</a>第 2–9、28 页给出前部蜗轮及 M 电机位置。<a rel="noreferrer" target="_blank" href="https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4520319.pdf">第三册 4520319</a>第 2–26 页为推铲，第 27–36 页为松土器，第 37 页为遥控器装配，第 39 页零件表列出两只 M 电机与两只 XL 电机。官方图册仅供查阅。</li>
+<li><a rel="noreferrer" target="_blank" href="https://library.ldraw.org/omr/sets/851">LDraw OMR 数字模型 8275-1</a>由 Max Martin Richter（MMR1988）制作，technicbasics 于 2019 年整理。<a href="https://library.ldraw.org/media/omr_models/971/8275-1.mpd" rel="noreferrer" target="_blank">工程内 MPD</a>保留原作者与 <a rel="noreferrer" target="_blank" href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> 许可。零件面片来自 <a rel="noreferrer" target="_blank" href="https://library.ldraw.org/">LDraw Parts Library</a>，见<a href="../library/LDraw-Credits.txt">逐件署名</a>。</li>
+<li>本重构沿用零件和孔距，为静态装配增加分轴、电机轴套、关节约束、相位标记以及触地点。单件行号从 MPD 的第 1 行起算，重复装配另用实例路径区分。两套工具共接管 358 个 MPD 实例，拆出两个输出轴套后有 360 份网格。主车架、线束、履带与六缸机构由 机构求解器 统一装配。</li>
+</ul>
+ <h2 id="s1">轴系和闭合条件</h2>
+<p>采用车体右手坐标系，X 指向前铲，Y 向左，Z 向上。孔距 1 L = 8 mm。下式把侧视坐标写作复数 x + iz，因此图中逆时针转动在 Blender 中对应绕 +Y 轴的负角。c、d 是从最低工作位算起的电机输出弧度。模型将输入限制在工作行程内。</p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>驱动段</th>
+<th>MPD 关键行</th>
+<th>运动关系</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>C 输入</td>
+<td>4691、519、544、672</td>
+<td>M 输出 +c，8 齿驱动 24 齿离合，输出 −c/3</td>
+</tr>
+<tr>
+<td>C 纵轴</td>
+<td>675、543、530、527、3734</td>
+<td>两对 16 齿逐级反向，单头蜗杆累计 −c/3</td>
+</tr>
+<tr>
+<td>C 横轴</td>
+<td>3789、3785、206–209、6714</td>
+<td>24 齿蜗轮带动左右两只直角摇臂，累计 −c/72</td>
+</tr>
+<tr>
+<td>D 输入</td>
+<td>4202、518、89、3412</td>
+<td>M 输出 −d，8 齿驱动 24 齿离合，输入叉累计 +d/3</td>
+</tr>
+<tr>
+<td>D 万向节</td>
+<td>7177、7178、7176、7171</td>
+<td>两个叉端夹住十字节，输出叉和蜗杆随上动臂一起摆动</td>
+</tr>
+<tr>
+<td>D 曲柄</td>
+<td>7213、7210、7212、7215、7216</td>
+<td>24 齿蜗轮带动半径 3 L 的双片曲柄，再经 4 L 孔距连杆拉动下臂</td>
+</tr>
+</tbody></table></div>
+<p>两路都采用完整啮合的传动关系。白色离合齿轮的内外件在正常行程内一同旋转，端点按软件限位处理。未模拟离合打滑后的空转、齿隙、弹性和磨损。运动学与主控的电源及负载模型分开。</p>
+<h3>C · 左右同步推铲</h3>
+<p>底盘支点 P = (−1, 3.5)，蜗轮中心 W = (14, 15.5)。直角摇臂的偏置为 (3, −1)。上端销 F = W + (3 − i) exp(iα)，其中 α = −8° + c/72。下端销 E 取以 P 和 F 为中心、半径分别为 √445 L 与 9 L 的两圆交点，选取与原装配同侧的解。这样 E、F 间距固定，长铲臂和整片铲刀一起绕 P 转动。</p>
+<p>第三册的 53178 黄色缸壳包着机械拉杆。9 孔梁提供 8 L 孔距，末端过渡孔再增加 1 L。该结构没有液压伸缩自由度。低端继续降到 −9° 时，32140 摇臂和 4519 横轴已出现接触。高端达到约 79.25° 时，摇臂开始压入 53178 壳体凸起。数值工作区取 −8° 至 78°，保留约 7 mm 最低刃口净高。这个区间是按模型筛查选取的工程限位，未实测原套装的弹性极限。</p>
+<h3>D · 随动蜗杆与两组闭合连杆</h3>
+<p>上动臂轴心 O = (−16, 9.5)，下动臂轴心 B = (−16, 5.5)。上动臂仰角记为 φ，沿后方的单位向量 u = −exp(−iφ)。蜗轮中心 H = O + (5 + 2i)u，耙架上铰点 A = O + (9 + i)u。</p>
+<ol>
+<li>耙架下铰点 G 同时满足 |G − A| = 5 和 |G − B| = √122.4。下臂方向 e = (B − G)/(10.8 + 2.4i)，连杆铰点 J = B − (3.8 + 2.4i)e。小数来自 53.13° 折角梁的 3∶4∶5 投影。</li>
+<li>曲柄销 K 同时满足 |K − H| = 3 和 |K − J| = 4。曲柄相对于上动臂的角度 q = arg((K − H)/u)。</li>
+<li>记输入叉角为 r，输出叉角为 s。由两根十字销互相垂直得到 tan(s) = cos(φ) tan(r)。计算时保留整圈数，同时令 r − r₀ = d/3、s − s₀ = 24(q − q₀)，迭代求解 φ。由此再算出十字节摆角和所有连接件的位置。即使 M 电机等速，倾斜的单万向节仍使输出叉周期性变速。</li>
+</ol>
+<p>下限取 42023 齿尖刚好落到基准面的位置。单独扫描两只 3712 叉端，夹角 52° 时已有部分转相互相干涉，上限保守取 49°。装配中的轴孔正配合、摩擦销和有限精度面片均会影响接触判断。</p>
+ <h2 id="s2">触地点与载荷近似</h2>
+<p>标准 Python 可以直接导入 机构求解器。几何函数无需 Blender 或 NumPy。</p>
+<ul>
+<li><code>tips(c,d)</code> 返回前后两组 (x, z, k)。x、z 用米，k = dz/d电机角，用米每弧度。铲刃在两条底边之间切换，以实际最低者为准。</li>
+<li><code>surface_points(c,d)</code> 返回两组 (x, y, z, k) 列表，顺序固定。前路有两对刃角、五处铲唇、四处侧翼和两处铲臂底边，共 15 点。后路对三齿的前后底沿各取左右端点，共 12 点。适合主控按地形再算机身姿态和接触反力。有限采样无法覆盖窄缝和所有凹凸表面。</li>
+<li><code>pose(c,d)</code> 返回前后摆臂角、曲柄角及净高。<code>ToolRig.pose(c,d,frame)</code> 烘焙动作，<code>bind(objects)(c,d)</code> 实时更新克隆，其余两路履带信号由主装配处理。</li>
+<li>以 BFC 有向三角面组成的四面体估计体积，统一假设密度 1.05 g/cm³。前铲及其摇臂、双拉杆约 313 g，后耙及随动连杆、蜗杆约 77 g，不计固定电机和车架。按各件质心抬升量折算到工具低点，前路重力等效质量约 219–248 g，后路约 59–61 g。估算忽略材料差异、单件自身转动惯量和开口网格误差，未进行实物称量。</li>
+</ul>
+ <h2 id="s3">复核结果</h2>
+<p>工具校验脚本独立于图形界面。已有 <a href="../research/dozer/tools_report.json">JSON 报告</a>来自禁用脚本自动执行后重新打开完整 11 号机台的测试。</p>
+
+<ul>
+<li>解析测试扫描 2,049 组输入，检查前后连杆闭合、单调升程、端点限位和全部地形候选点的解析导数。最大约束残差小于 10⁻¹² L 或弧度。</li>
+<li>Blender 回读第 1 至 241 帧，逐帧比较 20 个烘焙节点和实时克隆。局部矩阵一致。扫描铲刀与耙架共 106,812 个网格顶点，净高最大误差低于 0.000008 mm，销轴闭合偏差低于 0.000021 mm。数值误差仅反映模型内部一致性。</li>
+<li>六对齿轮各测 98 组相位。四对圆柱齿轮无相交样本。两组蜗杆副的原始面片分别有 17、25 组浅接触，诊断时将蜗杆半径内收 0.025 mm 后均消失。另将与摇臂共面的缸壳侧壁横移 0.001 mm 排除共面误报，五对重点限位件均无干涉样本。所有诊断偏移仅施加于测试用副本，场景保留原始面片。抽样检查不等于全行程的实体碰撞证明。</li>
+<li><a href="../research/dozer/tools.html">交互图</a>在每路行程内取 361 个解，滑块可独立操作，也可按工作区的抬升节奏联动。722 个高度读数与计算值的最大差异小于 0.005 mm，来自两位小数显示。</li>
+</ul>
+
+<footer class="spaced"><a href="spider-drive.html">‹　八足蜘蛛的实时步态</a><a href="catalog.html">›　32 份静态装配</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

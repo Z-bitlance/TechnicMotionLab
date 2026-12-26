@@ -1,0 +1,159 @@
+{
+  "02": {
+    "samples": 8192,
+    "points": 24,
+    "drive_m_per_motor_rad": [
+      0.0007277170144847644,
+      0.00244567
+    ],
+    "travel_per_crank_rev_m": 0.1097371404766861,
+    "flat_ground_contact_gap_m": 7.105427357601002e-18,
+    "planted_contact_slip_m": 6.938893903907228e-17,
+    "max_point_jump_m": 4.2951459509152357e-05,
+    "reversal_residual": 0.0,
+    "point_envelope_at_b_zero_m": [
+      [
+        -0.13159999960142602,
+        -0.092,
+        0.0
+      ],
+      [
+        0.13959999960142602,
+        0.092,
+        0.07999999960142602
+      ]
+    ],
+    "body_z_m": [
+      0.0152,
+      0.059999999601426025
+    ],
+    "pose_plus_increment_us": 11.1,
+    "ticks_with_positive_yaw": 467
+  },
+  "05": {
+    "samples": 8192,
+    "points": 16,
+    "drive_m_per_motor_rad": [
+      0.0021818098951917847,
+      0.0
+    ],
+    "travel_per_crank_rev_m": 0.07996750927974713,
+    "flat_ground_contact_gap_m": 1.4210854715202004e-17,
+    "planted_contact_slip_m": 5.551115123125783e-17,
+    "max_point_jump_m": 2.993869944497619e-05,
+    "reversal_residual": 0.0,
+    "point_envelope_at_b_zero_m": [
+      [
+        -0.07853132123491932,
+        -0.06,
+        0.0
+      ],
+      [
+        0.07559824998591262,
+        0.06,
+        0.039920967019876824
+      ]
+    ],
+    "body_z_m": [
+      0.06316980890656623,
+      0.08112530092678634
+    ],
+    "pose_plus_increment_us": 9.55,
+    "ticks_with_positive_yaw": 0
+  },
+  "tail": {
+    "skidding_turn_m_per_motor_rad": 0.0024456670544367814,
+    "skidding_turn_per_tail_rev_deg": 15.372881470630427,
+    "skidding_turn_integral_deg": 15.37300612624362,
+    "contact_fraction": 0.36333465576171875,
+    "pitch_peak_deg": 2.6365774102867885,
+    "airborne_yaw_rad": 0.0
+  },
+  "terrain": {
+    "02": {
+      "HILL": {
+        "samples": 801,
+        "peak_absolute_tilt_deg": 13.999993029984658,
+        "max_point_penetration_m": 2.7755575615628914e-17
+      },
+      "WAVE": {
+        "samples": 801,
+        "peak_absolute_tilt_deg": 2.8115419740674272,
+        "max_point_penetration_m": 1.734723475976807e-18
+      },
+      "ICE": {
+        "samples": 801,
+        "peak_absolute_tilt_deg": 0.0,
+        "max_point_penetration_m": 0.0
+      },
+      "SPLIT": {
+        "samples": 801,
+        "peak_absolute_tilt_deg": 0.0,
+        "max_point_penetration_m": 0.0
+      }
+    },
+    "05": {
+      "HILL": {
+        "samples": 801,
+        "peak_absolute_tilt_deg": 13.999961837203005,
+        "max_point_penetration_m": 2.7755575615628914e-17
+      },
+      "WAVE": {
+        "samples": 801,
+        "peak_absolute_tilt_deg": 5.027518481843789,
+        "max_point_penetration_m": 1.734723475976807e-18
+      },
+      "ICE": {
+        "samples": 801,
+        "peak_absolute_tilt_deg": 0.0,
+        "max_point_penetration_m": 0.0
+      },
+      "SPLIT": {
+        "samples": 801,
+        "peak_absolute_tilt_deg": 0.0,
+        "max_point_penetration_m": 0.0
+      }
+    }
+  },
+  "physics_default_8s": {
+    "02": {
+      "forward": {
+        "x_m": 0.13423229059924677,
+        "y_m": 0.0,
+        "yaw_deg": 0.0
+      },
+      "reverse": {
+        "x_m": -0.18581503505902972,
+        "y_m": 0.0,
+        "yaw_deg": 0.0
+      },
+      "left": {
+        "x_m": 0.16757134929721199,
+        "y_m": 0.031298944954929325,
+        "yaw_deg": 115.76464046376462
+      },
+      "right": {
+        "x_m": 0.17175136677865888,
+        "y_m": -0.033162848021514174,
+        "yaw_deg": -118.8753109068606
+      },
+      "tail_without_ground": {
+        "x_m": 0.0,
+        "y_m": 0.0,
+        "yaw_deg": 0.0
+      }
+    },
+    "05": {
+      "forward": {
+        "x_m": 0.27541341118037393,
+        "y_m": 0.0,
+        "yaw_deg": 0.0
+      },
+      "reverse": {
+        "x_m": -0.28576385347516253,
+        "y_m": 0.0,
+        "yaw_deg": 0.0
+      }
+    }
+  }
+}

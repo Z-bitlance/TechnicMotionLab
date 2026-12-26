@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>从遥控指令到足端运动 · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#curves">← 返回工坊</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　02</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html" aria-current="page">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　02</div>
+<h1>从遥控指令到足端运动</h1>
+<ul class="notetoc"><li><a href="#s0">一分钟复现</a></li><li><a href="#s1">电机数据与适用域</a></li><li><a href="#s2">位置伺服 88004</a></li><li><a href="#s3">两类外置动力盒</a></li><li><a href="#s4">路面、接触与负载</a></li><li><a href="#s5">坡中起步与复试</a></li><li><a href="#s6">怎样看对照数据</a></li></ul><p><a href="../index.html">工坊首页</a> · <a href="../index.html#curves">电机曲线</a> · <a href="../index.html#lab">对照试验</a> · <a href="../index.html#compare">导入本地 CSV</a> · <a href="../physics/calibration.csv" download="">标定表</a> · <a href="../physics/checks.json">核验结果</a></p>
+<p>这个模型回答的是在相同机构、相同指令下，换电源、加重、调 PWM、改变路面时，转速、行程与打滑会怎么变。Blender 负责三维几何和控制台，独立 Python 求解器按 240 Hz 计算。固定时间步长为 1/240 秒。实时界面会根据实际刷新间隔补算多步，单次事件最多计入 0.12 秒，再乘显示倍率。电脑很忙时仿真钟可能落后于墙钟。验证时应使用导出记录里的 <code>seconds</code>。</p>
+ <h2 id="s0">一分钟复现</h2>
+<ol><li>打开<a href="../index.html#P01">遥控底盘上坡</a>，点击曲线定位，同步看母线电压、转速和前进距离。</li>
+<li>在<a href="../index.html#grade">坡中起步</a>选择 01，保持坡度不变，比较 0 和 200 g 两档附重。再换驱动方式，观察轴端功率和净进给。</li>
+<li>打开<a href="../index.html#P15">推土机脱困</a>，切换电机转速、滑差和铲具离地高度。可以下载 CSV 并在<a href="../index.html#compare">对比页</a>读数。</li>
+<li>台架演示按观察需要编排，试跑则按电机工作点积分。比较负载时请用试跑读数。</li></ol><h2 id="s1">电机数据与适用域</h2>
+<p>输入来自 <a rel="noreferrer" target="_blank" href="https://www.philohome.com/motors/motorcomp.htm">Philippe Hurbain 的 9 V 电机台架</a>。表格列出用于模型的数字，电流为电机端安培，扭矩为电机内置减速箱输出端的 N·cm。搭建时另加的齿轮比在后续机构层处理。</p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>PF 元件</th>
+<th align="right">9 V 空载 rpm / A</th>
+<th align="right">9 V 堵转 N·cm / A</th>
+<th align="right">带载 N·cm</th>
+<th>各端电压下的实测转速与电流，依次为 V / rpm / A</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>M 8883</td>
+<td align="right">405 / 0.065</td>
+<td align="right">11 / 0.85</td>
+<td align="right">3.63</td>
+<td>4.5 / 73 / 0.28，7 / 185 / 0.29，9 / 275 / 0.31</td>
+</tr>
+<tr>
+<td>L 88003</td>
+<td align="right">390 / 0.12</td>
+<td align="right">18 / 1.30</td>
+<td align="right">6.48</td>
+<td>4.5 / 67 / 0.46，6 / 138 / 0.47，7.5 / 203 / 0.48，9 / 272 / 0.49</td>
+</tr>
+<tr>
+<td>XL 8882</td>
+<td align="right">220 / 0.08</td>
+<td align="right">40 / 1.80</td>
+<td align="right">14.50</td>
+<td>4.5 / 43 / 0.52，7 / 100 / 0.54，9 / 146 / 0.55</td>
+</tr>
+</tbody></table></div>
+<p><a rel="noreferrer" target="_blank" href="https://www.lego.com/en-at/themes/power-functions/element-spec">LEGO Power Functions 器件页</a>给出产品典型值。模型的带载、空载和堵转取自同一组试验系列，因此与产品页标称值可能不同。每台电机空载电流、机械损耗和温度也不同。堵转数据只用来估计边界。原测试作者明确指出扭矩的这类测量精度较低。</p>
+<p><strong>计算方法</strong></p>
+<ul>
+<li>先对带载测试点的电压分段线性插值。空载转速、堵转扭矩、堵转电流按 9 V 基准随电压缩放。空载电流在 4.5–9 V 按额定测值近似。4.5 V 以下把最低带载点的速度、扭矩、电流和空载电流按比例降至零，属于外推。</li>
+<li>在给定电机端电压下，以堵转、实测带载、空载三点形成两段折线。车间页面按给定负载反算速度与电流。驾驶求解器从瞬时轴速求可用扭矩和电流。轴端功率 <code>P = τ × ω</code>，其中 <code>ω = rpm × 2π / 60</code>，<code>τ</code> 换为 N·m。9 V 带载点对应 M 约 1.045 W、L 约 1.846 W、XL 约 2.217 W。</li>
+<li>把机构反力矩折算到电机轴后，加上轴阻力、黏性摩擦和估算转动惯量，用半隐式欧拉法积分。静摩擦能把小于阈值的速度压回零。反转中电机尚未改变转向时，制动力矩按堵转上限近似，机械功率可能短时为负。带电下坡超出空转转速时，电机产生阻尼。未将这部分功率回充电池。</li>
+<li>单机 <code>n_W</code> 是各电机的有符号轴端功率。仪表上的 <code>output_W</code> 只加总正向输出。电池能量是 <code>pack_V × pack_A</code> 按仿真时间积分后换算的 Wh。它不包含假设电池内阻的发热。速度、角度与升降均取电机输出轴，前后轴承、齿轮、履带仍有后续损耗。</li>
+</ul>
+<p><a rel="noreferrer" target="_blank" href="https://brickexperimentchannel.wordpress.com/2023/11/15/characteristics-of-lego-parts/">另一组公开实测</a>使用装有碱性电池的 8881 盒。将作者公布的盒端电压当作电机端电压做独立数量级核对，M、L、XL 空载速度相对差约 +1.25%、−0.62%、−2.22%。堵转电流差约 +7.04%、−3.14%、−6.67%。若把同表的堵转电压直接用于扭矩外推，估值比报道低约 45%–48%。电池端与电机端、起动峰值与静止测量的条件没有统一，因此后者只是粗略对照。请在低速大扭矩判断中留出不确定范围。<a href="../physics/comparison.csv" download="">独立对照数据</a>包含两组数据的出处和具体算式所用电压。</p>
+<p><a href="benchfit.html">用现有实测数据校正</a>可以对每根直流电机轴单独拟合转速、扭矩和电流倍率。校正后仍用同一套联立供电模型。调校面板的「还原」会恢复公开曲线。</p>
+ <h2 id="s2">位置伺服 88004</h2>
+<p><a rel="noreferrer" target="_blank" href="https://www.philohome.com/pf/pf.htm">PF 信号说明</a>和<a rel="noreferrer" target="_blank" href="https://www.philohome.com/pfservo/pfservo.htm">伺服负载测试</a>区分供电线与 C1、C2 控制信号。场景中的 88004 通过专用四线适配部件供电并接收位置指令。M、L、XL 的两线调速不能直接套在伺服上。</p>
+<ul>
+<li>每边 7 档，加中位共 15 档。06 直线仪用 ±90°，01 车架受齿条行程约束，只取 ±4 档，输出轴 ±51.43°，车轮约 ±20.05°。松开控制时目标回中。</li>
+<li>9 V 时起动延迟约 0.12 秒，轻载转过 90° 再用约 0.12 秒。重载下大部分转动保持相近速度，末段收敛变慢。在 8.5 N·cm 下，参考试验有约 0.6 A 的瞬间电流。12.8 N·cm、9 V、180° 行程的目标时间约 1.7 秒。</li>
+<li>仿真用分段减速函数拟合上述现象，末段区间、回驱阈值 0.105 N·m 和阻尼均为估计。指针到位后，较重的悬挂负载可以把它推回。舵机被阻挡时最多维持约 0.20 秒高电流后卸力，改变目标可重新动作。此处近似了控制行为，无法预测真实过热、损坏或具体寿命。</li>
+<li>运动阻力和重力方向分别处理。垂直负载可能协助下行。普通转向按克服轮胎摩擦处理，卸力后没有额外的重物驱使其反向。</li>
+</ul>
+ <h2 id="s3">两类外置动力盒</h2>
+<p><a href="pods.html">拼装尺寸、装配与走线</a> · <a href="pods-dozer.html">四电机推土机</a> · <a href="pods-insect.html">六足机</a></p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>模式</th>
+<th>接收与驱动</th>
+<th>操作</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2.4 GHz</td>
+<td>A、B、C、D 四口，电池与接收器一体。初始为三态，允许改为比例式</td>
+<td>每个口可独立正转、停止、反转。三态对输入绝对值超过 2% 的指令给满量程</td>
+</tr>
+<tr>
+<td>ESP32</td>
+<td>C3 SuperMini、2S 电池与 TB6612FNG。单板提供 A、B 两路，11 号用双板四路。伺服走独立适配器</td>
+<td>PWM 百分比、上限与死区。启用摇杆后可调起步值、响应指数。切向时扣除已经回零的时间，余下的 0.20 秒滑行</td>
+</tr>
+<tr>
+<td>两者通用</td>
+<td>通过指定底座安装，替换原电源部件。接线页换口时，原占用端口互换，模型里的线束同步变化</td>
+<td>每路可反向。丢失指令超过 0.60 秒会清零。控制台里的「模拟丢信号」用于测试此过程。每个有效通信步的末端视为收到一次心跳，失联第 145 步开始清零</td>
+</tr>
+</tbody></table></div>
+<p><a rel="noreferrer" target="_blank" href="https://inshobby.com/en-eu/products/cada-pro-power-system-pack-s059-001">CaDA 组合包</a>和<a rel="noreferrer" target="_blank" href="https://decadastore.com/blogs/news/cada-supercar-r35-c61020w?page=3">厂方的四路接收示例</a>用于确定四路遥控拓扑。<a rel="noreferrer" target="_blank" href="https://reluctantcitydwellers2.wordpress.com/2025/01/30/mould-king-4-0-v2-battery-box-teardown-lego-alternative/">一份 Mould King 4.0 V2 拆解</a>记录了比例指令和约 5 V 输出。控制台给出直通和「母线限压 5 V」两种等效电路。外壳、接口顺序、重量、电阻、无线看门狗及调速响应均为可试验的代表性设计，不能据此辨认某一款实物的电气参数或通信协议。</p>
+<p>ESP32-C3 调速模型采用 20 kHz PWM 的平均电压。普通百分比模式按指令乘以 PWM 上限。可选摇杆模式先扣除死区，再将 0 到 1 的有效幅度按 32 档幂曲线做线性插值，映射到起步值与上限之间，四舍五入至 1%。正负方向对称。起步值大于上限时自动取上限。比如示例 P12 中的死区为 10%，起步 18%，指数 1.45。可以从低速逐渐加大，再回中、反转。</p>
+<p><a rel="noreferrer" target="_blank" href="https://www.espressif.com/en/products/socs/esp32-c3">ESP32-C3 器件资料</a>与<a rel="noreferrer" target="_blank" href="https://toshiba.semicon-storage.com/info/TB6612FNG_datasheet_en_20141001.pdf?did=10660&amp;prodName=TB6612FNG">东芝 TB6612FNG 数据表</a>用于选取结构与典型导通电阻。数据表的 1.2 A 平均、3.2 A 峰值有测试条件与时间限制。XL 的台架堵转电流就可能超过前一个数值。模拟器允许显示超出这个范围的需求，便于识别异常工况。没有实现芯片温升、热停机、保险丝或电芯保护曲线。这里的拼装仅限于虚拟试车，不发送无线信号，也不向开发板写入固件。</p>
+<h3>电池压降如何影响多个电机</h3>
+<ol>
+<li>控制台设置的是开路电压 <code>Voc</code>，默认 7.4 V。<code>Vpack = Voc − Ipack × Rpack</code>，其中内阻及线阻默认合计 0.28 Ω，可调。选择 5 V 时，取 <code>Vbus = min(5, Vpack)</code>，估算转换效率为 91%。</li>
+<li>普通直流电机使用 <code>Vm = max(0, abs(duty) × Vbus − Im × Rbridge)</code>。无线盒估计 0.24 Ω，TB6612FNG 通路取 0.50 Ω 典型值。伺服由母线单独供电，方向和目标位置通过控制信号表达。</li>
+<li>汇总各电机的 <code>abs(duty) × Im</code>、伺服电流与控制板待机电流。待机预算为 RF 22 mA、ESP 单板 58 mA、双板 61 mA。启用降压时按功率折算电池电流。每个时间步内反复更新桥臂压降和电池压降，最多迭代 48 次，目标残差 1 µV。满足精度后才推进机械状态。这样加速一台电机会影响另一台的供电。</li>
+<li>电池不随时间改变开路电压。7.4 V、8.4 V 和 5 V 选项便于做同一负载的对照。电芯剩余容量、射频距离和丢包概率没有实测依据，未据此预测续航或通信距离。</li>
+</ol>
+ <h2 id="s4">路面、接触与负载</h2>
+<p>场地几何与动力学使用同一坐标。沿机头向前为 +X，向左为 +Y。长度、时间、力矩分别用 m、s、N·m。Blender 里 1 单位等于 8 mm。试车区域的 X 为 −0.60 至 3.40 m，Y 为 ±0.98 m，终点在 3 m。下表的系数都是建模假设。需要用实物滑行和爬坡试验重新拟合。</p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>场地</th>
+<th>几何或材料</th>
+<th>附着系数 / 滚阻系数</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>标定直道</td>
+<td>平整橡胶面，方格 100 mm</td>
+<td>0.78 / 0.028</td>
+</tr>
+<tr>
+<td>可调爬坡</td>
+<td>0–32°，0.40–1.38 m 上坡，平台后下坡，坡折点有 100 mm 平滑过渡</td>
+<td>0.84 / 0.050</td>
+</tr>
+<tr>
+<td>交错波纹</td>
+<td>左右相位不同，峰谷高差 8 mm，周期 175 mm</td>
+<td>0.60 / 0.067</td>
+</tr>
+<tr>
+<td>低附着带</td>
+<td>0.50–2.60 m 为低摩擦区</td>
+<td>0.065 / 0.009</td>
+</tr>
+<tr>
+<td>左右异面</td>
+<td>0.32–2.75 m，左侧湿滑，右侧粗糙</td>
+<td>0.13 / 0.014 与 0.84 / 0.050</td>
+</tr>
+<tr>
+<td>绕桩试车</td>
+<td>三个半径 83 mm 的柱体，纵向间距 850 mm</td>
+<td>同直道</td>
+</tr>
+<tr>
+<td>定置测功台</td>
+<td>06、07、08、09 固定基座。调节轴阻力和等效载荷</td>
+<td>用各自的机构方程</td>
+</tr>
+</tbody></table></div>
+<p><strong>行驶模型</strong>　按轮胎、履带或足端当前探针高度拟合支承面，再提升到最低探针不穿入表面。按各侧支点计算附着上限和阻力。纵向牵引取决于轮地速度差并受正压力限制。纵向和侧向共用摩擦圆。坡向重力、滑行阻力、偏航惯量及电机反扭矩共同决定下一步。车体外包络与限位柱、场地边界求首次接触时间，停止继续穿入的运动，可后退解困。模型保留机架、齿轮、杆长、链节、足端的机械关系，未逐个求解销孔间隙、材质弹性、轮胎变形、倾覆和断裂。</p>
+<ul>
+<li>01 用 20∶28 后桥开式差速与前轴转向，牵引受较滑的后轮限制。03、04、11 用两侧独立驱动，向前和转向指令混合后归一化。三态控制器不能产生任意中间档。</li>
+<li>02、03、05、12 用关节解算出的支承位移和机身升降反馈负载。平地画廊把足端距离地面小于 0.10 mm 标成着地。亮色表示几何接触，无法据此直接得出每只脚的压力。02 的底橇和尾拨也计入。12 的一个曲柄周期用 11.52 圈 L 电机，理想进给约 66.28 mm，实际积分会打滑。</li>
+<li>11 额外计算 14 个履带支点、前铲与后耙的 27 个工具支点，求纵向俯仰和支承比例。工具托起机架时，履带有效正压力会下降。铲、耙载荷按 80% 与 20% 分担。没有模拟土壤颗粒、挖掘体积或土堆推力。</li>
+<li>06 加质量相当于在竖直指针上挂重物。07、08 对应吊重，包含吊钩自重、卷筒力臂及机械行程限制。07 另有与转速平方相关的桨叶阻力。09 按切削圆的分布载荷与输送阻力折算。07 的起飞、08 的行走和 09 的挖土过程均不在本次试验范围。</li>
+</ul>
+ <h2 id="s5">坡中起步与复试</h2>
+<p><a href="../index.html#grade">按机型、电源和载荷切换 504 组试车</a> · <a href="../physics/grade.csv" download="">下载数据</a></p>
+<p><img loading="lazy" src="../console/pilot-slope.webp" alt="遥控车在坡中静止起步"></p>
+<p><a href="../index.html#grade">坡中起步对照表</a> · <a href="../physics/grade.csv" download="">504 个工况</a></p>
+<p>选「可调爬坡」，勾选「坡中起步」会把原点沿试车台移到 890 mm 处。橙白线标出新起点。点「测 0.75 s」会以当前参数从该点静止起步，发送向前满输入，推进 180 个固定步，保留最后时刻读数。松开后如要继续，请再点「开始遥控」。切换坡度前可在数据页点「设为基准 A」，下次用「复试 B」从新坡度以相同指令计算。</p>
+<p>测试取 7 台机、9 个坡角、2 档附重和 4 种供电设置，共 504 组。默认开路 7.4 V，线阻和内阻合计 0.28 Ω。四种设置为 RF 直通、RF 限 5 V、ESP 上限 100% 和 ESP 上限 60%。11 的铲耙保持低位。统一取水平方向的净进给，超过 +1 mm 标为前进，小于 −1 mm 标为后滑，其余视作接近原位。短时读数受到曲柄初相位影响，特别是慢速足式结构，不能当作最大可爬坡度或持续负载能力。平地助跑进入坡道时，11 的铲刃会先遇到坡脚。坡中起步可单独观察静摩擦和功率，结果会不同。</p>
+<p>在记录中，<code>x_m</code> 是试车台坐标，<code>start_x_m</code> 是起点，<code>progress_m</code> 是二者之差。顶部仪表显示电池端 V 和 A，再列出轴端正向机械功率 W。电气输入功率与机械输出功率有损耗和暂态差异。数据页的「累计轴功」按每一个时间步的扭矩和实际角增量算，限位前最后一小段也包含在内。紫色的 A 路线按原始场地坐标投影到 B 的表面。起点不同的试车比较时请读净进给。</p>
+ <h2 id="s6">怎样看对照数据</h2>
+<p><a href="../physics/benchmark.csv" download="">255 组对照记录</a>采用三组工况，RF 满量程、ESP 满量程和 ESP 60% 上限。每台行走机以相同时间测试六种场地、24° 坡度和两组加重。12 另加 275 g、525 g 两档，参考<a rel="noreferrer" target="_blank" href="https://frankvandermost.com/mocs/insect-walker-v2/">原作者 V2 的称重记录</a>。作者描述 275 g 附近几乎停步的是 V1。V2 自重约 650 g，报告最大附加载荷约 525 g。换用本项目较轻的电池盒会改变总重，仿真结果不应用作实物载荷上限。</p>
+<ul>
+<li><code>mass_g</code> 按原机估重，加底座、线束和电源盒，再扣除拆下的原件，最后计入额外载荷。质量清单与机组参数可逐项修改。重心和转动惯量按简化几何估算。</li>
+<li><code>x_mm</code> 是沿试验台的净进给，<code>path_mm</code> 是路径长度，倒车也累计。<code>slip_mm</code> 是接触面纵向相对速度绝对值的积分。<code>mean_rpm</code> 取第一路电机总转角除以总时长换算的有符号平均值，多电机细节见各次 CSV。<code>work_J</code> 在 240 Hz 下对各路正向轴功逐步累加，使用实际转过的角度，包含抵达限位的最后一段行程。<code>battery_Wh</code> 在 240 Hz 逐步计算。</li>
+<li>同机同时间比较更有意义。不同机型试验时长随传动比调整。看慢速机可以调「仿真速度」，它只改变每秒墙钟内计算的物理时间。要比较慢速行驶能力，请改变电压、负载或 PWM。</li>
+<li>标定回归、电源耦合、转向伺服、工具接地检验数值稳定性、几何关系和设定工况。拟合点的重现精度只表示程序复现了选用的数据。若有实测，建议记录同一台电机、同一电池在几组已知负载下的电机端电压、电流、转速与环境温度，再替换曲线并做独立验证。</li>
+</ul>
+
+<footer class="spaced"><a href="start.html">‹　乐高科技组运动工坊</a><a href="benchfit.html">›　逐轴校正与跑偏试验</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

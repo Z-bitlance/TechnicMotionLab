@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八足蜘蛛 · 实时驱动 · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#guide">← 返回工坊</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　19</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html" aria-current="page">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　19</div>
+<h1>八足蜘蛛 · 实时驱动</h1>
+<ul class="notetoc"><li><a href="#s0">运动近似</a></li><li><a href="#s1">检查</a></li><li><a href="#s2">碰撞尺寸及装载估算</a></li></ul><p class="minor">本章记录 Blender 工程的建模与核验过程。网页可查看影片、图解和数据，场景操作需在桌面工坊进行。</p><p><a href="../research/spider/structure.svg">结构卡</a> · <a href="../research/spider/drive_mass.csv" download="">质量表</a> · <a href="../research/spider/drive_bounds.json">包络扫描</a></p>
+<p>实时求解代码沿用<a href="spider.html">单足闭环几何</a>，将左、右 PF M 的累计转角独立输入。两路都以首帧为零，正数均表示前进。朝向使用右手坐标系，X 向前，Y 向左，Z 向上。</p>
+<ul>
+<li><code>pose("03", a, b)</code> 返回八足最低点、机架高度和倾角，以及两路每弧度的平均行程。坐标均为米，角度均为弧度。八足名称和顺序与 <a href="../research/spider/contacts.csv" download="">CSV</a> 对应。控制周期内先求所有刚性连杆，再根据 LDraw 32123ac01 橡胶垫外轮廓的 16 边形求接地面。若一条母线等高，取其中心。</li>
+<li><code>increment("03", a0, b0, a1, b1)</code> 返回机体坐标系中的前进量、侧移量和偏航增量。左、右驱动分别从距地 1.5 mm 内的支撑点估计纵向运动，使用同一橡胶材料点求差以消除最低顶点切换引入的跳动。通过两路角增量的最小二乘拟合求共同的单位行程。右路较快时向左偏航，底盘中心侧移设为零。</li>
+<li><code>bind("03", objects)</code> 接受保留原始层级和名称索引的 Blender 克隆。返回的 <code>apply(a,b)</code> 只驱动机架和机构节点，地形、车辆总位姿和电机动力学交给上层。</li>
+</ul>
+ <h2 id="s0">运动近似</h2>
+<p>接地顺序切换时，Klann 足端会短暂回勾。为避免倒拖造成数值摇摆，沿指令方向保留最小 0.15 mm/rad 的等效行程。接触解退化、估计增益异常、单步输入超过 0.35 rad 或角增量过小时，采用每弧度 7.24878 mm 和 240 mm 等效轮距。这是从平地运动计算出的无滑近似。转向靠各足横向滑动完成，真实打滑、横向力和负载由整机物理模型另行估计。</p>
+ <h2 id="s1">检查</h2>
+<p><a href="../research/spider/drive_motion.json">纯 Python 实测</a>包含一周 2,400 点积分、1,500 组任意初相与正反转组合，共 12,000 个足垫接地检查。直行每周约 227.73 mm。<a href="../research/spider/drive_rig.json">Blender 检查</a>将克隆与主场景八足机构逐帧对齐，比较 241 帧、404 个对象，并直接从八个橡胶垫的实际网格读取最低高度。</p>
+
+
+ <h2 id="s2">碰撞尺寸及装载估算</h2>
+<p>扫描程序按左右曲轴各 2° 的相位分辨率测试 32,400 对组合。<a href="../research/spider/drive_bounds.json">回读结果</a>包含 362 个网格和曲线对象的 435,069 个顶点。坐标原点为曲轴中心的地面投影。正负方向与控制接口一致。</p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>量</th>
+<th align="right">数值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>X 向扫掠范围</td>
+<td align="right">−182.47 至 +182.56 mm</td>
+</tr>
+<tr>
+<td>Y 向扫掠范围</td>
+<td align="right">−196.03 至 +196.03 mm</td>
+</tr>
+<tr>
+<td>Z 向最高点</td>
+<td align="right">220.46 mm</td>
+</tr>
+<tr>
+<td>电池盒离地净高</td>
+<td align="right">22.00 至 27.01 mm</td>
+</tr>
+<tr>
+<td>曲轴中心高度</td>
+<td align="right">106.00 至 111.13 mm</td>
+</tr>
+<tr>
+<td>机架横滚与俯仰</td>
+<td align="right">±1.53° 与 −0.45° 至 +0.50°</td>
+</tr>
+</tbody></table></div>
+<p>建议粗略碰撞盒采用长 370 mm、宽 400 mm、高 225 mm，底面贴地。箱体覆盖摆动腿梁和外伸曲轴。接地依然按八个足垫分别处理。包络按离散平地姿态计算，坡面或障碍前应再经过整机姿态变换。</p>
+<p><a href="../research/spider/drive_mass.csv" download="">质量表</a>逐件列出 BrickLink 目录来源及 LDraw 代号。电源、红外接收器和两台 M 电机按组件计重，插头、出轴和线缆随组件计入。8881 采用整套目录质量替代空盒重量。其余零件连同电气组件合计约 513.4 g。四根支杆参照 <a rel="noreferrer" target="_blank" href="https://alloys.copper.org/alloy/C26000">C26000 黄铜</a>的密度 8.53 g/cm³，假定 0.4 mm 壁厚，合计约 71.27 g。塑料定位环和端挡估算为 1.68 g。按 6 节、<a rel="noreferrer" target="_blank" href="https://data.energizer.com/pdfs/E91NA0426.pdf">每节 23 g 的 E91 碱性 AA 电池</a>计，满装质量约 <strong>0.724 kg</strong>。原作者的管材牌号、壁厚、填充物和实际电池重量均未实测。</p>
+<p>用作控制仿真初值的总机械效率取 0.55。假设单级齿轮传递效率 0.90，轴承与曲柄段 0.85，连杆和支承关节的等效效率 0.72，乘积约 0.55。以上是工程估计，足垫打滑和地面损耗应另外求解。真实效率随负载、速度及装配公差改变。</p>
+
+
+<footer class="spaced"><a href="biped-drive.html">‹　双足与四足的实时步态</a><a href="dozer-tools.html">›　前铲与松土器</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

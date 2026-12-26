@@ -1,0 +1,149 @@
+{
+  "seconds_build": 1.006,
+  "ldraw_mesh_instances": 1402,
+  "distinct_ldraw_parts": 122,
+  "objects": 1450,
+  "blender_actions": 28,
+  "curves_with_native_drivers": 4,
+  "mesh_faces_instanced": 1342511,
+  "mesh_faces_unique": 175695,
+  "licence_headers_checked": 541,
+  "sha256_mpd": "d9c3aa6e0351fd7bcc352e817dafd2c095d4192d7f691ddbb7c5eece03d7237b",
+  "source_rigid_placement_count": 1401,
+  "all_source_ids_colours_preserved_except_motor_split": true,
+  "mesh_reference_marks": 30,
+  "battery_mount_triangle_hits_by_OMR_line": {
+    "824": 0,
+    "829": 0,
+    "239": 0,
+    "241": 0,
+    "12557": 0,
+    "12558": 0,
+    "12613": 0,
+    "12614": 0
+  },
+  "tail_fairing_mirror_error_mm": 0.0,
+  "rigid_mesh_bounds_L_frame_1": [
+    [
+      -44.50199890136719,
+      -13.5,
+      0.0
+    ],
+    [
+      44.501686096191406,
+      13.5,
+      63.34540557861328
+    ]
+  ],
+  "cord_measures": {
+    "起升绳与滑轮_polyline_mm": 1783.262,
+    "变幅滑轮组_polyline_mm": 977.875
+  },
+  "triangle_contacts_61_samples_OMR_lines": {
+    "1020-991": 31,
+    "992-781": 35,
+    "992-793": 37,
+    "789-231": 40,
+    "1015-1019": 42,
+    "12097-12092": 31
+  },
+  "pairs_sampled": [
+    [
+      817,
+      816
+    ],
+    [
+      1015,
+      1019
+    ],
+    [
+      1022,
+      809
+    ],
+    [
+      809,
+      1036
+    ],
+    [
+      1036,
+      813
+    ],
+    [
+      813,
+      835
+    ],
+    [
+      809,
+      811
+    ],
+    [
+      811,
+      838
+    ],
+    [
+      1020,
+      991
+    ],
+    [
+      992,
+      781
+    ],
+    [
+      992,
+      793
+    ],
+    [
+      781,
+      785
+    ],
+    [
+      793,
+      796
+    ],
+    [
+      796,
+      788
+    ],
+    [
+      789,
+      231
+    ],
+    [
+      12097,
+      12092
+    ],
+    [
+      838,
+      806
+    ],
+    [
+      12246,
+      806
+    ]
+  ],
+  "blender_version": "5.3.1",
+  "scripts_enabled": false,
+  "seconds_for_241_checks": 1.261,
+  "master_clock_forward_pause_reverse_retimed": true,
+  "max_error": {
+    "shaft_rad": 3.808253026704733e-06,
+    "cord_mm": 2.762560740166009e-06,
+    "lift_mm": 1.5229862071919342e-05,
+    "rope_budget_mm": 1.1368683772161603e-13,
+    "sheave_rad": 9.065367230221e-07,
+    "trimmed_cable_endpoint_mm": 0.00310641224732248,
+    "span_end_mm": 5.936107938739157e-05,
+    "span_section_L": 2.011656559108843e-07,
+    "loop_matrix": 0
+  },
+  "peak_abs_rpm": [
+    360.001,
+    216.001,
+    360.001,
+    45.0
+  ],
+  "motion_mm": {
+    "wound": 91.15823,
+    "lift": 45.87061
+  }
+}

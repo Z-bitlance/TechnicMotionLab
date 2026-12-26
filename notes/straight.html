@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>06　伺服直线连杆仪 · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#06">← 回到 直线连杆仪</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　12</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html" aria-current="page">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　12</div>
+<h1>06　伺服直线连杆仪</h1>
+<ul class="notetoc"><li><a href="#s0">几何来源与改造</a></li><li><a href="#s1">为什么走直线</a></li></ul><p class="minor">本章记录 Blender 工程的建模与核验过程。网页可查看影片、图解和数据，场景操作需在桌面工坊进行。</p><p><a href="../motion/06.mp4">8 秒循环</a> · <a href="../stills/06.webp">高清图</a></p>
+<p>选择「正视量程」看红色游标。按钮可以固定伺服位置，点击「复位」恢复循环。第 61 帧是上止点，第 181 帧是下止点，中位在第 1 和 121 帧。蓝绿色线和刻度是可隐藏的量测标记，输出点不受导轨约束。</p>
+ <h2 id="s0">几何来源与改造</h2>
+<p><a rel="noreferrer" target="_blank" href="https://github.com/kovzol/lego-linkages#peaucelliers-linkage">Zoltán Kovács 的 LEGO Linkages 项目</a>展示了 Peaucellier 直线机构，可对照<a rel="noreferrer" target="_blank" href="https://www.geogebra.org/m/dhpbsjdB">交互几何图</a>。本项目取其 8L、4L、3L 的孔距关系，自编三维求解器，并把手动机构改成伺服输入。仓库的 GPL-3.0 许可留在<a href="../research/straight/REFERENCE-LICENSE.txt">参考文件</a>中。未导入该项目的程序或整套 CAD。</p>
+<p><a rel="noreferrer" target="_blank" href="https://www.lego.com/en-us/product/power-functions-servo-motor-88004">LEGO 88004</a>按 LDraw 99498 组件分为 10130c01 机身和 10152 贯通输出轴。使用两片 32449 薄梁并排作 3L 曲柄，支架、支撑梁、浮动指针与标尺为本次设计。电线终止于一个可见 PF 插头，假设外接控制器。按 <a rel="noreferrer" target="_blank" href="https://www.lego.com/en-at/themes/power-functions/element-spec">PF 元件说明</a>采用向两侧各转 90° 的范围。把中位及每侧七档理想化为等间距位置，动画另加档间缓动，没有测量真实角度误差。</p>
+ <h2 id="s1">为什么走直线</h2>
+<p>取固定心轴为 O，水平、竖直坐标分别为 x、z，以 L 为单位。伺服中心在 (3, 0)，输入销 P 的坐标为 (3 + 3 cos θ, 3 sin θ)。两根 8L 摇杆和四根 4L 菱形边使 O、P、Q 共线，并满足 OP × OQ = 8² − 4² = 48。于是</p>
+<ul>
+<li>Q 的水平坐标为 8L，整个行程保持不变。</li>
+<li>Q 的竖直坐标为 8 tan(θ/2) L。角度为 ±90° 时到达 ±8L，即 ±64 mm。</li>
+<li>两个端点相距 128 mm。固定心轴离桌面 76 mm，游标中心高度在 12–140 mm 之间。</li>
+</ul>
+<p>世界坐标的 x 值比上述局部坐标小 4L。场景将各层梁放在不同深度的轴上，转角由圆交点和各杆端点计算。第 06 组<a href="../verification.json">验证记录</a>从实际 Blender 对象回读铰点、横向偏移、角度与行程关系。数据为几何计算值。未验证电机承载、轴系间隙或绘图精度。</p>
+
+<footer class="spaced"><a href="walker.html">‹　05　Walker1 四足</a><a href="heli.html">›　07　42052 共轴直升机</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

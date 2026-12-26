@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>双足行走器 · Brick Experiment Channel · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#02">← 回到 双足行走器</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　08</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html" aria-current="page">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　08</div>
+<h1>双足行走器 · Brick Experiment Channel</h1>
+<ul class="notetoc"><li><a href="#s0">看传动</a></li><li><a href="#s1">依据与假设</a></li><li><a href="#s2">运动学检查</a></li></ul><p class="minor">本章记录 Blender 工程的建模与核验过程。网页可查看影片、图解和数据，场景操作需在桌面工坊进行。</p><p><a rel="noreferrer" target="_blank" href="https://brickexperimentchannel.wordpress.com/2025/09/28/5-lego-walkers/">Brick Experiment Channel 的实机</a>左右两只宽脚同步抬落。足板触地时，四根曲柄抬起机架向前走。机架底面落地后，两只脚绕到机架上方，随后转到前方。机尾有另一台电机，橙色拨杆扫过地面时会把机尾推向一侧。<a rel="noreferrer" target="_blank" href="https://www.youtube.com/watch?v=LOJuK3eR8FM&amp;t=78s">作者视频从 01:18 开始演示这一款</a>。</p>
+ <h2 id="s0">看传动</h2>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>机构</th>
+<th>动力路径</th>
+<th>观察方法</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>行走</td>
+<td>M1 → 20 齿对 20 齿 → 一根纵向组合轴 → 两个单头蜗杆分别驱动两个 24 齿蜗轮</td>
+<td>机身右侧的两个透明齿轮箱内，前后横轴每转一圈，M1 转 24 圈。两组蜗杆并联。</td>
+</tr>
+<tr>
+<td>足板</td>
+<td>前后两根 12L 横轴 → 四根 7L 曲柄 → 左右各一对连成整体的 5×11 面板</td>
+<td>同一侧的上下支点间距都为 16L。两曲柄同相转动时，足板保持与机架平行。</td>
+</tr>
+<tr>
+<td>转向</td>
+<td>M2 → 12 齿对 12 齿 → 8 齿对 24 齿 → 尾拨</td>
+<td>尾拨每转一圈，M2 转三圈。第 47–53 和 165–171 帧是拨杆触地段。</td>
+</tr>
+</tbody></table></div>
+<p>播放 1–240 帧可以看到完整的 8 秒往返。第 1–16、82–136 和 202–240 帧由足板支承，第 17–81 和 137–201 帧由机架支承。第 49、169 帧足板相对机架升至最高，第 109 帧机架升至最高。M1 在足板上摆时继续工作，M2 同时拨尾。两台电机的演示峰值分别设为约 380、265 转/分。</p>
+<p>齿轮上的异色齿和纵轴接头的色条用来观察转角。可以在大纲视图暂时隐藏 <code>6588 · 透明箱盖</code> 检查齿形。动画由 机构求解器 统一计算并烘焙成关键帧，打开成品即可播放。手动修改单个从动件的关键帧会打破同步关系。</p>
+ <h2 id="s1">依据与假设</h2>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>依据</th>
+<th>在场景中的处理</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a rel="noreferrer" target="_blank" href="https://brickexperimentchannel.wordpress.com/wp-content/uploads/2025/09/walker_2_legged_version_comparison.jpg">作者的版本对照照片</a>与<a rel="noreferrer" target="_blank" href="https://brickexperimentchannel.wordpress.com/wp-content/uploads/2025/09/walker_2_legged_motion.webp">行走动图</a></td>
+<td>采用上图的 BuWizz 版本，保留双电机反向并置、单侧双蜗杆箱、另一侧外伸支承和宽足板。机架从红色改为黄橙色，以便分辨传动。</td>
+</tr>
+<tr>
+<td><a rel="noreferrer" target="_blank" href="https://brickexperimentchannel.wordpress.com/wp-content/uploads/2025/09/walker_2_legged_foot_path.jpg">作者的足端轨迹图</a>与<a rel="noreferrer" target="_blank" href="https://brickexperimentchannel.wordpress.com/wp-content/uploads/2025/09/walker_2_legged_frame_path.jpg">机架轨迹图</a></td>
+<td>以 4L 宽的 6588 作为尺标，图上壳宽约 110 像素，两横轴相距约 435 像素，足端轨迹半径约 195 像素。据此取整为 16L、7L。曲柄由一根 6L 十字轴和两端的圆眼接头组成，足踝再用 1L 轴套配合 65249 长销，使转动中的接头避开地面。</td>
+</tr>
+<tr>
+<td><a rel="noreferrer" target="_blank" href="https://brickexperimentchannel.wordpress.com/wp-content/uploads/2025/09/walker_2_legged_motion_turning.webp">作者的转向动图</a></td>
+<td>依据影像可见齿形和轴距选取模型的齿数。按 2.5L、1.5L、2L 三组平行轴距布置 20/20、12/12、8/24 齿轮。支架、销钉、内部层叠、尾拨接触面和线缆走向由本次重构补全。</td>
+</tr>
+<tr>
+<td><a rel="noreferrer" target="_blank" href="https://www.lego.com/en-us/product/lego-power-functions-m-motor-8883">LEGO 8883</a>与<a rel="noreferrer" target="_blank" href="https://www.bricklink.com/catalogItemInv.asp?S=8883-1&amp;viewCodes=Y">BrickLink 零件表</a></td>
+<td>两台 Power Functions M 电机使用 LDraw 58120 对应的 59143c01 机身和独立旋转的 47157 输出轴套。PF 插头采用 58124c01。</td>
+</tr>
+<tr>
+<td><a rel="noreferrer" target="_blank" href="https://buwizz.com/tech-specs/">BuWizz 2.0 规格</a></td>
+<td>黑色接收器兼电池盒为第三方附件，按 8×4 凸点、3 砖高近似建模，仅复原外壳和可见接口。</td>
+</tr>
+</tbody></table></div>
+<p>作者在<a rel="noreferrer" target="_blank" href="https://brickexperimentchannel.wordpress.com/2024/11/30/partlists-and-instructions/">资源索引</a>提供搭建图、零件表和 Studio 文件，并在<a rel="noreferrer" target="_blank" href="https://brickexperimentchannel.wordpress.com/about/">作者回复</a>中指向 <a rel="noreferrer" target="_blank" href="https://rebrickable.com/mocs/MOC-218691/BrickExperimentChannel/2-legged-walker/">MOC-218691</a>。本次读取了原作者公开的照片、轨迹图和运动演示。外链下载未成功，未核对原版 CAD 或全部零件表。未找到作者明确的开放许可，项目中只保留来源链接和独立重构。</p>
+ <h2 id="s2">运动学检查</h2>
+<p>场景中 1L 为 8 mm。令横轴角为 θ，曲柄向下时 θ 为零。足端相对机架的前后和竖直位移分别为 <code>−7 sin θ</code>、<code>−7 cos θ</code>。行走时横轴高度取 <code>max(1.9, 0.5 + 7 cos θ)</code>。足板着地时锁定其水平位置，底橇着地时锁定机架位置。理想直线步长为 <code>2 × √(7² − 1.4²) × 8 ≈ 109.74 mm</code>。</p>
+<p>转向时按尾拨顶点求出使机架前缘与尾拨同时触地的最小俯仰角，再按触地点的横向速度估算偏航。演示中的单次转向约 15.37°。步长、转角和动作时序都是模型计算值。负载、摩擦、回差和实物稳定性还需搭建验证。</p>
+<p><a href="../research/biped/motion_check.json">Blender 5.3.1 核验记录</a>覆盖 240 个播放帧和第 241 帧的循环接点。第 1、241 帧所有对象变换矩阵完全相同。足踝销孔对准误差、曲柄长度误差、支承足板在相邻帧间的水平漂移和模型整体最低点误差都小于 0.00003 mm。此处的误差仅反映计算精度。</p>
+<p>另对五组啮合件逐帧做三角面相交检查。原始 LDraw 齿面存在局部重叠。诊断时仅在临时副本上逐级减去径向余量，最大每件 0.12 mm 后可消除所测啮合面的相交，实际模型保留原始几何。这个数值仅用于定位网格误差，不能据此推断实物间隙，也不能替代整机干涉检查。</p>
+
+
+
+<footer class="spaced"><a href="car.html">‹　01　遥控车底盘</a><a href="spider.html">›　03　Klann 八足蜘蛛</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

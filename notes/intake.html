@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>如何读装配文件 · 运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#guide">← 返回工坊</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　22</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html" aria-current="page">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　22</div>
+<h1>如何读装配文件</h1>
+<ul class="notetoc"><li><a href="#s0">从静态装配到运动</a></li><li><a href="#s1">如何核对源文件</a></li></ul><p>在<a href="../index.html#references">装配库</a>里输入套装号、作者、年份或电机件号。点开条目可查看装配全景、数字模型作者、电机族和原作者文件链接。</p>
+<h2 id="s0">从静态装配到运动</h2>
+<p>以 <a href="../index.html#R07">R07 · 8275</a> 为例。原装配包含两台 XL 和两台 M。先看<a href="../index.html#11">运动改装</a>中的驱动级次，再看<a href="../index.html#P11">四路联动试跑</a>。原始装配记录保留作者提供的层级，转轴、齿轮比、限位和遥控规则由运动工坊单独建立。</p>
+<a href="../index.html#R07"><img src="../reference/R07.webp" alt="8275 推土机原始装配视图"></a>
+<h2 id="s1">如何核对源文件</h2>
+<ol><li>在对应条目点「原始页面」，核对套装号与模型版本。相同编号可能包含主模型、另一拼法或单独子模型。</li>
+<li>点「原作者文件」，用支持 LDraw 的工具查看 MPD。外部文件由原作者或模型库维护，需联网。</li>
+<li>检查文件头、子模型和嵌入的附加数据。用途和再分发条件可能不同，引用或修改时请保留相应作者与许可。</li></ol>
+<p><a href="catalog.html">装配与作者对照表</a>　·　<a href="../library/Reference-Credits.txt">零件署名</a>　·　<a href="../reference-checks.json">装配检查</a></p><footer class="spaced"><a href="catalog.html">‹　32 份静态装配</a><a href="src-api.html">›　数据格式与下载</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

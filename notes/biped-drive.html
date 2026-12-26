@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>实时步态校验　02 双足与 05 Walker1 · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#guide">← 返回工坊</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　18</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html" aria-current="page">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　18</div>
+<h1>实时步态校验　02 双足与 05 Walker1</h1>
+<ul class="notetoc"><li><a href="#s0">坐标与输入</a></li><li><a href="#s1">平地几何</a></li><li><a href="#s2">碰撞与质量估计</a></li><li><a href="#s3">复查</a></li></ul><p class="minor">本章记录 Blender 工程的建模与核验过程。网页可查看影片、图解和数据，场景操作需在桌面工坊进行。</p><p><a href="../research/biped/structure.html">02 交互结构卡</a> · <a href="../research/walker/structure.html">05 交互结构卡</a></p>
+ <h2 id="s0">坐标与输入</h2>
+<p><code>pose(key, a, b)</code> 接受从工坊第 1 帧开始累计的电机角，正向行走用 A，02 的 B 正转表示左转指令。右手系为 X 向前、Y 向左、Z 向上。返回的触点和机身坐标用米，欧拉角用弧度。每个采样点都固定到实际零件上的同一处，避免最低顶点变化时把接触点跳动计成推进。02 取 24 点，05 取 16 点。</p>
+<p><code>increment(key, a0, b0, a1, b1)</code> 返回平地无滑支承下的局部前移、横移和转角。物理层根据摩擦、坡度、传动损耗和载荷处理实际位移。<code>bind(key, objects)</code> 只更新克隆件的关节和机身，保留世界根对象给底盘和地形控制。绑定时沿用 Blender 中 1L = 8 毫米的单位。</p>
+ <h2 id="s1">平地几何</h2>
+<ul>
+<li><strong>02 双足</strong>　初相 28°，正转 24 圈走一个曲柄周期。足板着地时由 7L 曲柄的水平投影决定推进量，机架底橇着地时停止推进。按底橇 1.9L、足板厚度的一半 0.5L 计算，整圈推进 109.737 毫米。尾拨每转一圈副电机转三圈。尾部转动时先依 60483 和 32062 的外形，求不穿地所需的机身俯仰角，再从实际贴地顶点的切向速度与支承臂长求偏航。底橇完全承重时，尾拨一圈中约 36.3% 的转角能接地，理论转向 15.37°。两足撑高机身时单独拨尾无转向。</li>
+<li><strong>05 Walker1</strong>　输入与曲柄角之比为 35∶6。由 2L 摇杆和 4L 上段的圆交点求得足板姿态。按每组足板真实的四个底角求支承，在两组对角高度相等时切换。每次换足后机身先有约 1.2 毫米的短暂回摆，整圈净推进 79.968 毫米。单电机不提供独立转向。</li>
+</ul>
+ <h2 id="s2">碰撞与质量估计</h2>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>机型</th>
+<th>车架含尾部最大长 × 宽</th>
+<th>全部零件扫过的水平范围</th>
+<th align="right">原装估算质量</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>02</td>
+<td>178 × 83 mm</td>
+<td>X −140 至 +149 mm，Y ±96 mm</td>
+<td align="right">323 g</td>
+</tr>
+<tr>
+<td>05</td>
+<td>112 × 72 mm</td>
+<td>X −79 至 +76 mm，Y ±60 mm</td>
+<td align="right">200 g</td>
+</tr>
+</tbody></table></div>
+<p>塑料质量按 LDraw 网格有向体积与 1.05 g/cm³ 的<a rel="noreferrer" target="_blank" href="https://radwag.com/php/moduly/produkty/pobieraj.php?url=%2Fpdf%2Fpublikacje_new%2Fen%2FISO-1183-determination-of-plastics-density-using-the-immersion-method.pdf">通用 ABS 密度</a>近似。保留原材料差异、空腔和网格闭合误差。电机按 <a rel="noreferrer" target="_blank" href="https://philohome.com/motors/motorcomp.htm">Philo 实测</a>的 PF M 31 g 和 PF XL 69 g，02 原装接收供电模块按 <a rel="noreferrer" target="_blank" href="https://buwizz.com/shop/1-buwizz-2/?clang=en">BuWizz 2.0 官方资料</a>的 70 g。05 不含外接电源。未实称整机，改装接收模块的增减量由上层单独计算。</p>
+ <h2 id="s3">复查</h2>
+
+
+<p><a href="../research/biped/drive_math.json">纯数学与物理层联调结果</a>包含两机各 8,192 个曲柄相位、正反向增量、四种表面各 801 个姿态和默认动力参数下的 8 秒行进测试。<a href="../research/biped/drive_blender.json">Blender 克隆验证</a>包含逐帧复核、双电机独立相位、真实网格触点与包围尺寸。测试覆盖运动学和近似接触计算，未进行实车阻力、跌倒或承载实验。</p>
+
+<footer class="spaced"><a href="insect.html">‹　12　Insect 六足步行机</a><a href="spider-drive.html">›　八足蜘蛛的实时步态</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

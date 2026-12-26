@@ -1,0 +1,30 @@
+{
+  "files": 504,
+  "models": 7,
+  "ticks_per_input": 180,
+  "step_sequence": [
+    1,
+    9,
+    5,
+    40,
+    113,
+    12
+  ],
+  "scope": "offline Chromium -> TL-DRIVE/1 -> Run.import_journal -> Sim. Viewport drawing stubbed.",
+  "status_match": true,
+  "maximum_absolute_errors": {
+    "progress_mm": 4.991992419434155e-08,
+    "path_mm": 4.9932728174439944e-08,
+    "rpm_1_mean": 4.995303015675745e-08,
+    "slip_mm": 4.9847429295368784e-08,
+    "battery_mWh": 4.9903691734520805e-08,
+    "work_J": 4.997397029526951e-08,
+    "peak_current_A": 4.905370665220232e-08,
+    "pack_V": 4.976152379043697e-08,
+    "bus_V": 4.976152379043697e-08,
+    "motor_V": 4.997531188877247e-08,
+    "mass_g": 2.2737367544323206e-13,
+    "speed_rpm": 4.991582613911305e-08,
+    "shaft_W": 4.996872526863427e-08
+  }
+}

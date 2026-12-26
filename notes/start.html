@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>乐高科技组运动工坊 · 运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#guide">← 返回工坊</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　01</summary><nav><a href="start.html" aria-current="page">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　01</div>
+<h1>乐高科技组运动工坊</h1>
+<ul class="notetoc"><li><a href="#s0">沿着传动链观察</a></li><li><a href="#s1">比较负载、轮速与滑差</a></li><li><a href="#s2">网页版与桌面仿真</a></li><li><a href="#s3">依据与核验</a></li></ul><p>先看<a href="../index.html#tour">一分钟导览</a>，或直接从下面的机构开始。点单机页面的关键帧可暂停在指定位置，点视频下方的 ±1 可以逐帧追踪输出轴。</p>
+<a href="../index.html#home"><img src="../stills/00.webp" alt="六种基础机械" loading="lazy"></a>
+<h2 id="s0">沿着传动链观察</h2>
+<ul><li><a href="../index.html#01">遥控车底盘</a>。把第 31 帧和第 91 帧放在一起看。转向换边后，左右后轮的转速差也跟着换向。再看<a href="../research/car/RC-drivetrain.mp4">车桥与差速器分屏</a>。</li>
+<li><a href="../index.html#gaits">四组步态</a>。拖动进度条看脚底间隙。打开<a href="../research/biped/structure.html">双足</a>、<a href="../research/walker/structure.html">四足</a>和<a href="../research/insect/structure.html">六足</a>的交互结构卡，再看<a href="../research/spider/Klann-cutaway.mp4">八足蜘蛛单腿拆解</a>。</li>
+<li><a href="../index.html#11">8275 推土机</a>。两台 XL 控履带，两台 M 控铲耙。打开<a href="../research/dozer/tools.html">作业机构</a>，分别拖动两路输入，观察工具离地高度。</li></ul>
+<a href="../index.html#11"><img src="../stills/10.webp" alt="起重机、共轴直升机、斗轮与推土机" loading="lazy"></a>
+<h2 id="s1">比较负载、轮速与滑差</h2>
+<p>打开<a href="../index.html#P15">推土机脱困</a>，先看履带转速，再点下方曲线观察车速和离地高度。转得快，有时依然走不动。切换到<a href="../index.html#grade">坡中起步</a>，保持机型和坡度相同，比较两档附重与四种供电方式。</p>
+<p>在<a href="../index.html#curves">电机曲线</a>中选择 M、L 或 XL，调节转矩、电压和 PWM。在<a href="../index.html#compare">试跑对比</a>中可导入两份同格式的驾驶 CSV，文件只在标签页内读取。<a href="src-api.html">字段与示例</a>中有下载入口。</p>
+<a href="../index.html#lab"><img src="../console/pilot-rf4.webp" alt="桌面工坊的四通道无线控制台" loading="lazy"></a>
+<h2 id="s2">网页版与桌面仿真</h2>
+<p>每台机器都有一段台架动画和至少一段模拟试跑。台架刻意放慢部分机构，试跑按 240 Hz 求解。网页支持逐帧回放、参数对比和数据下载。文中提到的机位、面板和实时控制来自独立 Blender 桌面工程，需要该工程才能操作。</p>
+<p>本仓库收录完整网页。下载 <a href="https://github.com/Z-bitlance/TechnicMotionLab/archive/refs/heads/main.zip">网页 ZIP</a>，解压后打开根目录 <code>index.html</code>，各子目录保持原位即可离线浏览。外部原作、官网和文献链接需要联网。</p>
+<h2 id="s3">依据与核验</h2><p>这是独立的机械学习项目。运动学、质量、电气和接地模型有近似，未做整机实物验收。查看<a href="physics.html">动力学假设</a>、<a href="catalog.html">32 份装配来源</a>和<a href="../index.html#guide">原作与零件署名</a>。</p>
+<p><a href="../verification.json">动作核验</a>　·　<a href="../trials/checks.json">逐帧试跑</a>　·　<a href="../media-checks.json">影片清单</a>　·　<a href="../physics/contact.json">接地</a>　·　<a href="../physics/receiver-checks.json">接收器</a></p><footer class="spaced"><span></span><a href="physics.html">›　电机与接地模型</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

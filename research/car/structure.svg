@@ -1,0 +1,630 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="820" viewBox="0 0 1280 820" role="img" aria-labelledby="title desc">
+<title id="title">01 · 遥控车底盘传动结构卡</title>
+<desc id="desc">PF M 8883 用 20 齿锥齿轮带动 28 齿差速器，PF 伺服电机 88004 通过 12 齿小齿轮与 7L 齿条使前轮平行转向。车头朝右，上方为左侧。轴距 200 毫米，轮距 104 毫米。左转时右后轮比左后轮快。右上可点击原型文章与乐高 42075 搭建图。</desc>
+<style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}.en{font-family:Arial,sans-serif}</style>
+<rect x="0.00" y="0.00" width="1280.00" height="820.00" rx="20.00" fill="#F2F5F8" stroke="none" stroke-width="1"/>
+<rect x="36.00" y="32.00" width="34.00" height="22.00" rx="5.00" fill="#D52D3A" stroke="none" stroke-width="1"/>
+<text class="en" x="53.00" y="48.00" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">01</text>
+<text class="en" x="82.00" y="48.00" font-size="13" font-weight="700" fill="#536B7B" text-anchor="start" letter-spacing="1.15">TECHNIC MOTION LAB    /    RC CHASSIS</text>
+<text x="36.00" y="96.00" font-size="32" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">遥控车底盘</text>
+<text class="en" x="1242.00" y="52.00" font-size="16" font-weight="650" fill="#142A40" text-anchor="end" letter-spacing="0">PrithvitheSmiley   ·   LEGO Technic Basic Remote Control Chassis</text>
+<text x="974.00" y="87.00" font-size="15" font-weight="550" fill="#D52D3A" text-anchor="end" letter-spacing="0">博主原作  ↗</text>
+<a xlink:href="https://littekidcreations.wordpress.com/2020/06/13/lego-technic-basic-remote-control-chassis/" target="_blank" aria-label="博主原作  ↗"><title>博主原作  ↗</title><rect x="866" y="66" width="111" height="30" fill="#FFFFFF" fill-opacity="0" pointer-events="all"/></a>
+<path d="M994.00 74.00 L994.00 88.00" fill="none" stroke="#C6D4DF" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1242.00" y="87.00" font-size="15" font-weight="550" fill="#D52D3A" text-anchor="end" letter-spacing="0">LEGO 42075  第一册车桥图纸  ↗</text>
+<a xlink:href="https://assets.prod.dbix.i.lego.com/pdf/42075/6279792.pdf" target="_blank" aria-label="LEGO 42075  第一册车桥图纸  ↗"><title>LEGO 42075  第一册车桥图纸  ↗</title><rect x="1004" y="66" width="241" height="30" fill="#FFFFFF" fill-opacity="0" pointer-events="all"/></a>
+<rect x="36.00" y="124.00" width="1208.00" height="150.00" rx="20.00" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1"/>
+<rect x="36.00" y="294.00" width="774.00" height="428.00" rx="20.00" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1"/>
+<rect x="830.00" y="294.00" width="414.00" height="428.00" rx="20.00" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1"/>
+<path d="M639.00 146.00 L639.00 251.00" fill="none" stroke="#E6ECF1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62.00" y="156.00" font-size="17" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">后桥驱动</text>
+<text x="610.00" y="156.00" font-size="14" font-weight="450" fill="#536B7B" text-anchor="end" letter-spacing="0">电机转 7 圈，差速器外壳转 5 圈</text>
+<g transform="translate(65.000 193.000) rotate(0.000)">
+<rect x="62.00" y="17.10" width="18.00" height="6.80" rx="2.00" fill="#F4B83D" stroke="none" stroke-width="1"/>
+<rect x="0.00" y="0.00" width="65.00" height="41.00" rx="8.00" fill="#D5DEE6" stroke="#AABCC8" stroke-width="1"/>
+<rect x="0.15" y="17.22" width="64.70" height="23.78" rx="6.00" fill="#637C8F" stroke="none" stroke-width="1"/>
+<rect x="0.00" y="17.22" width="65.00" height="5.00" rx="0.00" fill="#637C8F" stroke="none" stroke-width="1"/>
+<rect x="51.00" y="-1.55" width="14.00" height="44.10" rx="3.00" fill="#96ABBC" stroke="none" stroke-width="1"/>
+<rect x="61.50" y="13.50" width="6.80" height="14.00" rx="2.40" fill="#F48A39" stroke="none" stroke-width="1"/>
+<rect x="9.00" y="21.50" width="3.50" height="13.12" rx="1.74" fill="#3C5568" stroke="none" stroke-width="1"/>
+<rect x="16.00" y="21.50" width="3.50" height="13.12" rx="1.74" fill="#3C5568" stroke="none" stroke-width="1"/>
+<rect x="23.00" y="21.50" width="3.50" height="13.12" rx="1.74" fill="#3C5568" stroke="none" stroke-width="1"/>
+<rect x="30.00" y="21.50" width="3.50" height="13.12" rx="1.74" fill="#3C5568" stroke="none" stroke-width="1"/>
+<circle cx="58.00" cy="6.00" r="2.85" fill="#2D4050" stroke="none" stroke-width="1"/>
+<circle cx="58.00" cy="35.00" r="2.85" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<text x="166.00" y="208.00" font-size="17" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">PF M  8883</text>
+<text x="166.00" y="233.00" font-size="14" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">3L 输入轴</text>
+<path d="M278.00 213.00 L304.00 213.00" fill="none" stroke="#D52D3A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M301 208.5 L310 213 L301 217.5 Z" fill="#D52D3A" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(351.000 213.000) rotate(0.000)">
+<g transform="translate(0.000 0.000) rotate(0.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#841A28" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(18.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(36.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(54.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(72.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(90.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(108.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(126.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(144.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(162.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(180.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(198.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(216.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(234.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(252.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(270.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(288.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(306.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(324.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(342.000)">
+<rect x="-1.98" y="-23.05" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<circle cx="0.00" cy="0.00" r="19.35" fill="#D52D3A" stroke="none" stroke-width="1"/>
+<circle cx="0.00" cy="0.00" r="13.02" fill="none" stroke="#FFFFFF" stroke-width="1.3"/>
+<circle cx="6.98" cy="6.98" r="2.25" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="-6.98" cy="6.98" r="2.25" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="-6.98" cy="-6.98" r="2.25" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="6.98" cy="-6.98" r="2.25" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<path d="M-2 -5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 V-2 H-2 Z" fill="#FFFFFF" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(401.700 213.000) rotate(6.429)">
+<g transform="translate(0.000 0.000) rotate(0.000)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#D58214" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(12.857)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(25.714)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(38.571)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(51.429)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(64.286)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(77.143)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(90.000)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(102.857)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(115.714)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(128.571)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(141.429)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(154.286)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(167.143)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(180.000)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(192.857)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(205.714)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(218.571)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(231.429)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(244.286)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(257.143)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(270.000)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(282.857)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(295.714)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(308.571)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(321.429)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(334.286)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(347.143)">
+<rect x="-1.98" y="-31.45" width="3.96" height="5.40" rx="0.68" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<circle cx="0.00" cy="0.00" r="27.75" fill="#2D4050" stroke="none" stroke-width="1"/>
+<circle cx="0.00" cy="0.00" r="18.23" fill="none" stroke="#FFFFFF" stroke-width="1.3"/>
+<circle cx="9.77" cy="9.77" r="3.15" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="-9.77" cy="9.77" r="3.15" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="-9.77" cy="-9.77" r="3.15" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="9.77" cy="-9.77" r="3.15" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<path d="M-2 -5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 V-2 H-2 Z" fill="#FFFFFF" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="459.00" y="208.00" font-size="17" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">20 齿 → 28 齿</text>
+<text x="459.00" y="233.00" font-size="14" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">内置 3 枚 12 齿锥齿轮</text>
+<text x="666.00" y="156.00" font-size="17" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">前桥转向</text>
+<text x="1218.00" y="156.00" font-size="14" font-weight="450" fill="#536B7B" text-anchor="end" letter-spacing="0">转向轴转动，齿条横移，两轮同步偏转</text>
+<g transform="translate(668.000 189.000) rotate(0.000)">
+<rect x="68.00" y="21.10" width="18.00" height="6.80" rx="2.00" fill="#F4B83D" stroke="none" stroke-width="1"/>
+<rect x="0.00" y="0.00" width="71.00" height="49.00" rx="8.00" fill="#D5DEE6" stroke="#AABCC8" stroke-width="1"/>
+<rect x="0.15" y="20.58" width="70.70" height="28.42" rx="6.00" fill="#637C8F" stroke="none" stroke-width="1"/>
+<rect x="0.00" y="20.58" width="71.00" height="5.00" rx="0.00" fill="#637C8F" stroke="none" stroke-width="1"/>
+<rect x="57.00" y="-1.55" width="14.00" height="52.10" rx="3.00" fill="#96ABBC" stroke="none" stroke-width="1"/>
+<rect x="67.50" y="17.50" width="6.80" height="14.00" rx="2.40" fill="#F48A39" stroke="none" stroke-width="1"/>
+<rect x="5.00" y="4.00" width="49.00" height="16.66" rx="2.73" fill="#ECF1F4" stroke="none" stroke-width="1"/>
+<circle cx="11.00" cy="34.30" r="3.60" fill="#2D4050" stroke="#9FB2C0" stroke-width="0.8"/>
+<circle cx="22.00" cy="34.30" r="3.60" fill="#2D4050" stroke="#9FB2C0" stroke-width="0.8"/>
+<circle cx="33.00" cy="34.30" r="3.60" fill="#2D4050" stroke="#9FB2C0" stroke-width="0.8"/>
+<circle cx="44.00" cy="34.30" r="3.60" fill="#2D4050" stroke="#9FB2C0" stroke-width="0.8"/>
+<circle cx="64.00" cy="6.00" r="2.85" fill="#2D4050" stroke="none" stroke-width="1"/>
+<circle cx="64.00" cy="43.00" r="2.85" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<text x="775.00" y="208.00" font-size="17" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">PF Servo  88004</text>
+<text x="775.00" y="233.00" font-size="14" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">8L 贯通轴</text>
+<path d="M927.00 213.00 L953.00 213.00" fill="none" stroke="#008A85" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M950 208.5 L959 213 L950 217.5 Z" fill="#008A85" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="974.00" y="185.00" width="79.00" height="9.00" rx="3.20" fill="#2D4050" stroke="none" stroke-width="1"/>
+<rect x="976.00" y="193.00" width="4.10" height="4.60" rx="0.81" fill="#2D4050" stroke="none" stroke-width="1"/>
+<rect x="983.10" y="193.00" width="4.10" height="4.60" rx="0.81" fill="#2D4050" stroke="none" stroke-width="1"/>
+<rect x="990.20" y="193.00" width="4.10" height="4.60" rx="0.81" fill="#2D4050" stroke="none" stroke-width="1"/>
+<rect x="997.30" y="193.00" width="4.10" height="4.60" rx="0.81" fill="#2D4050" stroke="none" stroke-width="1"/>
+<rect x="1004.40" y="193.00" width="4.10" height="4.60" rx="0.81" fill="#2D4050" stroke="none" stroke-width="1"/>
+<rect x="1011.50" y="193.00" width="4.10" height="4.60" rx="0.81" fill="#2D4050" stroke="none" stroke-width="1"/>
+<rect x="1018.60" y="193.00" width="4.10" height="4.60" rx="0.81" fill="#2D4050" stroke="none" stroke-width="1"/>
+<rect x="1025.70" y="193.00" width="4.10" height="4.60" rx="0.81" fill="#2D4050" stroke="none" stroke-width="1"/>
+<rect x="1032.80" y="193.00" width="4.10" height="4.60" rx="0.81" fill="#2D4050" stroke="none" stroke-width="1"/>
+<rect x="1039.90" y="193.00" width="4.10" height="4.60" rx="0.81" fill="#2D4050" stroke="none" stroke-width="1"/>
+<rect x="1047.00" y="193.00" width="4.10" height="4.60" rx="0.81" fill="#2D4050" stroke="none" stroke-width="1"/>
+<g transform="translate(1013.500 213.000) rotate(15.000)">
+<g transform="translate(0.000 0.000) rotate(0.000)">
+<rect x="-1.98" y="-18.40" width="3.96" height="5.40" rx="0.68" fill="#D52D3A" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(30.000)">
+<rect x="-1.98" y="-18.40" width="3.96" height="5.40" rx="0.68" fill="#008A85" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(60.000)">
+<rect x="-1.98" y="-18.40" width="3.96" height="5.40" rx="0.68" fill="#008A85" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(90.000)">
+<rect x="-1.98" y="-18.40" width="3.96" height="5.40" rx="0.68" fill="#008A85" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(120.000)">
+<rect x="-1.98" y="-18.40" width="3.96" height="5.40" rx="0.68" fill="#008A85" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(150.000)">
+<rect x="-1.98" y="-18.40" width="3.96" height="5.40" rx="0.68" fill="#008A85" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(180.000)">
+<rect x="-1.98" y="-18.40" width="3.96" height="5.40" rx="0.68" fill="#008A85" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(210.000)">
+<rect x="-1.98" y="-18.40" width="3.96" height="5.40" rx="0.68" fill="#008A85" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(240.000)">
+<rect x="-1.98" y="-18.40" width="3.96" height="5.40" rx="0.68" fill="#008A85" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(270.000)">
+<rect x="-1.98" y="-18.40" width="3.96" height="5.40" rx="0.68" fill="#008A85" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(300.000)">
+<rect x="-1.98" y="-18.40" width="3.96" height="5.40" rx="0.68" fill="#008A85" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(0.000 0.000) rotate(330.000)">
+<rect x="-1.98" y="-18.40" width="3.96" height="5.40" rx="0.68" fill="#008A85" stroke="none" stroke-width="1"/>
+</g>
+<circle cx="0.00" cy="0.00" r="14.70" fill="#008A85" stroke="none" stroke-width="1"/>
+<circle cx="0.00" cy="0.00" r="10.14" fill="none" stroke="#FFFFFF" stroke-width="1.3"/>
+<path d="M-2 -5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 V-2 H-2 Z" fill="#FFFFFF" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="975.00" cy="189.50" r="4.70" fill="#D58214" stroke="none" stroke-width="1"/>
+<circle cx="1052.00" cy="189.50" r="4.70" fill="#D58214" stroke="none" stroke-width="1"/>
+<text x="1073.00" y="208.00" font-size="17" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">12 齿 → 7L 齿条</text>
+<text x="1073.00" y="233.00" font-size="14" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">转臂 2L  ·  16 mm</text>
+<text x="62.00" y="327.00" font-size="17" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">底盘俯视</text>
+<text x="785.00" y="326.00" font-size="14" font-weight="450" fill="#536B7B" text-anchor="end" letter-spacing="0">直行位置  ·  隐去电源与饰板  ·  1L = 8 mm</text>
+<path d="M79.00 401.80 L210.00 401.80" fill="none" stroke="#9FB2C0" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M79.00 620.20 L210.00 620.20" fill="none" stroke="#9FB2C0" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M210.00 368.20 L210.00 694.00" fill="none" stroke="#C6D4DF" stroke-width="1.12" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M630.00 368.20 L630.00 694.00" fill="none" stroke="#C6D4DF" stroke-width="1.12" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<g transform="translate(94.000 620.200) rotate(-90.000)">
+<path d="M0.00 0.00 L218.40 0.00" fill="none" stroke="#536B7B" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(0.000 0.000) rotate(0.000)">
+<path d="M0 0 L8 -3.5 L8 3.5 Z" fill="#536B7B" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(218.400 0.000) rotate(180.000)">
+<path d="M0 0 L8 -3.5 L8 3.5 Z" fill="#536B7B" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<rect x="40.20" y="-12.30" width="138.00" height="24.60" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="109.20" y="5.00" font-size="14" font-weight="600" fill="#142A40" text-anchor="middle" letter-spacing="0">轮距  104 mm</text>
+</g>
+<g transform="translate(210.000 682.000) rotate(0.000)">
+<path d="M0.00 0.00 L420.00 0.00" fill="none" stroke="#536B7B" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(0.000 0.000) rotate(0.000)">
+<path d="M0 0 L8 -3.5 L8 3.5 Z" fill="#536B7B" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(420.000 0.000) rotate(180.000)">
+<path d="M0 0 L8 -3.5 L8 3.5 Z" fill="#536B7B" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<rect x="141.00" y="-12.30" width="138.00" height="24.60" rx="8.00" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="210.00" y="5.00" font-size="14" font-weight="600" fill="#142A40" text-anchor="middle" letter-spacing="0">轴距  200 mm</text>
+</g>
+<path d="M126.00 511.00 L722.00 511.00" fill="none" stroke="#9FB2C0" stroke-width="1.22" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 5 2 5"/>
+<path d="M702.00 511.00 L751.00 511.00" fill="none" stroke="#D52D3A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M748 506.5 L757 511.0 L748 515.5 Z" fill="#D52D3A" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="729.00" y="494.00" font-size="14" font-weight="600" fill="#D52D3A" text-anchor="middle" letter-spacing="0">车头</text>
+<path d="M176.40 443.80 L243.60 443.80" fill="none" stroke="#2D4050" stroke-width="14.784" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="176.40" cy="443.80" r="3.61" fill="#465D6D" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="193.20" cy="443.80" r="3.61" fill="#465D6D" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="210.00" cy="443.80" r="3.61" fill="#465D6D" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="226.80" cy="443.80" r="3.61" fill="#465D6D" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="243.60" cy="443.80" r="3.61" fill="#465D6D" stroke="#FFFFFF" stroke-width="0.58"/>
+<path d="M176.40 460.60 L546.00 460.60" fill="none" stroke="#D52D3A" stroke-width="14.784" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="176.40" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="193.20" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="210.00" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="226.80" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="243.60" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="260.40" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="277.20" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="294.00" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="310.80" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="327.60" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="344.40" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="361.20" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="378.00" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="394.80" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="411.60" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="428.40" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="445.20" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="462.00" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="478.80" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="495.60" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="512.40" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="529.20" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="546.00" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<path d="M277.20 477.40 L478.80 477.40" fill="none" stroke="#D52D3A" stroke-width="14.784" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="277.20" cy="477.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="294.00" cy="477.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="310.80" cy="477.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="327.60" cy="477.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="344.40" cy="477.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="361.20" cy="477.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="378.00" cy="477.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="394.80" cy="477.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="411.60" cy="477.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="428.40" cy="477.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="445.20" cy="477.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="462.00" cy="477.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="478.80" cy="477.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<path d="M210.00 502.60 L210.00 401.80" fill="none" stroke="#EEB133" stroke-width="8.75" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="201.70" y="421.50" width="16.60" height="11.00" rx="2.10" fill="#D52D3A" stroke="none" stroke-width="1"/>
+<path d="M630.00 443.80 L630.00 401.80" fill="none" stroke="#EEB133" stroke-width="8.75" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="621.70" y="421.50" width="16.60" height="11.00" rx="2.10" fill="#D52D3A" stroke="none" stroke-width="1"/>
+<g transform="translate(210.000 401.800) rotate(0.000)">
+<rect x="-51.97" y="-21.00" width="103.94" height="42.00" rx="8.60" fill="#1C2D39" stroke="none" stroke-width="1"/>
+<rect x="-50.50" y="-18.20" width="101.00" height="36.40" rx="7.20" fill="#2D4050" stroke="none" stroke-width="1"/>
+<path d="M-44.0 -17 L-39.0 -4 V4 L-44.0 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-35.8 -17 L-30.8 -4 V4 L-35.8 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-27.6 -17 L-22.6 -4 V4 L-27.6 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-19.4 -17 L-14.4 -4 V4 L-19.4 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-11.2 -17 L-6.2 -4 V4 L-11.2 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-3.0 -17 L2.0 -4 V4 L-3.0 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M5.2 -17 L10.2 -4 V4 L5.2 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M13.4 -17 L18.4 -4 V4 L13.4 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M21.6 -17 L26.6 -4 V4 L21.6 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M29.8 -17 L34.8 -4 V4 L29.8 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M38.0 -17 L43.0 -4 V4 L38.0 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-47.00 -9.70 L47.00 -9.70" fill="none" stroke="#536674" stroke-width="1.34" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-47.00 9.70 L47.00 9.70" fill="none" stroke="#536674" stroke-width="1.34" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0.00" cy="0.00" r="3.90" fill="#FFFFFF" stroke="#6D8597" stroke-width="1.1"/>
+</g>
+<g transform="translate(630.000 401.800) rotate(0.000)">
+<rect x="-51.97" y="-21.00" width="103.94" height="42.00" rx="8.60" fill="#1C2D39" stroke="none" stroke-width="1"/>
+<rect x="-50.50" y="-18.20" width="101.00" height="36.40" rx="7.20" fill="#2D4050" stroke="none" stroke-width="1"/>
+<path d="M-44.0 -17 L-39.0 -4 V4 L-44.0 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-35.8 -17 L-30.8 -4 V4 L-35.8 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-27.6 -17 L-22.6 -4 V4 L-27.6 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-19.4 -17 L-14.4 -4 V4 L-19.4 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-11.2 -17 L-6.2 -4 V4 L-11.2 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-3.0 -17 L2.0 -4 V4 L-3.0 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M5.2 -17 L10.2 -4 V4 L5.2 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M13.4 -17 L18.4 -4 V4 L13.4 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M21.6 -17 L26.6 -4 V4 L21.6 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M29.8 -17 L34.8 -4 V4 L29.8 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M38.0 -17 L43.0 -4 V4 L38.0 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-47.00 -9.70 L47.00 -9.70" fill="none" stroke="#536674" stroke-width="1.34" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-47.00 9.70 L47.00 9.70" fill="none" stroke="#536674" stroke-width="1.34" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0.00" cy="0.00" r="3.90" fill="#FFFFFF" stroke="#6D8597" stroke-width="1.1"/>
+</g>
+<path d="M176.40 578.20 L243.60 578.20" fill="none" stroke="#2D4050" stroke-width="14.784" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="176.40" cy="578.20" r="3.61" fill="#465D6D" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="193.20" cy="578.20" r="3.61" fill="#465D6D" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="210.00" cy="578.20" r="3.61" fill="#465D6D" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="226.80" cy="578.20" r="3.61" fill="#465D6D" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="243.60" cy="578.20" r="3.61" fill="#465D6D" stroke="#FFFFFF" stroke-width="0.58"/>
+<path d="M159.60 561.40 L546.00 561.40" fill="none" stroke="#D52D3A" stroke-width="14.784" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="159.60" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="176.40" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="193.20" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="210.00" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="226.80" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="243.60" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="260.40" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="277.20" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="294.00" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="310.80" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="327.60" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="344.40" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="361.20" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="378.00" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="394.80" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="411.60" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="428.40" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="445.20" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="462.00" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="478.80" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="495.60" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="512.40" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="529.20" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="546.00" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<path d="M277.20 544.60 L478.80 544.60" fill="none" stroke="#D52D3A" stroke-width="14.784" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="277.20" cy="544.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="294.00" cy="544.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="310.80" cy="544.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="327.60" cy="544.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="344.40" cy="544.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="361.20" cy="544.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="378.00" cy="544.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="394.80" cy="544.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="411.60" cy="544.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="428.40" cy="544.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="445.20" cy="544.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="462.00" cy="544.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="478.80" cy="544.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<path d="M210.00 519.40 L210.00 620.20" fill="none" stroke="#EEB133" stroke-width="8.75" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="201.70" y="589.50" width="16.60" height="11.00" rx="2.10" fill="#D52D3A" stroke="none" stroke-width="1"/>
+<path d="M630.00 578.20 L630.00 620.20" fill="none" stroke="#EEB133" stroke-width="8.75" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="621.70" y="589.50" width="16.60" height="11.00" rx="2.10" fill="#D52D3A" stroke="none" stroke-width="1"/>
+<g transform="translate(210.000 620.200) rotate(0.000)">
+<rect x="-51.97" y="-21.00" width="103.94" height="42.00" rx="8.60" fill="#1C2D39" stroke="none" stroke-width="1"/>
+<rect x="-50.50" y="-18.20" width="101.00" height="36.40" rx="7.20" fill="#2D4050" stroke="none" stroke-width="1"/>
+<path d="M-44.0 -17 L-39.0 -4 V4 L-44.0 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-35.8 -17 L-30.8 -4 V4 L-35.8 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-27.6 -17 L-22.6 -4 V4 L-27.6 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-19.4 -17 L-14.4 -4 V4 L-19.4 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-11.2 -17 L-6.2 -4 V4 L-11.2 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-3.0 -17 L2.0 -4 V4 L-3.0 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M5.2 -17 L10.2 -4 V4 L5.2 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M13.4 -17 L18.4 -4 V4 L13.4 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M21.6 -17 L26.6 -4 V4 L21.6 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M29.8 -17 L34.8 -4 V4 L29.8 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M38.0 -17 L43.0 -4 V4 L38.0 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-47.00 -9.70 L47.00 -9.70" fill="none" stroke="#536674" stroke-width="1.34" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-47.00 9.70 L47.00 9.70" fill="none" stroke="#536674" stroke-width="1.34" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0.00" cy="0.00" r="3.90" fill="#FFFFFF" stroke="#6D8597" stroke-width="1.1"/>
+</g>
+<g transform="translate(630.000 620.200) rotate(0.000)">
+<rect x="-51.97" y="-21.00" width="103.94" height="42.00" rx="8.60" fill="#1C2D39" stroke="none" stroke-width="1"/>
+<rect x="-50.50" y="-18.20" width="101.00" height="36.40" rx="7.20" fill="#2D4050" stroke="none" stroke-width="1"/>
+<path d="M-44.0 -17 L-39.0 -4 V4 L-44.0 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-35.8 -17 L-30.8 -4 V4 L-35.8 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-27.6 -17 L-22.6 -4 V4 L-27.6 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-19.4 -17 L-14.4 -4 V4 L-19.4 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-11.2 -17 L-6.2 -4 V4 L-11.2 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-3.0 -17 L2.0 -4 V4 L-3.0 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M5.2 -17 L10.2 -4 V4 L5.2 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M13.4 -17 L18.4 -4 V4 L13.4 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M21.6 -17 L26.6 -4 V4 L21.6 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M29.8 -17 L34.8 -4 V4 L29.8 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M38.0 -17 L43.0 -4 V4 L38.0 17" fill="none" stroke="#182733" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-47.00 -9.70 L47.00 -9.70" fill="none" stroke="#536674" stroke-width="1.34" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-47.00 9.70 L47.00 9.70" fill="none" stroke="#536674" stroke-width="1.34" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0.00" cy="0.00" r="3.90" fill="#FFFFFF" stroke="#6D8597" stroke-width="1.1"/>
+</g>
+<rect x="168.00" y="469.00" width="84.00" height="84.00" rx="8.00" fill="none" stroke="#2D4050" stroke-width="7"/>
+<rect x="182.95" y="485.80" width="54.10" height="50.40" rx="8.00" fill="#D5DFE7" stroke="#536B7B" stroke-width="2.6"/>
+<g transform="translate(210.000 525.448) rotate(0.000)">
+<path d="M-12 4 L12 4 L8 -5 L-8 -5 Z" fill="#DE9226" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(210.000 496.552) rotate(0.000)">
+<path d="M-12 -4 L12 -4 L8 5 L-8 5 Z" fill="#DE9226" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="210.00" cy="511.00" r="7.00" fill="#FFC04A" stroke="#D58214" stroke-width="1.2"/>
+<path d="M183.12 532.84 L236.88 532.84" fill="none" stroke="#2D4050" stroke-width="7.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M186.00 528.84 L186.00 536.84" fill="none" stroke="#536B7B" stroke-width="2.54" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M192.00 528.84 L192.00 536.84" fill="none" stroke="#536B7B" stroke-width="2.54" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M198.00 528.84 L198.00 536.84" fill="none" stroke="#536B7B" stroke-width="2.54" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M204.00 528.84 L204.00 536.84" fill="none" stroke="#536B7B" stroke-width="2.54" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M210.00 528.84 L210.00 536.84" fill="none" stroke="#536B7B" stroke-width="2.54" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M216.00 528.84 L216.00 536.84" fill="none" stroke="#536B7B" stroke-width="2.54" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M222.00 528.84 L222.00 536.84" fill="none" stroke="#D58214" stroke-width="2.54" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M228.00 528.84 L228.00 536.84" fill="none" stroke="#536B7B" stroke-width="2.54" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M234.00 528.84 L234.00 536.84" fill="none" stroke="#536B7B" stroke-width="2.54" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M243.60 511.00 L277.20 511.00" fill="none" stroke="#E5AA29" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="238.60" y="494.20" width="10.00" height="33.60" rx="2.00" fill="#F6B445" stroke="none" stroke-width="1"/>
+<rect x="237.60" y="497.00" width="12.00" height="4.00" rx="1.18" fill="#CC7B13" stroke="none" stroke-width="1"/>
+<rect x="237.60" y="503.00" width="12.00" height="4.00" rx="1.18" fill="#D52D3A" stroke="none" stroke-width="1"/>
+<rect x="237.60" y="509.00" width="12.00" height="4.00" rx="1.18" fill="#CC7B13" stroke="none" stroke-width="1"/>
+<rect x="237.60" y="515.00" width="12.00" height="4.00" rx="1.18" fill="#CC7B13" stroke="none" stroke-width="1"/>
+<rect x="237.60" y="521.00" width="12.00" height="4.00" rx="1.18" fill="#CC7B13" stroke="none" stroke-width="1"/>
+<g transform="translate(369.600 511.000) rotate(180.000)">
+<g transform="translate(0.000 -25.200) rotate(0.000)">
+<g transform="translate(0.000 0.000) rotate(0.000)">
+<rect x="97.80" y="21.80" width="18.00" height="6.80" rx="2.00" fill="#F4B83D" stroke="none" stroke-width="1"/>
+<rect x="0.00" y="0.00" width="100.80" height="50.40" rx="8.00" fill="#D5DEE6" stroke="#AABCC8" stroke-width="1"/>
+<rect x="0.15" y="21.17" width="100.50" height="29.23" rx="6.00" fill="#637C8F" stroke="none" stroke-width="1"/>
+<rect x="0.00" y="21.17" width="100.80" height="5.00" rx="0.00" fill="#637C8F" stroke="none" stroke-width="1"/>
+<rect x="86.80" y="-1.55" width="14.00" height="53.50" rx="3.00" fill="#96ABBC" stroke="none" stroke-width="1"/>
+<rect x="97.30" y="18.20" width="6.80" height="14.00" rx="2.40" fill="#F48A39" stroke="none" stroke-width="1"/>
+<rect x="9.00" y="26.20" width="3.50" height="16.13" rx="1.74" fill="#3C5568" stroke="none" stroke-width="1"/>
+<rect x="16.00" y="26.20" width="3.50" height="16.13" rx="1.74" fill="#3C5568" stroke="none" stroke-width="1"/>
+<rect x="23.00" y="26.20" width="3.50" height="16.13" rx="1.74" fill="#3C5568" stroke="none" stroke-width="1"/>
+<rect x="30.00" y="26.20" width="3.50" height="16.13" rx="1.74" fill="#3C5568" stroke="none" stroke-width="1"/>
+<circle cx="93.80" cy="6.00" r="2.85" fill="#2D4050" stroke="none" stroke-width="1"/>
+<circle cx="93.80" cy="44.40" r="2.85" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+</g>
+</g>
+<g transform="translate(403.200 485.800) rotate(0.000)">
+<rect x="114.60" y="21.80" width="18.00" height="6.80" rx="2.00" fill="#F4B83D" stroke="none" stroke-width="1"/>
+<rect x="0.00" y="0.00" width="117.60" height="50.40" rx="8.00" fill="#D5DEE6" stroke="#AABCC8" stroke-width="1"/>
+<rect x="0.15" y="21.17" width="117.30" height="29.23" rx="6.00" fill="#637C8F" stroke="none" stroke-width="1"/>
+<rect x="0.00" y="21.17" width="117.60" height="5.00" rx="0.00" fill="#637C8F" stroke="none" stroke-width="1"/>
+<rect x="103.60" y="-1.55" width="14.00" height="53.50" rx="3.00" fill="#96ABBC" stroke="none" stroke-width="1"/>
+<rect x="114.10" y="18.20" width="6.80" height="14.00" rx="2.40" fill="#F48A39" stroke="none" stroke-width="1"/>
+<rect x="5.00" y="4.00" width="95.60" height="17.14" rx="2.73" fill="#ECF1F4" stroke="none" stroke-width="1"/>
+<circle cx="11.00" cy="35.28" r="3.60" fill="#2D4050" stroke="#9FB2C0" stroke-width="0.8"/>
+<circle cx="22.00" cy="35.28" r="3.60" fill="#2D4050" stroke="#9FB2C0" stroke-width="0.8"/>
+<circle cx="33.00" cy="35.28" r="3.60" fill="#2D4050" stroke="#9FB2C0" stroke-width="0.8"/>
+<circle cx="44.00" cy="35.28" r="3.60" fill="#2D4050" stroke="#9FB2C0" stroke-width="0.8"/>
+<circle cx="110.60" cy="6.00" r="2.85" fill="#2D4050" stroke="none" stroke-width="1"/>
+<circle cx="110.60" cy="44.40" r="2.85" fill="#2D4050" stroke="none" stroke-width="1"/>
+</g>
+<path d="M520.80 511.00 L635.88 511.00" fill="none" stroke="#9FB2C0" stroke-width="7.9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="540.42" y="502.90" width="11.16" height="16.20" rx="2.20" fill="#D52D3A" stroke="none" stroke-width="1"/>
+<rect x="557.22" y="502.90" width="11.16" height="16.20" rx="2.20" fill="#D52D3A" stroke="none" stroke-width="1"/>
+<rect x="590.82" y="502.90" width="11.16" height="16.20" rx="2.20" fill="#9FB2C0" stroke="none" stroke-width="1"/>
+<rect x="607.62" y="502.90" width="11.16" height="16.20" rx="2.20" fill="#9FB2C0" stroke="none" stroke-width="1"/>
+<path d="M630.00 578.20 L630.00 443.80" fill="none" stroke="#D52D3A" stroke-width="14.784" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="630.00" cy="578.20" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="630.00" cy="561.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="630.00" cy="544.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="630.00" cy="527.80" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="630.00" cy="511.00" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="630.00" cy="494.20" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="630.00" cy="477.40" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="630.00" cy="460.60" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<circle cx="630.00" cy="443.80" r="3.61" fill="#6F2633" stroke="#FFFFFF" stroke-width="0.58"/>
+<rect x="571.80" y="452.20" width="15.60" height="117.60" rx="3.80" fill="#2D4050" stroke="none" stroke-width="1"/>
+<rect x="571.16" y="549.71" width="3.90" height="3.24" rx="0.54" fill="#008A85" stroke="none" stroke-width="1"/>
+<rect x="571.16" y="542.99" width="3.90" height="3.24" rx="0.54" fill="#008A85" stroke="none" stroke-width="1"/>
+<rect x="571.16" y="536.27" width="3.90" height="3.24" rx="0.54" fill="#008A85" stroke="none" stroke-width="1"/>
+<rect x="571.16" y="529.55" width="3.90" height="3.24" rx="0.54" fill="#008A85" stroke="none" stroke-width="1"/>
+<rect x="571.16" y="522.83" width="3.90" height="3.24" rx="0.54" fill="#008A85" stroke="none" stroke-width="1"/>
+<rect x="571.16" y="516.11" width="3.90" height="3.24" rx="0.54" fill="#008A85" stroke="none" stroke-width="1"/>
+<rect x="571.16" y="509.39" width="3.90" height="3.24" rx="0.54" fill="#008A85" stroke="none" stroke-width="1"/>
+<rect x="571.16" y="502.67" width="3.90" height="3.24" rx="0.54" fill="#008A85" stroke="none" stroke-width="1"/>
+<rect x="571.16" y="495.95" width="3.90" height="3.24" rx="0.54" fill="#008A85" stroke="none" stroke-width="1"/>
+<rect x="571.16" y="489.23" width="3.90" height="3.24" rx="0.54" fill="#008A85" stroke="none" stroke-width="1"/>
+<rect x="571.16" y="482.51" width="3.90" height="3.24" rx="0.54" fill="#008A85" stroke="none" stroke-width="1"/>
+<rect x="571.16" y="475.79" width="3.90" height="3.24" rx="0.54" fill="#008A85" stroke="none" stroke-width="1"/>
+<rect x="571.16" y="469.07" width="3.90" height="3.24" rx="0.54" fill="#008A85" stroke="none" stroke-width="1"/>
+<path d="M579.60 561.40 L596.40 561.40" fill="none" stroke="#9FB2C0" stroke-width="10.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M596.40 561.40 L596.40 578.20" fill="none" stroke="#9FB2C0" stroke-width="10.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M596.40 578.20 L630.00 578.20" fill="none" stroke="#008A85" stroke-width="11.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="630.00" cy="578.20" r="6.24" fill="#142A40" stroke="#FFFFFF" stroke-width="1.47"/>
+<circle cx="596.40" cy="578.20" r="4.40" fill="#142A40" stroke="#FFFFFF" stroke-width="0.93"/>
+<circle cx="579.60" cy="561.40" r="6.51" fill="#D58214" stroke="#FFFFFF" stroke-width="0.93"/>
+<path d="M579.60 460.60 L596.40 460.60" fill="none" stroke="#9FB2C0" stroke-width="10.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M596.40 460.60 L596.40 443.80" fill="none" stroke="#9FB2C0" stroke-width="10.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M596.40 443.80 L630.00 443.80" fill="none" stroke="#008A85" stroke-width="11.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="630.00" cy="443.80" r="6.24" fill="#142A40" stroke="#FFFFFF" stroke-width="1.47"/>
+<circle cx="596.40" cy="443.80" r="4.40" fill="#142A40" stroke="#FFFFFF" stroke-width="0.93"/>
+<circle cx="579.60" cy="460.60" r="6.51" fill="#D58214" stroke="#FFFFFF" stroke-width="0.93"/>
+<path d="M319.20 485.46 L319.20 420.00" fill="none" stroke="#D52D3A" stroke-width="1.42" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="319.20" cy="485.46" r="3.10" fill="#D52D3A" stroke="none" stroke-width="1"/>
+<text x="319.20" y="405.00" font-size="15" font-weight="650" fill="#D52D3A" text-anchor="middle" letter-spacing="0">M  ·  后驱</text>
+<path d="M462.00 485.46 L462.00 420.00" fill="none" stroke="#008A85" stroke-width="1.42" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="462.00" cy="485.46" r="3.10" fill="#008A85" stroke="none" stroke-width="1"/>
+<text x="462.00" y="405.00" font-size="15" font-weight="650" fill="#008A85" text-anchor="middle" letter-spacing="0">Servo  ·  转向</text>
+<path d="M226.8 533.7 L315.7 592 V607" fill="none" stroke="#D58214" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="226.80" cy="533.68" r="3.05" fill="#D58214" stroke="none" stroke-width="1"/>
+<text x="315.70" y="628.00" font-size="15" font-weight="650" fill="#D58214" text-anchor="middle" letter-spacing="0">差速器</text>
+<path d="M579.6 561.4 L523.6 592 V607" fill="none" stroke="#008A85" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="579.60" cy="561.40" r="4.12" fill="#D58214" stroke="none" stroke-width="1"/>
+<text x="523.60" y="628.00" font-size="15" font-weight="650" fill="#008A85" text-anchor="middle" letter-spacing="0">7L 齿条</text>
+<text x="856.00" y="327.00" font-size="17" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">左转时，右后轮更快</text>
+<text x="1218.00" y="326.00" font-size="14" font-weight="500" fill="#536B7B" text-anchor="end" letter-spacing="0">第 31 帧</text>
+<text x="856.00" y="367.00" font-size="15" font-weight="600" fill="#142A40" text-anchor="start" letter-spacing="0">后桥转速</text>
+<text x="1218.00" y="367.00" font-size="14" font-weight="500" fill="#536B7B" text-anchor="end" letter-spacing="0">转 / 分</text>
+<text x="856.00" y="405.00" font-size="14" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">左后轮</text>
+<rect x="953.00" y="394.70" width="196.00" height="10.60" rx="5.30" fill="#ECF1F5" stroke="none" stroke-width="1"/>
+<rect x="953.00" y="394.70" width="147.78" height="10.60" rx="5.30" fill="#008A85" stroke="none" stroke-width="1"/>
+<text class="en" x="1218.00" y="405.00" font-size="16" font-weight="650" fill="#142A40" text-anchor="end" letter-spacing="0">37.70</text>
+<text x="856.00" y="443.00" font-size="14" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">差速器外壳</text>
+<rect x="953.00" y="432.70" width="196.00" height="10.60" rx="5.30" fill="#ECF1F5" stroke="none" stroke-width="1"/>
+<rect x="953.00" y="432.70" width="163.27" height="10.60" rx="5.30" fill="#9FB2C0" stroke="none" stroke-width="1"/>
+<text class="en" x="1218.00" y="443.00" font-size="16" font-weight="650" fill="#142A40" text-anchor="end" letter-spacing="0">41.65</text>
+<text x="856.00" y="481.00" font-size="14" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">右后轮</text>
+<rect x="953.00" y="470.70" width="196.00" height="10.60" rx="5.30" fill="#ECF1F5" stroke="none" stroke-width="1"/>
+<rect x="953.00" y="470.70" width="178.75" height="10.60" rx="5.30" fill="#D52D3A" stroke="none" stroke-width="1"/>
+<text class="en" x="1218.00" y="481.00" font-size="16" font-weight="650" fill="#142A40" text-anchor="end" letter-spacing="0">45.60</text>
+<path d="M856.00 501.00 L1218.00 501.00" fill="none" stroke="#E6ECF1" stroke-width="1.36" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="856.00" y="527.00" font-size="15" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">伺服轴转角</text>
+<text x="1218.00" y="527.00" font-size="16" font-weight="600" fill="#142A40" text-anchor="end" letter-spacing="0">+51.43°</text>
+<text x="856.00" y="557.00" font-size="15" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">齿条横移</text>
+<text x="1218.00" y="557.00" font-size="16" font-weight="600" fill="#142A40" text-anchor="end" letter-spacing="0">向右  5.49 mm</text>
+<text x="856.00" y="587.00" font-size="15" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">两前轮转角</text>
+<text x="1218.00" y="587.00" font-size="16" font-weight="600" fill="#142A40" text-anchor="end" letter-spacing="0">向左  20.1°</text>
+<rect x="854.00" y="604.00" width="366.00" height="94.00" rx="10.00" fill="#FBEDEF" stroke="none" stroke-width="1"/>
+<text x="871.00" y="631.00" font-size="16" font-weight="650" fill="#AA2530" text-anchor="start" letter-spacing="0">用转速验证差速器</text>
+<text x="871.00" y="655.00" font-size="14" font-weight="500" fill="#142A40" text-anchor="start" letter-spacing="0">两后轮的平均转速等于差速器外壳转速。</text>
+<text x="871.00" y="677.00" font-size="14" font-weight="500" fill="#142A40" text-anchor="start" letter-spacing="0">到第 91 帧，车轮右转，左后轮更快。</text>
+<circle cx="43.00" cy="757.00" r="4.30" fill="#D52D3A" stroke="none" stroke-width="1"/>
+<text x="57.00" y="763.00" font-size="15" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">原作依据</text>
+<text x="149.00" y="763.00" font-size="15" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">博主采用双电机、刚性前后桥与红外控制。车桥参照 42075 第一册步骤 22–29、34–37。</text>
+<circle cx="43.00" cy="790.00" r="4.30" fill="#D58214" stroke="none" stroke-width="1"/>
+<text x="57.00" y="796.00" font-size="15" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">重构与估算</text>
+<text x="149.00" y="796.00" font-size="15" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">轴距、轮距与支架按观察需要重新布置。图中转速来自慢放台架动画，未做实车测量。</text>
+<text x="1242.00" y="795.00" font-size="15" font-weight="600" fill="#D52D3A" text-anchor="end" letter-spacing="0">运动核验  ↗</text>
+<a xlink:href="../../notes/car.html" target="_blank" aria-label="运动核验  ↗"><title>运动核验  ↗</title><rect x="1130" y="774" width="115" height="30" fill="#FFFFFF" fill-opacity="0" pointer-events="all"/></a>
+</svg>

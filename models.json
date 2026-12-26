@@ -1,0 +1,1116 @@
+{
+  "series": [
+    {
+      "module": "car",
+      "name": "遥控车底盘",
+      "eng": "RC CHASSIS",
+      "tag": "M + SERVO",
+      "color": "D92A39",
+      "eye": [
+        0.7,
+        -1.58,
+        1.34
+      ],
+      "hero": 31,
+      "slot": 1,
+      "by": "PrithvitheSmiley · 42075 改装",
+      "spec": "M 8883 + Servo 88004",
+      "path": "20T → 28T 差速器   /   12T → 7L 齿条",
+      "metric": "转向 ±20.05°",
+      "caption": "前轮随齿条转向，后桥两侧按弯道半径差速。",
+      "note": "按公开实车布置重构。参考 42075 桥组，改用 25L 轴距和外置供电。底盘在台架上原地运行。",
+      "terms": "小车 汽车 遥控 car steering M电机 齿条 差速 伺服 42075",
+      "url": "https://littekidcreations.wordpress.com/2020/06/13/lego-technic-basic-remote-control-chassis/",
+      "more": [
+        [
+          "42075 搭建图",
+          "https://www.lego.com/en-us/service/building-instructions/42075"
+        ]
+      ],
+      "marks": [
+        [
+          1,
+          "直行"
+        ],
+        [
+          31,
+          "左转"
+        ],
+        [
+          61,
+          "差速"
+        ],
+        [
+          91,
+          "右转"
+        ],
+        [
+          121,
+          "反向"
+        ],
+        [
+          211,
+          "回中前"
+        ]
+      ],
+      "masks": [
+        "06",
+        "07"
+      ],
+      "detail": [
+        [
+          "转向机构",
+          [
+            10,
+            0,
+            3
+          ],
+          [
+            0.3,
+            -0.4,
+            1.6
+          ],
+          20
+        ],
+        [
+          "后桥差速",
+          [
+            -12,
+            0,
+            3.3
+          ],
+          [
+            -0.8,
+            -0.95,
+            1.6
+          ],
+          16
+        ]
+      ]
+    },
+    {
+      "module": "biped",
+      "name": "双足行走器",
+      "eng": "TWIN CRANK",
+      "tag": "2 × M",
+      "color": "E79A10",
+      "eye": [
+        -0.85,
+        -1.6,
+        1.42
+      ],
+      "hero": 6,
+      "slot": 2,
+      "by": "Brick Experiment Channel",
+      "spec": "2 × PF M 8883",
+      "path": "双蜗杆 24∶1   /   尾拨 3∶1",
+      "metric": "理论步长 109.74 mm",
+      "caption": "两只宽脚同步运动，足板和底橇交替承重。",
+      "note": "依据 MOC-218691 的实机照片及轨迹图重建。原版 CAD 未取得，内部布置和 BuWizz 外壳为推定。",
+      "terms": "Walker BEC 双足 步行 足板 蜗杆 MOC-218691 尾拨 机器人",
+      "url": "https://brickexperimentchannel.wordpress.com/2025/09/28/5-lego-walkers/",
+      "more": [
+        [
+          "作者模型与清单",
+          "https://brickexperimentchannel.wordpress.com/2024/11/30/partlists-and-instructions/"
+        ],
+        [
+          "原作视频",
+          "https://www.youtube.com/watch?v=LOJuK3eR8FM&t=78s"
+        ]
+      ],
+      "marks": [
+        [
+          1,
+          "迈步"
+        ],
+        [
+          17,
+          "底橇着地"
+        ],
+        [
+          49,
+          "尾拨"
+        ],
+        [
+          83,
+          "足板着地"
+        ],
+        [
+          109,
+          "抬身"
+        ],
+        [
+          169,
+          "反向拨尾"
+        ]
+      ],
+      "masks": [
+        "07",
+        "09"
+      ],
+      "detail": [
+        [
+          "蜗杆与宽脚",
+          [
+            0,
+            -1,
+            5
+          ],
+          [
+            0.02,
+            -1,
+            0.16
+          ],
+          44
+        ],
+        [
+          "俯视步态",
+          [
+            1,
+            -1.4,
+            0
+          ],
+          [
+            0,
+            -0.001,
+            1
+          ],
+          53
+        ]
+      ]
+    },
+    {
+      "module": "spider",
+      "name": "Klann 八足蜘蛛",
+      "eng": "KLANN SPIDER",
+      "tag": "2 × M",
+      "color": "008B89",
+      "eye": [
+        0.71,
+        -1.55,
+        0.96
+      ],
+      "hero": 35,
+      "slot": 3,
+      "by": "DIY Walkers · Klann V3",
+      "spec": "2 × PF M 8883",
+      "path": "双路 8T → 40T   /   八套连杆",
+      "metric": "曲轴 30 rpm",
+      "caption": "同侧两组曲柄相差半周，右侧会减速再反转。",
+      "note": "参照 V3 长腿版和黄铜支杆。5∶1 减速与支架为本次设计。原地展示足序，不积分整机平移。",
+      "terms": "spider walker 蜘蛛 八足 八条腿 Klann V3 差速 机器人 连杆",
+      "url": "https://www.diywalkers.com/klanns-spider-ev3-long-legs.html",
+      "more": [
+        [
+          "各代结构",
+          "https://www.diywalkers.com/mechanical-spider.html"
+        ],
+        [
+          "作者的连杆模拟",
+          "https://scratch.mit.edu/projects/197997463/"
+        ]
+      ],
+      "marks": [
+        [
+          1,
+          "直步"
+        ],
+        [
+          42,
+          "换支承足"
+        ],
+        [
+          76,
+          "右路减速"
+        ],
+        [
+          121,
+          "右路反转"
+        ],
+        [
+          167,
+          "恢复直步"
+        ],
+        [
+          211,
+          "内外换相"
+        ]
+      ],
+      "masks": [
+        "01",
+        "02",
+        "03",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "detail": [
+        [
+          "单侧连杆",
+          [
+            0,
+            0,
+            13.4
+          ],
+          [
+            0.01,
+            -1,
+            0.12
+          ],
+          56
+        ],
+        [
+          "双路传动",
+          [
+            0,
+            0,
+            14
+          ],
+          [
+            0.72,
+            -1,
+            0.83
+          ],
+          31
+        ]
+      ]
+    },
+    {
+      "module": "tracked",
+      "name": "42065 履带赛车",
+      "eng": "TRACKED RACER",
+      "tag": "2 × M",
+      "color": "82AB0A",
+      "eye": [
+        0.97,
+        -1.6,
+        1.15
+      ],
+      "hero": 32,
+      "slot": 4,
+      "by": "Philippe Hurbain · LDraw OMR",
+      "spec": "2 × PF M 8883",
+      "path": "10 齿链轮   /   每侧 37 节履带",
+      "metric": "履带节距 12 mm",
+      "caption": "两根拨杆分别控制两条履带，模拟直行和原地转向。",
+      "note": "依据 42065-1 的 OMR 文件装配。保留原电气线束，重解履带铰点，重排遥控器。未补原套装贴纸。",
+      "terms": "RC tracked racer 42065 42065-1 履带 链轮 坦克 遥控器",
+      "url": "https://library.ldraw.org/omr/sets/349",
+      "more": [
+        [
+          "套装规格",
+          "https://www.lego.com/en-us/product/rc-tracked-racer-42065"
+        ],
+        [
+          "搭建图",
+          "https://www.lego.com/en-us/service/building-instructions/42065"
+        ]
+      ],
+      "marks": [
+        [
+          1,
+          "同向起步"
+        ],
+        [
+          31,
+          "同向"
+        ],
+        [
+          61,
+          "切换"
+        ],
+        [
+          91,
+          "反向转弯"
+        ],
+        [
+          151,
+          "倒车"
+        ],
+        [
+          211,
+          "回转"
+        ]
+      ],
+      "masks": [
+        "机身护罩",
+        "车架",
+        "防撞架",
+        "电池与接收器",
+        "电气与线束",
+        "双通道"
+      ],
+      "detail": [
+        [
+          "链轮与履带",
+          [
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            1,
+            0.09
+          ],
+          32
+        ],
+        [
+          "俯看双驱",
+          [
+            -2,
+            -6.15,
+            0
+          ],
+          [
+            0,
+            -0.05,
+            1
+          ],
+          58
+        ]
+      ]
+    },
+    {
+      "module": "walker",
+      "name": "Walker1 四足",
+      "eng": "WALKER 1",
+      "tag": "XL",
+      "color": "216AD2",
+      "eye": [
+        1.15,
+        -1.5,
+        0.83
+      ],
+      "hero": 21,
+      "slot": 5,
+      "by": "yoff · Walker1",
+      "spec": "PF XL 8882",
+      "path": "8T → 24T → 24T   /   12∶20 → 12∶14",
+      "metric": "曲柄转速 6/35",
+      "caption": "顶置 XL 经过复合齿轮带动两根横轴，对角足同步。",
+      "note": "按作者 LDCad 机架和齿轮复现。对运动关节按整数孔距重新求解，蓝色区分活动足。按原图省略外接供电。",
+      "terms": "walker1 yoff 四足 仿生 机器人 XL 8882 锥齿 复合",
+      "url": "https://github.com/yoff/lego-walker",
+      "more": [
+        [
+          "作者演示",
+          "https://yoff.github.io/lego-walker/Walker1/"
+        ],
+        [
+          "搭建图",
+          "https://yoff.github.io/lego-walker/Walker1/Walker1.pdf"
+        ]
+      ],
+      "marks": [
+        [
+          1,
+          "足板平齐"
+        ],
+        [
+          22,
+          "对角抬足"
+        ],
+        [
+          48,
+          "交换支承"
+        ],
+        [
+          121,
+          "反转"
+        ],
+        [
+          160,
+          "回程"
+        ],
+        [
+          211,
+          "复位前"
+        ]
+      ],
+      "masks": [
+        "01",
+        "05"
+      ],
+      "detail": [
+        [
+          "复合齿轮",
+          [
+            0,
+            0,
+            12.25
+          ],
+          [
+            1,
+            -0.22,
+            0.07
+          ],
+          22
+        ],
+        [
+          "步态侧视",
+          [
+            -0.4,
+            0,
+            9.5
+          ],
+          [
+            0,
+            -1,
+            0.05
+          ],
+          34
+        ]
+      ]
+    },
+    {
+      "module": "straight",
+      "name": "直线连杆仪",
+      "eng": "INVERSOR",
+      "tag": "SERVO",
+      "color": "ED611C",
+      "eye": [
+        0.34,
+        -1.62,
+        0.54
+      ],
+      "hero": 30,
+      "slot": 6,
+      "by": "kovzol · Peaucellier",
+      "spec": "PF Servo 88004",
+      "path": "±90°   /   3L 曲柄 → 8L 与 4L 连杆",
+      "metric": "直线行程 128 mm",
+      "caption": "伺服旋转时，红色指针沿竖直标尺移动。",
+      "note": "采用开源教学机构的几何关系。原作用手推动，伺服、支架和标尺为本次改造。15 个角位置按等间距近似。",
+      "terms": "Peaucellier inversor 直线 反演器 绘图仪 伺服机构 连杆 舵机",
+      "url": "https://github.com/kovzol/lego-linkages#peaucelliers-linkage",
+      "more": [
+        [
+          "原理交互图",
+          "https://www.geogebra.org/m/dhpbsjdB"
+        ],
+        [
+          "伺服规格",
+          "https://www.lego.com/en-us/product/power-functions-servo-motor-88004"
+        ]
+      ],
+      "marks": [
+        [
+          1,
+          "中位"
+        ],
+        [
+          31,
+          "上行"
+        ],
+        [
+          61,
+          "上止点"
+        ],
+        [
+          121,
+          "中位"
+        ],
+        [
+          181,
+          "下止点"
+        ],
+        [
+          211,
+          "返回"
+        ]
+      ],
+      "masks": [
+        "01"
+      ],
+      "detail": [
+        [
+          "正视量程",
+          [
+            0,
+            0,
+            9.5
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          29
+        ],
+        [
+          "双薄梁曲柄",
+          [
+            0,
+            -2,
+            9.5
+          ],
+          [
+            1,
+            -0.7,
+            0.32
+          ],
+          19
+        ]
+      ]
+    },
+    {
+      "module": "heli",
+      "name": "42052 共轴直升机",
+      "eng": "HEAVY LIFT",
+      "tag": "PF M",
+      "color": "E77815",
+      "eye": [
+        0.86,
+        -1.65,
+        0.63
+      ],
+      "hero": 29,
+      "slot": 7,
+      "by": "Philippe Hurbain · LDraw OMR",
+      "spec": "PF M 8883",
+      "path": "12T → 24T   /   双 28T 转盘   /   蜗杆 → 8T",
+      "metric": "旋翼 ±3/14 · 吊程 55 mm",
+      "caption": "上下两层旋翼同轴反转，另一组离合齿轮驱动绞盘收放货箱。",
+      "note": "42052 主模型。固定旋翼与绞盘两档，机身悬置。舱门、尾跳板和舵面保持原姿态。重建吊索绕卷，省略机身贴纸。",
+      "terms": "42052-1 helicopter lift 双旋翼 飞机 直升机 货运 共轴 反转 绞盘 齿轮 离合 吊钩",
+      "url": "https://library.ldraw.org/omr/sets/107",
+      "more": [
+        [
+          "搭建图",
+          "https://www.lego.com/en-us/service/building-instructions/42052"
+        ],
+        [
+          "套装规格",
+          "https://www.lego.com/en-us/product/heavy-lift-helicopter-42052"
+        ],
+        [
+          "设计师演示",
+          "https://www.youtube.com/watch?v=ItInq-jROCk"
+        ]
+      ],
+      "marks": [
+        [
+          1,
+          "双档接合"
+        ],
+        [
+          31,
+          "收绳"
+        ],
+        [
+          61,
+          "提升最快"
+        ],
+        [
+          121,
+          "吊程顶点"
+        ],
+        [
+          181,
+          "下放最快"
+        ],
+        [
+          211,
+          "减速落箱"
+        ]
+      ],
+      "masks": [
+        "01",
+        "02",
+        "03",
+        "09",
+        "10",
+        "13"
+      ],
+      "detail": [
+        [
+          "共轴双转盘",
+          [
+            2.6,
+            0.0,
+            34.0
+          ],
+          [
+            0.8,
+            -1.5,
+            0.4
+          ],
+          15.0
+        ],
+        [
+          "选档与绞盘",
+          [
+            5.8,
+            0.0,
+            27.55
+          ],
+          [
+            -0.7,
+            1.85,
+            -0.34
+          ],
+          25.0
+        ]
+      ]
+    },
+    {
+      "module": "crane",
+      "slot": 8,
+      "name": "42042 履带起重机",
+      "eng": "CRAWLER CRANE",
+      "tag": "L",
+      "color": "1770C2",
+      "eye": [
+        0.68,
+        -1.75,
+        0.66
+      ],
+      "hero": 64,
+      "by": "Philippe Hurbain · LDraw OMR",
+      "spec": "PF L 88003",
+      "path": "D 档   /   蜗杆 → 8 齿   /   双承绳",
+      "metric": "卷筒减速 8∶1",
+      "caption": "电机经换向齿轮组带动前卷筒收绳，动滑轮架和抓斗升起，短暂停留后回落。",
+      "note": "依据 42042-1 重建，D 档接通。变幅、回转、履带与手动抓爪固定。按绳长反算升程，未模拟载荷与弹性。",
+      "terms": "42042-1 Crawler Crane 42042 绞车 吊车 起重机 履带 卷筒 抓斗 滑轮 蜗杆 88003",
+      "url": "https://library.ldraw.org/omr/sets/52",
+      "more": [
+        [
+          "官方规格",
+          "https://www.lego.com/en-se/product/crawler-crane-42042"
+        ],
+        [
+          "搭建图",
+          "https://www.lego.com/en-us/service/building-instructions/42042"
+        ]
+      ],
+      "marks": [
+        [
+          1,
+          "D 档待机"
+        ],
+        [
+          6,
+          "起升"
+        ],
+        [
+          61,
+          "半程"
+        ],
+        [
+          116,
+          "顶停"
+        ],
+        [
+          126,
+          "回落"
+        ],
+        [
+          236,
+          "复位"
+        ]
+      ],
+      "masks": [
+        "驾驶室与机罩",
+        "机台与拨杆导框",
+        "电源与线束",
+        "绞车支座",
+        "停用支路",
+        "变幅滑轮组"
+      ],
+      "detail": [
+        [
+          "换向与绞车",
+          [
+            -30.8,
+            0,
+            14.8
+          ],
+          [
+            -0.55,
+            -1,
+            0.76
+          ],
+          25.5
+        ],
+        [
+          "滑轮与抓斗",
+          [
+            38,
+            0,
+            46.3
+          ],
+          [
+            0.68,
+            -1,
+            0.25
+          ],
+          62
+        ]
+      ]
+    },
+    {
+      "module": "bucket",
+      "name": "42055 斗轮挖掘机",
+      "eng": "BUCKET WHEEL",
+      "tag": "XL · 35∶1",
+      "color": "EFA61B",
+      "eye": [
+        0.84,
+        2.1,
+        0.8
+      ],
+      "hero": 66,
+      "slot": 9,
+      "by": "Philippe Hurbain · LDraw OMR",
+      "spec": "PF XL 8882",
+      "path": "5∶1 → 66 节主带 → 双 140T 内齿圈",
+      "metric": "斗轮总减速 35∶1",
+      "caption": "主带既运料又传力，另一支路穿过上转台驱动卸料带。",
+      "note": "固定在官方 A 档。前 4 秒工作，后 4 秒倒放复位。保持底盘、回转和臂架静止，省去矿车与散料。",
+      "terms": "bucket wheel 42055-1 斗轮挖掘机 工程机械 链轮 输送带 采矿 齿圈 过载离合",
+      "url": "https://library.ldraw.org/omr/sets/302",
+      "more": [
+        [
+          "乐高搭建图",
+          "https://www.lego.com/en-us/service/building-instructions/42055"
+        ],
+        [
+          "原装配置",
+          "https://www.lego.com/en-us/product/bucket-wheel-excavator-42055"
+        ],
+        [
+          "Blakbird 传动拆解",
+          "https://www.eurobricks.com/forum/forums/topic/139364-review-42055-bucket-wheel-excavator/"
+        ]
+      ],
+      "marks": [
+        [
+          1,
+          "工作档"
+        ],
+        [
+          16,
+          "匀速"
+        ],
+        [
+          61,
+          "输送"
+        ],
+        [
+          106,
+          "减速"
+        ],
+        [
+          121,
+          "倒放复位"
+        ],
+        [
+          226,
+          "复位减速"
+        ]
+      ],
+      "masks": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "detail": [
+        [
+          "双圈斗轮",
+          [
+            29.3,
+            2,
+            28.2
+          ],
+          [
+            0.17,
+            1,
+            0.25
+          ],
+          55
+        ],
+        [
+          "限矩与换档",
+          [
+            -33,
+            -1.7,
+            36.3
+          ],
+          [
+            -0.99,
+            -1.24,
+            1.75
+          ],
+          32
+        ]
+      ]
+    },
+    {
+      "module": "dozer",
+      "name": "8275 遥控推土机",
+      "eng": "MOTORIZED DOZER",
+      "tag": "2 × XL + 2 × M",
+      "color": "DB8B08",
+      "eye": [
+        1.16,
+        -1.73,
+        0.88
+      ],
+      "hero": 72,
+      "slot": 11,
+      "by": "Max Martin Richter · LDraw OMR",
+      "spec": "2 × PF XL 8882 + 2 × PF M 8883",
+      "path": "双 XL 独立履带 · 双 M 驱动前铲和后耙",
+      "metric": "每圈行进 72 mm",
+      "caption": "左后、右前两路链轮分别驱动 43 节履带，右路同时带动六缸活塞。",
+      "note": "循环演示固定底盘，前铲与后耙错峰升降。按 OMR 每侧 43 节，乐高图纸第 71 步为 42 节。",
+      "terms": "8275-1 bulldozer dozer ripper PF 遥控推土机 履带差速 铲刀 松土器 推雪铲 四通道 V6",
+      "url": "https://library.ldraw.org/omr/sets/851",
+      "more": [
+        [
+          "乐高搭建图",
+          "https://www.lego.com/en-us/service/building-instructions/8275"
+        ],
+        [
+          "第 2 册 · 第 71 步",
+          "https://assets.prod.dbix.i.lego.com/pdf/8275/4529125.pdf#page=60"
+        ],
+        [
+          "OMR 源模型",
+          "https://library.ldraw.org/media/omr_models/971/8275-1.mpd"
+        ]
+      ],
+      "marks": [
+        [
+          1,
+          "直行 · 起铲"
+        ],
+        [
+          31,
+          "抬耙"
+        ],
+        [
+          61,
+          "右转"
+        ],
+        [
+          91,
+          "后耙到顶"
+        ],
+        [
+          121,
+          "倒车 · 降铲"
+        ],
+        [
+          151,
+          "落耙"
+        ],
+        [
+          181,
+          "左转"
+        ],
+        [
+          211,
+          "后耙归位"
+        ]
+      ],
+      "masks": [
+        "01",
+        "02",
+        "PF"
+      ],
+      "detail": [
+        [
+          "右前驱与 V6",
+          [
+            8,
+            0,
+            7.8
+          ],
+          [
+            -0.21,
+            -0.86,
+            1.92
+          ],
+          26
+        ],
+        [
+          "后耙与传动",
+          [
+            -20.8,
+            0,
+            8.25
+          ],
+          [
+            -0.38,
+            -1.65,
+            0.36
+          ],
+          41
+        ]
+      ]
+    },
+    {
+      "module": "insect",
+      "name": "Insect 六足步行机",
+      "eng": "INSECT WALKER V2",
+      "tag": "1 × L",
+      "color": "5A5FC3",
+      "eye": [
+        0.82,
+        1.85,
+        0.85
+      ],
+      "hero": 44,
+      "slot": 12,
+      "by": "Frank van der Most · MOC-18949",
+      "spec": "PF L 88003 + AA 8881",
+      "path": "三蜗杆分流 · 3 × 26 节链 · 六只滑足",
+      "metric": "每周期 66.3 mm",
+      "caption": "一根纵轴同时带动三个蜗杆。前后足同摆，中足反摆，两组三足轮流支撑。",
+      "note": "作者公开 LDraw。按其注释校正中蜗杆，蓝链节标记行程。步长为平地接触解。",
+      "terms": "六足 昆虫 蜘蛛 机器人 三角 步态 Frank van der Most MOC-18949 88003 8881 Insect Walker V2 hexapod tripod worm chain",
+      "url": "https://frankvandermost.com/mocs/insect-walker-v2/",
+      "more": [
+        [
+          "作者 V1 · 步态原理",
+          "https://frankvandermost.com/mocs/insect-walker/"
+        ],
+        [
+          "作者 LDraw",
+          "https://bricksafe.com/files/Frank_van_der_Most/insect-walker-v2/Lego%20Insect%20walker%20v2.ldr"
+        ],
+        [
+          "Rebrickable",
+          "https://rebrickable.com/mocs/MOC-18949/Frank_van_der_Most/insect-walker-v2/"
+        ]
+      ],
+      "marks": [
+        [
+          1,
+          "左前支撑"
+        ],
+        [
+          34,
+          "六足换步"
+        ],
+        [
+          61,
+          "右前支撑"
+        ],
+        [
+          88,
+          "六足换步"
+        ],
+        [
+          121,
+          "反转"
+        ],
+        [
+          154,
+          "交接"
+        ],
+        [
+          181,
+          "右前支撑"
+        ],
+        [
+          208,
+          "交接"
+        ]
+      ],
+      "masks": [
+        "01",
+        "02",
+        "PF"
+      ],
+      "detail": [
+        [
+          "蜗杆、链与曲柄",
+          [
+            3.0,
+            0.0,
+            16.0
+          ],
+          [
+            -0.26,
+            -1.8,
+            1.62
+          ],
+          23
+        ],
+        [
+          "横轴与滑足",
+          [
+            11.0,
+            -4.0,
+            7.0
+          ],
+          [
+            1.24,
+            -1.8,
+            0.26
+          ],
+          29
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Power Functions · 元件规格",
+      "https://www.lego.com/en-at/themes/power-functions/element-spec",
+      "PF M L XL Servo"
+    ],
+    [
+      "LDraw · 零件及原始作者",
+      "https://library.ldraw.org/",
+      "CAD DAT 零件"
+    ],
+    [
+      "LDraw · 套装模型库",
+      "https://library.ldraw.org/omr",
+      "OMR MPD 套装"
+    ],
+    [
+      "Brick Experiment · 模型下载索引",
+      "https://brickexperimentchannel.wordpress.com/2024/11/30/partlists-and-instructions/",
+      "2 4 8 16 足 模型"
+    ],
+    [
+      "DIY Walkers · 机械蜘蛛",
+      "https://www.diywalkers.com/mechanical-spider.html",
+      "Klann"
+    ],
+    [
+      "yoff · 连杆仿真工具",
+      "https://github.com/yoff/LegoTechnicSimulation",
+      "Blender MuJoCo"
+    ],
+    [
+      "Technic · 十速变速箱",
+      "https://www.brickhub.org/i/594",
+      "变速 齿轮 转速"
+    ],
+    [
+      "Jaap Joris Vens · 零转弯割草机",
+      "https://brickhub.org/i/590",
+      "PF motors"
+    ],
+    [
+      "Orionrobots · 六足机",
+      "https://orionrobots.co.uk/2002/08/04/lego-hexapod-designs.html",
+      "六足 机器人"
+    ]
+  ]
+}

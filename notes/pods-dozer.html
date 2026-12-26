@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11 · 8275 四通道改装 · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#lab">← 返回工坊</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　05</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html" aria-current="page">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　05</div>
+<h1>11 · 8275 四通道改装</h1>
+<ul class="notetoc"><li><a href="#s0">先试一次换线</a></li><li><a href="#s1">单独复用</a></li><li><a href="#s2">原型与改装范围</a></li><li><a href="#s3">检查与复现</a></li></ul><p class="minor">本章记录 Blender 工程的建模与核验过程。网页可查看影片、图解和数据，场景操作需在桌面工坊进行。</p><p><a href="../research/pods/dozer-ESP4.webp">四路模块总览</a> · <a href="../research/pods/Modules.webp">控制模块总览</a> · <a href="../research/pods/dozer-checks.json">整机装配核验</a></p>
+<p><img loading="lazy" src="../research/pods/dozer-ESP.webp" alt="装在 8275 驾驶室后方的 ESP32-C3 和两块 TB6612FNG 驱动板"></p>
+ <h2 id="s0">先试一次换线</h2>
+<p>从车尾向下看，四个通道分别用橙、青、黄、紫标记。固定在底板上的字母表示<strong>插口</strong>，跟随线端移动的短字表示<strong>电机</strong>。在主工程中从 ABCD 换成 DCBA，可以看到两根履带线和两根工具线都换了位置。仅反向某一路时，插头留在原位。</p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>线端字样</th>
+<th>对应机构</th>
+<th align="right">原文件电机行号</th>
+<th>ABCD 时占用</th>
+<th>DCBA 时占用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>L XL</td>
+<td>左履带，后部 XL 8882</td>
+<td align="right">2266</td>
+<td>A</td>
+<td>D</td>
+</tr>
+<tr>
+<td>R XL</td>
+<td>右履带，前部 XL 8882</td>
+<td align="right">737</td>
+<td>B</td>
+<td>C</td>
+</tr>
+<tr>
+<td>BLD</td>
+<td>前铲 M 8883</td>
+<td align="right">4691</td>
+<td>C</td>
+<td>B</td>
+</tr>
+<tr>
+<td>RIP</td>
+<td>后耙 M 8883</td>
+<td align="right">4202</td>
+<td>D</td>
+<td>A</td>
+</tr>
+</tbody></table></div>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>RF 默认 ABCD</th>
+<th>RF 换成 DCBA</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../research/pods/dozer-RF.webp"><img loading="lazy" src="../research/pods/dozer-RF.webp" alt="默认线序"></a></td>
+<td><a href="../research/pods/dozer-DCBA.webp"><img loading="lazy" src="../research/pods/dozer-DCBA.webp" alt="反序接线"></a></td>
+</tr>
+</tbody></table></div>
+<p>两种控制方式各有 24 种不重复的四通道排列。RF 的四个 PF 插头顶端带 3069b 识别片，颜色沿用了原车的红蓝组合。ESP 的四个蓝色双线端子前方带黑色标识。第一块 TB6612FNG 的 A/B 输出对应外部 A/B，第二块板的 A/B 输出对应外部 C/D。模型中 M 和 XL 均仅画两根有效电机导线。</p>
+ <h2 id="s1">单独复用</h2>
+<p>8275 安装套件和控制器分别封装。护罩铰轴绕局部 X 从 0° 转至 −100° 后，可以观察两块双路驱动板。</p><div class="tableScroll"><table>
+<thead>
+<tr>
+<th>01 · 8275 安装套件</th>
+<th>02 · 四路控制器</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../research/pods/dozer-ESP4.webp"><img loading="lazy" src="../research/pods/dozer-ESP4.webp" alt="控制器、专用托架、下置电池和独立电源线"></a></td>
+<td><a href="../research/pods/dozer-board.webp"><img loading="lazy" src="../research/pods/dozer-board.webp" alt="8 × 6 上层模块"></a></td>
+</tr>
+<tr>
+<td>包含 8 × 8 承托板、四孔线夹、双柱支架、独立电池和电源线。</td>
+<td>上层控制器可与其他自制机架结合，需另配电源。</td>
+</tr>
+</tbody></table></div>
+<p>两者的根物体都位于上层控制器底面中心。1 个 Blender 单位为 8 mm。目标场景若每单位表示 1 米，请将总成根物体等比缩放为 0.008。独立资产没有车辆和电机引线。主工程按车身几何安装线束。</p>
+ <h2 id="s2">原型与改装范围</h2>
+<p><a rel="noreferrer" target="_blank" href="https://www.lego.com/en-us/service/building-instructions/8275">乐高原套装图纸</a>与 <a rel="noreferrer" target="_blank" href="https://library.ldraw.org/omr/sets/851">Max Martin Richter 的 LDraw OMR 主模型</a>用于核对原车电机、红外接收器和电池位置。数字定位对应<a href="https://library.ldraw.org/media/omr_models/971/8275-1.mpd" rel="noreferrer" target="_blank">本地 MPD</a>的行号，作者署名与 CC BY 2.0 声明保留在源文件里。新托架、线夹、无线电池盒和双板控制器由本项目设计。元件来源和尺寸依据见<a href="pods.html">控制模块说明</a>及 <a href="../library/LDraw-Credits.txt">LDraw 署名表</a>。</p>
+<ul>
+<li><strong>上层</strong>保留第 5177、5178 行的两根 3702 带孔砖，利用原接收器下方 16 个凸点安装 41539 承托板。支架后侧另有两根立柱。RF 采用 8 × 4 电池盒，含电芯的名义尺寸 64 × 32 × 30.4 mm。ESP 用 3036 底板，控制器设计包络 64 × 48 × 16 mm。</li>
+<li><strong>下层</strong>沿用第 191 行原 8881 电池盒的四个耳座位置，专用支架使用 <code>s/919s01</code>。ESP 版将独立 2S 软包布置在下层，通过红黑电源线连接上层。RF 电池盒自带电芯，下层换成轻质格栅。两套上层组件的扣合面中心均在机身局部坐标 <code>(−10.5, 0, 18.4)</code> L。下舱中心为 <code>(−12, 0, 13.5)</code> L。</li>
+<li><strong>供电</strong>使用两节标称 3.7 V 电芯的串联示意。电机端实际模拟电压会随电源设置、负载和压降变化。板件展示功能分区，未实现射频协议、外部固件、PCB 布线和散热核验。用户操作只作用于仿真，不接真实电路。</li>
+<li><strong>线长</strong>按电机原出线点计算。默认 RF 四路中心线长约 411、442、253、217 mm，ESP 约 380、356、151、186 mm。所有映射合计的范围约为 151–484 mm。<a rel="noreferrer" target="_blank" href="https://www.protechnic.ch/lego-technic-set-8275-parts.html">8275 零件表</a>给出的原电机线长约 200 mm。因此图中按改装后的独立线束布置，较长通道需要加长，不能假定原线直接够用。模型切换至不同长度的预制走线，没有模拟收放余线和弯曲寿命。</li>
+<li><strong>质量</strong>按旧 8881 含六节 AA 约 192 g、两只 8884 各约 20 g、四个旧标记片合计约 1 g，暂估拆下 233 g。两种适配方案的托架和线束各计 36 g，RF 本体 56 g，ESP 双驱动板控制器与独立电池合计 67 g。装上 RF 增加 92 g，装上 ESP 增加 103 g，相对原车分别减轻 141 g 和 130 g。这些数值用于比较载荷，尚未实物称量。</li>
+</ul>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>驾驶室后方的电池仓与线夹</th>
+<th>上层控制器开罩</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../research/pods/dozer-battery.webp"><img loading="lazy" src="../research/pods/dozer-battery.webp" alt="独立电源与线夹"></a></td>
+<td><a href="../research/pods/dozer-open.webp"><img loading="lazy" src="../research/pods/dozer-open.webp" alt="三窗护罩打开 100 度"></a></td>
+</tr>
+</tbody></table></div>
+ <h2 id="s3">检查与复现</h2>
+<p>装机特写取自履带动作版首帧。完整运动核验使用带前铲、后耙动作的整车版。接线核验从场景中读取四根导线的插口，向仿真接收器各端口送入不同的指令，比较逻辑电机与实物化插头的对应关系。每套控制器均覆盖 24 种布线和 16 种独立换向组合，共 768 项。RF 采用比例模式，ESP 还核对了快速换向时的 200 ms 空转间隔。</p>
+<p>检查程序在禁用自动执行脚本的 Blender 5.3.1 中使用整车动作第 1–241 帧。对 842 个静态网格只检查一次，544 个运动网格逐帧检查。48 个排列的 32 条不同电机路线均接触对应电机出线口和目标端子。每条引线的两根导线直径各 0.868 mm，折线中心最小距离约 0.926 mm。ESP 保护架从 0° 至 −100° 每度检查一次。保存接线为 DCBA 的副本并重新打开后，48 个排列均能再次切换。</p>
+<p>整机与安装件共初筛 29,819,796 对包围盒，131,576 对进入精查。除原销孔、底板凸点和对应电机出线口的配合外，没有检出额外机架交叉。检查的包围盒重叠阈值为 0.024 mm。结果只覆盖该循环的离散姿态与模块切换，不包含任意四轴组合下的连续碰撞、引线拉伸、壳内元件制造公差或通电测试。</p>
+
+
+
+<footer class="spaced"><a href="pods.html">‹　可拆装控制模块</a><a href="pods-insect.html">›　六足机模块与线束</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

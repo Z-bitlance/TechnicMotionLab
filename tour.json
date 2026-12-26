@@ -1,0 +1,101 @@
+[
+  {
+    "source": "00",
+    "first": 0,
+    "seconds": 4,
+    "title": "运动工坊",
+    "hint": "控制面板  /  选择机组",
+    "url": "home",
+    "start": 0
+  },
+  {
+    "source": "01",
+    "first": 20,
+    "seconds": 6,
+    "title": "驱动与转向",
+    "hint": "机构 01  /  遥控车底盘",
+    "url": "01",
+    "start": 4
+  },
+  {
+    "source": "P01",
+    "first": 60,
+    "seconds": 6,
+    "title": "带载爬坡",
+    "hint": "试跑 P01  /  四通道电池",
+    "url": "P01",
+    "start": 10
+  },
+  {
+    "source": "20",
+    "first": 0,
+    "seconds": 6,
+    "title": "步态与支承",
+    "hint": "画廊 20  /  接触时序",
+    "url": "gaits",
+    "start": 16
+  },
+  {
+    "source": "02",
+    "first": 10,
+    "seconds": 4,
+    "title": "双足与尾拨",
+    "hint": "机构 02  /  Brick Experiment Channel",
+    "url": "02",
+    "start": 22
+  },
+  {
+    "source": "03",
+    "first": 15,
+    "seconds": 5,
+    "title": "八足连杆",
+    "hint": "机构 03  /  DIY Walkers",
+    "url": "03",
+    "start": 26
+  },
+  {
+    "source": "P03",
+    "first": 47,
+    "seconds": 5,
+    "title": "波纹路面",
+    "hint": "试跑 P03  /  波高 8 mm",
+    "url": "P03",
+    "start": 31
+  },
+  {
+    "source": "P12",
+    "first": 90,
+    "seconds": 5,
+    "title": "三足交替",
+    "hint": "试跑 P12  /  Frank van der Most",
+    "url": "P12",
+    "start": 36
+  },
+  {
+    "source": "10",
+    "first": 30,
+    "seconds": 5,
+    "title": "大型动力机械",
+    "hint": "画廊 10  /  重型机组",
+    "url": "home",
+    "start": 41
+  },
+  {
+    "source": "P11",
+    "first": 0,
+    "seconds": 6,
+    "title": "四路同时工作",
+    "hint": "试跑 P11  /  8275 遥控推土机",
+    "url": "P11",
+    "start": 46
+  },
+  {
+    "source": "P15",
+    "first": 0,
+    "seconds": 8,
+    "title": "抬起前铲脱困",
+    "hint": "试跑 P15  /  接触与滑差",
+    "url": "P15",
+    "start": 52
+  }
+]

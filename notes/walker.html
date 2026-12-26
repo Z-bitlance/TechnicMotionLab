@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>05　Walker1 四足行走器 · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#05">← 回到 Walker1 四足</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　11</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html" aria-current="page">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　11</div>
+<h1>05　Walker1 四足行走器</h1>
+<ul class="notetoc"><li><a href="#s0">从 XL 到四只脚</a></li><li><a href="#s1">重建方法</a></li></ul><p class="minor">本章记录 Blender 工程的建模与核验过程。网页可查看影片、图解和数据，场景操作需在桌面工坊进行。</p><p><a href="../motion/05.mp4">8 秒循环</a> · <a href="../stills/05.webp">高清图</a> · <a href="https://yoff.github.io/lego-walker/Walker1/Walker1.ldr" rel="noreferrer" target="_blank">原始 LDCad 文件</a></p>
+<p><a rel="noreferrer" target="_blank" href="https://github.com/yoff/lego-walker">作者 yoff</a>提供了 <a rel="noreferrer" target="_blank" href="https://yoff.github.io/lego-walker/Walker1/">Walker1 步态与传动视频</a>、<a rel="noreferrer" target="_blank" href="https://yoff.github.io/lego-walker/Walker1/Walker1.ldr">装配文件</a>和<a rel="noreferrer" target="_blank" href="https://yoff.github.io/lego-walker/Walker1/Walker1.pdf">搭建图</a>。建模依据作者发布的装配文件。原文件头标有 Author: LDraw，项目页面由 yoff 发布。没有据此推定整套模型可自由再发布。</p>
+ <h2 id="s0">从 XL 到四只脚</h2>
+<p>选择「复合齿轮」，打开「拆看传动」，可从顶部沿灰色大齿轮追到下方横轴。再恢复全机并选择「步态侧视」。第 1 帧两对足等高，随后一对抬起，半周期后另一对抬起。第 121 帧后反转。</p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>级次</th>
+<th>啮合</th>
+<th align="right">转速相对 XL 的幅值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>输入</td>
+<td>8882 XL 的十字轴直接带动 8T</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>惰轮</td>
+<td>8T → 24T</td>
+<td align="right">1/3</td>
+</tr>
+<tr>
+<td>复合轴</td>
+<td>24T → 24T，同轴 12T</td>
+<td align="right">1/3</td>
+</tr>
+<tr>
+<td>分动轴</td>
+<td>12T → 20T，两端同轴 12T</td>
+<td align="right">1/5</td>
+</tr>
+<tr>
+<td>两根曲柄轴</td>
+<td>12T → 14T 直角传动</td>
+<td align="right">6/35</td>
+</tr>
+</tbody></table></div>
+<p>单次去程 4 秒，曲柄走两整圈。横向两端的曲柄销反相，前后两端的初相也相反，因此对角腿同相。显示的正负号按各局部轴定义。机架展示原地交替承重，未模拟摩擦导致的水平位移。与作者装配一致，外部电源及控制电缆省略。</p>
+ <h2 id="s1">重建方法</h2>
+<ol>
+<li>读取原文件的 main.ldr 和 Engine-mount.ldr。静态车架和传动件保留源坐标，原文行号和颜色记在对象属性中。把 58121 拆为 59154c01 外壳和 47157 轴套，活动梁与足板改用蓝色区分。</li>
+<li>以两根曲柄的中心为基准，曲柄半径 1L。上方固定点距曲柄中心横向 2L、竖向 4L。先求 2L 摇杆圆与 4L 上段圆的交点，再用平行四边形关系推算 10L 主腿、6L 小腿与足板姿态。这里的长度均指孔中心距离，10L 孔距对应 11 孔梁。</li>
+<li>每帧从四个刚性足板最低角计算机身高度。每条腿维持三维装配层次，所有销轴、足板和梁独立变换。未缩放梁长或对模型作形变。</li>
+</ol>
+<p>齿相检查沿传动反向逐对扫描齿面，初相相对原摆位分别调整 11.25°、3.25°、−11.5°、−2°。LDraw 齿面和十字轴孔有局部接触或网格相交。对已校正的成品再次运行时，输出的是相对于新起始姿态的补偿量。<a href="../verification.json">整体验证</a>第 05 组记录 6/35 比率、曲柄同步、销轴半径、足板触地及整圈闭合误差。没有进行稳定性、扭矩或强度测试。</p>
+
+<footer class="spaced"><a href="tracked.html">‹　04　42065 履带赛车</a><a href="straight.html">›　06　直线连杆仪</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

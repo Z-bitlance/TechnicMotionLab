@@ -1,0 +1,194 @@
+{
+  "blender": "5.3.1",
+  "samples_including_loop_endpoint": 241,
+  "meshes": 148,
+  "ribbon_strands": 12,
+  "actions": 11,
+  "private_marked_gear_meshes": [
+    "18575",
+    "62821",
+    "32270"
+  ],
+  "parts_by_ldraw_number": {
+    "10130c01": 1,
+    "10152": 1,
+    "11946": 1,
+    "11947": 2,
+    "15413": 4,
+    "18575": 1,
+    "2780": 38,
+    "32062": 2,
+    "32073": 2,
+    "32123a": 2,
+    "32270": 1,
+    "32278": 1,
+    "32316": 3,
+    "32523": 2,
+    "32524": 5,
+    "3707": 1,
+    "3713": 12,
+    "40490": 3,
+    "41239": 2,
+    "42003": 4,
+    "4274": 12,
+    "43093": 4,
+    "44294": 2,
+    "4519": 1,
+    "47157": 1,
+    "48989": 2,
+    "56145": 4,
+    "58119": 1,
+    "58123": 1,
+    "58124c01": 3,
+    "59143c01": 1,
+    "62821": 1,
+    "64178": 1,
+    "64179": 1,
+    "6536": 2,
+    "6558": 9,
+    "6589": 3,
+    "87761": 1,
+    "98138": 10
+  },
+  "peak_abs_values": {
+    "servo_deg": 51.4285718839605,
+    "front_steer_deg": 20.05104312940064,
+    "rack_travel_mm": 5.485714435577393,
+    "planet_relative_deg": 22.526443703491246,
+    "m_rpm": 82.45759535876233,
+    "housing_rpm": 58.89822385463735,
+    "rear_differential_rpm": 8.809304783915643
+  },
+  "sampled_poses": {
+    "1": {
+      "input_motor_rev": -0.0,
+      "housing_rev": 0.0,
+      "servo_deg": 0.0,
+      "rack_mm": -0.0,
+      "steering_deg": 0.0,
+      "left_rear_rev": 0.0,
+      "right_rear_rev": 0.0,
+      "planet_deg": 0.0
+    },
+    "31": {
+      "input_motor_rev": -0.5125631223636306,
+      "housing_rev": 0.3661165051324517,
+      "servo_deg": 51.4285718839605,
+      "rack_mm": -5.485714435577393,
+      "steering_deg": 20.05104312940064,
+      "left_rear_rev": 0.34165209561780463,
+      "right_rear_rev": 0.3905809525925942,
+      "planet_deg": -8.80719254791482
+    },
+    "61": {
+      "input_motor_rev": -1.7499999538344482,
+      "housing_rev": 1.249999977866176,
+      "servo_deg": 0.0,
+      "rack_mm": -0.0,
+      "steering_deg": 0.0,
+      "left_rear_rev": 1.1874265658229382,
+      "right_rear_rev": 1.3125733899094136,
+      "planet_deg": -22.526443703491246
+    },
+    "91": {
+      "input_motor_rev": -2.987437012978238,
+      "housing_rev": 2.1338834505999,
+      "servo_deg": -51.4285718839605,
+      "rack_mm": 5.485714435577393,
+      "steering_deg": -20.05104312940064,
+      "left_rear_rev": 2.1094190790307485,
+      "right_rear_rev": 2.158347973951033,
+      "planet_deg": -8.80719254791482
+    },
+    "121": {
+      "input_motor_rev": -3.4999999076688963,
+      "housing_rev": 2.499999955732352,
+      "servo_deg": 0.0,
+      "rack_mm": 0.0,
+      "steering_deg": 0.0,
+      "left_rear_rev": 2.499999955732352,
+      "right_rear_rev": 2.499999955732352,
+      "planet_deg": -2.0355549961366507e-13
+    },
+    "151": {
+      "input_motor_rev": -2.987437012978238,
+      "housing_rev": 2.1338834505999,
+      "servo_deg": -51.4285718839605,
+      "rack_mm": 5.485714435577393,
+      "steering_deg": -20.05104312940064,
+      "left_rear_rev": 2.1094190790307485,
+      "right_rear_rev": 2.158347973951033,
+      "planet_deg": -8.80719254791482
+    },
+    "181": {
+      "input_motor_rev": -1.7499999538344482,
+      "housing_rev": 1.249999977866176,
+      "servo_deg": 0.0,
+      "rack_mm": 0.0,
+      "steering_deg": 0.0,
+      "left_rear_rev": 1.1874265658229382,
+      "right_rear_rev": 1.3125733899094136,
+      "planet_deg": -22.526443703491246
+    },
+    "211": {
+      "input_motor_rev": -0.5125631223636306,
+      "housing_rev": 0.3661165051324517,
+      "servo_deg": 51.4285718839605,
+      "rack_mm": -5.485714435577393,
+      "steering_deg": 20.05104312940064,
+      "left_rear_rev": 0.34165209561780463,
+      "right_rear_rev": 0.3905809525925942,
+      "planet_deg": -8.80719254791482
+    },
+    "241": {
+      "input_motor_rev": 0.0,
+      "housing_rev": 0.0,
+      "servo_deg": 0.0,
+      "rack_mm": -0.0,
+      "steering_deg": 0.0,
+      "left_rear_rev": 0.0,
+      "right_rear_rev": 0.0,
+      "planet_deg": 0.0
+    }
+  },
+  "max_errors": {
+    "rigid_transform": 2.384185791015625e-07,
+    "ratio_rad": 9.5367431640625e-07,
+    "housing_rad": 4.76837158203125e-07,
+    "planet_rad": 3.8743019104003906e-07,
+    "rack_mm": 2.0577304571389732e-07,
+    "parallel_rad": 0.0,
+    "steering_closure_mm": 8.529922399520072e-06,
+    "loop_matrix": 0.0
+  },
+  "cable_endpoint_midline_error_mm": 8.857575194232535e-06,
+  "tyre_floor_gap_mm": [
+    0.0015599851937615483,
+    0.16777604659214163
+  ],
+  "selected_nonmating_screen": {
+    "note": "Discrete-frame BVH test only. Deliberate mates omitted. See verify.py.",
+    "watched_ldraw": [
+      "15413",
+      "18575",
+      "32270",
+      "3707",
+      "48989",
+      "62821",
+      "6589",
+      "87761"
+    ],
+    "pair_frames": 449224,
+    "bvh_tests": 6940,
+    "flush_or_mesh_contact_resolved_by_0.01_mm": {
+      "C  左 · 2L 转向节  ·  48989 / C  左 · 前轮轴套  ·  3713": 196,
+      "C  左 · 2L 转向节  ·  48989 / C  左 · 半轴止推  ·  32123a": 156,
+      "C  右 · 2L 转向节  ·  48989 / C  右 · 前轮轴套  ·  3713": 192,
+      "C  右 · 2L 转向节  ·  48989 / C  右 · 半轴止推  ·  32123a": 166,
+      "C  行星锥齿 · 12T  ·  6589 / C  左 · 半轴锥齿 12T  ·  6589": 40,
+      "C  行星锥齿 · 12T  ·  6589 / C  右 · 半轴锥齿 12T  ·  6589": 40
+    },
+    "overlapping_pair_frames": {},
+    "scope": "No tooth flank certification. 18575 × 62821 and 32270 × 87761 use nominal mount centres; LDraw display facets can intersect."
+  }
+}

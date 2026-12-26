@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>07 ｜ 42052 共轴直升机 · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#07">← 回到 42052 共轴直升机</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　13</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html" aria-current="page">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　13</div>
+<h1>07 ｜ 42052 共轴直升机</h1>
+<ul class="notetoc"><li><a href="#s0">搭建依据</a></li><li><a href="#s1">传动和取景</a></li><li><a href="#s2">与原图的差异</a></li><li><a href="#s3">复核</a></li></ul><p class="minor">本章记录 Blender 工程的建模与核验过程。网页可查看影片、图解和数据，场景操作需在桌面工坊进行。</p><p><img loading="lazy" src="../research/heli/preview.webp" alt="共轴直升机与提升中的绿色货箱"></p>
+<p>这是 <a rel="noreferrer" target="_blank" href="https://www.lego.com/en-us/product/heavy-lift-helicopter-42052">LEGO 42052 主模型</a>。机身悬置，右拨叉接合旋翼，左拨叉接合绞盘。第 1 至 121 帧正转收绳，第 121 至 241 帧反转放回。30 fps 播放 1 至 240 帧，每 8 秒回到起点。橙色条纹标记上旋翼，青色条纹标记下旋翼，齿轮各自标出一齿，方便逐帧看转向。</p>
+ <h2 id="s0">搭建依据</h2>
+<p><a rel="noreferrer" target="_blank" href="https://library.ldraw.org/omr/sets/107">Philippe Hurbain（Philo）的 LDraw OMR 42052-1</a> 提供了装配矩阵、颜色、线束和绳结。<a rel="noreferrer" target="_blank" href="https://library.ldraw.org/media/omr_models/121/42052-1.mpd">原始 MPD</a> 的<a href="https://library.ldraw.org/media/omr_models/121/42052-1.mpd" rel="noreferrer" target="_blank">作者文件</a>保留 <a rel="noreferrer" target="_blank" href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> 署名和各子件声明。几何来自 <a rel="noreferrer" target="_blank" href="https://library.ldraw.org/">LDraw Parts Library</a>，各件许可与作者见 <a href="../library/LDraw-Credits.txt">LDraw-Credits.txt</a>。</p>
+<p>以 <a rel="noreferrer" target="_blank" href="https://www.lego.com/en-us/service/building-instructions/42052">LEGO 官方搭建图</a>中 <a rel="noreferrer" target="_blank" href="https://assets.prod.dbix.i.lego.com/pdf/42052/6205577.pdf">6205577 主模型册</a>的步骤号为准，结合<a rel="noreferrer" target="_blank" href="https://www.youtube.com/watch?v=ItInq-jROCk">设计师演示</a>和 <a rel="noreferrer" target="_blank" href="https://brickset.com/article/19133/">Brickset 评测</a>辨识选档和功能。</p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>核对的装配</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>43，65–68</td>
+<td>换档拨叉与 12 齿输入小齿轮</td>
+</tr>
+<tr>
+<td>69–83，86–99</td>
+<td>蜗杆、8 齿轮、卷筒与绳钩，两排 16 齿轮和 20 齿传动</td>
+</tr>
+<tr>
+<td>113，115–129，137</td>
+<td>24 齿离合器、背对背的 28 齿转盘、上下 12 齿轮与贯通轴</td>
+</tr>
+<tr>
+<td>141–142，150–154</td>
+<td>8883 M 电机、8881 电池盒与插头</td>
+</tr>
+<tr>
+<td>287–299，300–304</td>
+<td>上下三叶桨、桨面条纹与绿色货箱</td>
+</tr>
+</tbody></table></div>
+ <h2 id="s1">传动和取景</h2>
+<p><img loading="lazy" src="../research/heli/rotors.webp" alt="共轴转盘与贯通轴"></p>
+<ol>
+<li>机头方向为局部 +X，左舷为 +Y，向上为 +Z。把 M 输出沿 +X 的累计角记作 q，单位为弧度。12T 驱动白色 24T 保护离合器，右轴转角为 −q/2。前排经四次 16∶16 啮合接下层 12T，再经偏置的 24T 接上层 12T，两个小齿轮同向。</li>
+<li>两个 99010 转盘齿圈朝向相反，99009 浅灰底座静止。<strong>下方齿圈通过内轴带动上层桨</strong>，上方齿圈带动下层外轮毂。两桨相对 +Z 的转角依次为 −3q/14 和 +3q/14。收绳半周期内输入转 14 圈，两组各转 3 圈。</li>
+</ol>
+<p><img loading="lazy" src="../research/heli/winch.webp" alt="电机、选档齿列和绞盘"></p>
+<ol start="3">
+<li>后排的 16 齿轮把动力传至左轴。左拨叉经过 16∶16、20∶12 接单头蜗杆，后排同轴的 16T 可自由转动。蜗杆转角为 −5q/6，8T 卷筒轴绕 +Y 转 +5q/48。绞盘一程多绕 35/24 圈。</li>
+<li>令 t 为秒，取 q = 14π × (1 − cos(2πt/8))，换向点平滑停转。按相邻帧差分，升程段 M 峰值 329.83 rpm、两组桨约 ∓70.68 rpm、蜗杆 −274.86 rpm、卷筒 +34.36 rpm。曲线是演示设定，参考 <a rel="noreferrer" target="_blank" href="https://www.lego.com/en-gr/themes/power-functions/element-spec">PF M 电机空载规格</a>，未实测负载下转速。</li>
+<li>估算有效卷绕半径 6 mm，节距、绳径各 1.2 mm，起始 7 圈。每圈以 96 段逼近，根据螺旋弧长与横移后的斜绳长度求钩高。货箱行程 54.9884 mm。第 31、61、121、181 帧分别提升 8.05、27.49、54.99、27.49 mm。</li>
+<li>自由段的上端横移、下端高度和螺旋的显示长度通过三个原生 AVERAGE 驱动器读同一个关键帧节点「起吊 · 卷量与出索点」。关键帧版保留这三个 Curve 数据驱动，无 Python 播放回调。复制机组时须连同曲线数据和该节点一起复制，并重定驱动目标。</li>
+</ol>
+ <h2 id="s2">与原图的差异</h2>
+<ul>
+<li>递归读出 1,741 条 DAT 实例，其中包含软管、绳、线束的小段。原有 1,041 个刚体中，58120 用其外壳 59143c01 和输出 47157 分件，得到 1,042 件刚体网格，共 123 种编号。用现行 LDraw 库中的 13971、61254、33299b 取代早期内嵌版本，用正交化消除 MPD 旋转矩阵的小数截断误差。以上是建模统计，零售包件数另计。</li>
+<li>140 段电线、89 段风窗软轴、两组各 32 段软管、24 段绳结分别合并为五个网格。原绳共 407 段，绳结之外的部分改用两条可变曲线。各件属性有原文行号或段范围。</li>
+<li>从空档移至双档接合，两只离合环沿轴分别移动 0.45 个孔距，拨叉转约 24.15°。第 90 行手柄按对侧深度调到 y = −8.95。按第 127 步把第 769、770 行的两个 32054 的止挡方向反转，使止挡避开邻梁。为 2723 和 60208 轮缘留出间隙，将上桨组件抬高 0.44 mm。</li>
+<li>为看清运动，调整齿相，对 22 个齿轮的独立网格标色。第 299 步的白条另加上、下各一处彩色标记。沿用 MPD 省略机身装饰贴纸。</li>
+<li>舱门、尾跳板、舵面、起落架保持静置。离合接合且不打滑。这里验证运动关系，飞行、升力、冲击、摩擦、齿隙、弹性、载荷与保护离合器实测打滑扭矩均不在本机的求解范围。</li>
+</ul>
+ <h2 id="s3">复核</h2>
+<p>逐帧检查见 <a href="../research/heli/checks.json">校验结果</a>。</p>
+<p>Blender 5.3.1 禁用自动运行脚本，使用离线零件包复核 241 个采样点。21 个动画节点，121 个随动网格。共轴径向偏差与首尾变换差均为 0，两层桨面竖向最小间隙 27.64 mm，桨尖半径约 266.07 mm。绳端最大衔接差 0.0033 mm 以内，卷绳加自由段的总长度波动小于 0.010 mm。控制器暂停、倒放、半速、相位偏移和跨周期测试均与对应采样帧一致。</p>
+<p>后半周期逐帧变换与前半周期严格镜像。前 121 帧对不同运动组的网格用包围盒筛选，再做 17,537 对次 BVH 面相交检查。轴套、孔座与六组齿面或蜗杆仍有几何接触，名单按 MPD 行号保存在检查结果中。筛选阈值为 0.016 mm，未见这些已知配合以外的动态相交。本检查不覆盖组内自碰、曲线面或帧间连续碰撞，不能由此推断实体装配公差。</p>
+
+<footer class="spaced"><a href="straight.html">‹　06　直线连杆仪</a><a href="crane.html">›　08　42042 履带起重机</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

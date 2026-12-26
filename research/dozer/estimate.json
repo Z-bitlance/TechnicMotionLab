@@ -1,0 +1,16 @@
+{
+  "density_g_cm3": 1.05,
+  "non_electric_meshes": 1382,
+  "non_electric_codes": 127,
+  "non_electric_mass_g": 1171.7485,
+  "one_of_each_grams": {
+    "XL": 72.0,
+    "M": 33.5,
+    "IR": 20.6,
+    "AA box empty": 59.0,
+    "one AA": 23.0
+  },
+  "estimated_total_g": 1620.9485,
+  "parts_catalogue_adjustment_g": 1706.0,
+  "adopted_simulation_g": 1680.0
+}

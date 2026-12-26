@@ -1,0 +1,134 @@
+[
+  {
+    "part": "8883",
+    "kind": "M",
+    "state": "idle",
+    "supply_V": 9.0,
+    "measure": "rpm",
+    "observed": 400,
+    "predicted": 405.0,
+    "error_percent": 1.25,
+    "source": "https://brickexperimentchannel.wordpress.com/2023/11/15/characteristics-of-lego-parts/"
+  },
+  {
+    "part": "8883",
+    "kind": "M",
+    "state": "idle",
+    "supply_V": 9.0,
+    "measure": "A",
+    "observed": 0.06,
+    "predicted": 0.065,
+    "error_percent": 8.33,
+    "source": "https://brickexperimentchannel.wordpress.com/2023/11/15/characteristics-of-lego-parts/"
+  },
+  {
+    "part": "8883",
+    "kind": "M",
+    "state": "locked",
+    "supply_V": 6.8,
+    "measure": "A",
+    "observed": 0.6,
+    "predicted": 0.64222,
+    "error_percent": 7.04,
+    "source": "https://brickexperimentchannel.wordpress.com/2023/11/15/characteristics-of-lego-parts/"
+  },
+  {
+    "part": "8883",
+    "kind": "M",
+    "state": "locked",
+    "supply_V": 6.8,
+    "measure": "Ncm",
+    "observed": 15.0,
+    "predicted": 8.31111,
+    "error_percent": -44.59,
+    "source": "https://brickexperimentchannel.wordpress.com/2023/11/15/characteristics-of-lego-parts/"
+  },
+  {
+    "part": "88003",
+    "kind": "L",
+    "state": "idle",
+    "supply_V": 8.6,
+    "measure": "rpm",
+    "observed": 375,
+    "predicted": 372.66667,
+    "error_percent": -0.62,
+    "source": "https://brickexperimentchannel.wordpress.com/2023/11/15/characteristics-of-lego-parts/"
+  },
+  {
+    "part": "88003",
+    "kind": "L",
+    "state": "idle",
+    "supply_V": 8.6,
+    "measure": "A",
+    "observed": 0.14,
+    "predicted": 0.12,
+    "error_percent": -14.29,
+    "source": "https://brickexperimentchannel.wordpress.com/2023/11/15/characteristics-of-lego-parts/"
+  },
+  {
+    "part": "88003",
+    "kind": "L",
+    "state": "locked",
+    "supply_V": 5.7,
+    "measure": "A",
+    "observed": 0.85,
+    "predicted": 0.82333,
+    "error_percent": -3.14,
+    "source": "https://brickexperimentchannel.wordpress.com/2023/11/15/characteristics-of-lego-parts/"
+  },
+  {
+    "part": "88003",
+    "kind": "L",
+    "state": "locked",
+    "supply_V": 5.7,
+    "measure": "Ncm",
+    "observed": 22.0,
+    "predicted": 11.4,
+    "error_percent": -48.18,
+    "source": "https://brickexperimentchannel.wordpress.com/2023/11/15/characteristics-of-lego-parts/"
+  },
+  {
+    "part": "8882",
+    "kind": "XL",
+    "state": "idle",
+    "supply_V": 8.8,
+    "measure": "rpm",
+    "observed": 220,
+    "predicted": 215.11111,
+    "error_percent": -2.22,
+    "source": "https://brickexperimentchannel.wordpress.com/2023/11/15/characteristics-of-lego-parts/"
+  },
+  {
+    "part": "8882",
+    "kind": "XL",
+    "state": "idle",
+    "supply_V": 8.8,
+    "measure": "A",
+    "observed": 0.1,
+    "predicted": 0.08,
+    "error_percent": -20.0,
+    "source": "https://brickexperimentchannel.wordpress.com/2023/11/15/characteristics-of-lego-parts/"
+  },
+  {
+    "part": "8882",
+    "kind": "XL",
+    "state": "locked",
+    "supply_V": 4.9,
+    "measure": "A",
+    "observed": 1.05,
+    "predicted": 0.98,
+    "error_percent": -6.67,
+    "source": "https://brickexperimentchannel.wordpress.com/2023/11/15/characteristics-of-lego-parts/"
+  },
+  {
+    "part": "8882",
+    "kind": "XL",
+    "state": "locked",
+    "supply_V": 4.9,
+    "measure": "Ncm",
+    "observed": 40.0,
+    "predicted": 21.77778,
+    "error_percent": -45.56,
+    "source": "https://brickexperimentchannel.wordpress.com/2023/11/15/characteristics-of-lego-parts/"
+  }
+]

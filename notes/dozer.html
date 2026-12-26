@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11 · 8275 遥控推土机 · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#11">← 回到 8275 遥控推土机</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　16</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html" aria-current="page">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　16</div>
+<h1>11 · 8275 遥控推土机</h1>
+<ul class="notetoc"><li><a href="#s0">四路动力</a></li><li><a href="#s1">两种演示</a></li><li><a href="#s2">来源和装配改动</a></li><li><a href="#s3">动作回放与检查</a></li></ul><p class="minor">本章记录 Blender 工程的建模与核验过程。网页可查看影片、图解和数据，场景操作需在桌面工坊进行。</p><p><a href="../research/dozer/Drive-cutaway.mp4">31 秒静音拆解</a> · <a href="../research/dozer/structure.svg">整机结构卡</a> · <a href="../research/dozer/tools.html">拖动前铲与后耙</a> · <a href="../research/dozer/tools.svg">工具连杆图</a> · <a href="pods-dozer.html">四口改装</a> · <a href="../research/dozer/checks.json">运动核验</a></p>
+<p><img loading="lazy" src="../research/dozer/overview.webp" alt="8275 全机，第 72 帧"></p>
+<p>在 Blender 的 <strong>11 · 8275 遥控推土机</strong> 场景中，先播放一次整机动作。打开“右前驱与 V6”机位后，隐藏 01 驾驶室、02 底盘和 PF 电气组，可以跟着带标记的齿轮看右侧 XL 如何同时推动履带和六个活塞。切到“后耙与传动”机位，可以看到后部万向节随上动臂改变夹角。保留 08 和 09 组可单看前铲，保留 10 和 11 组可单看松土器。</p>
+ <h2 id="s0">四路动力</h2>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>通道及原电机</th>
+<th align="right">原 MPD 行号</th>
+<th>传动路径</th>
+<th>正向效果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A · 左后 XL 8882</td>
+<td align="right">2266</td>
+<td>16T → 16T 惰轮 → 16T，同轴 12T → 20T</td>
+<td>左后链轮驱动左履带</td>
+</tr>
+<tr>
+<td>B · 右前 XL 8882</td>
+<td align="right">737</td>
+<td>相同减速，另经锥齿轮带动 V6</td>
+<td>右前链轮驱动右履带，六缸活塞随动</td>
+</tr>
+<tr>
+<td>C · 前铲 M 8883</td>
+<td align="right">4691</td>
+<td>8T → 24T 离合，两对 16T，单头蜗杆 → 24T</td>
+<td>刃口从 6.98 升至 53.29 mm</td>
+</tr>
+<tr>
+<td>D · 后耙 M 8883</td>
+<td align="right">4202</td>
+<td>8T → 24T 离合，十字万向节，单头蜗杆 → 24T</td>
+<td>耙尖从 0 升至 28.69 mm</td>
+</tr>
+</tbody></table></div>
+<p><img loading="lazy" src="../research/dozer/driveline.webp" alt="移去外壳、支架和电气组件后的传动路径"></p>
+<p><strong>履带。</strong> 三只 16 齿轮维持速比 1∶1。12 齿轮驱动 20 齿轮后，链轮转速为电机的 60%。10 齿链轮每圈推进 10 节，节距 12 mm，所以 XL 每转一圈推进 <strong>6 节、72 mm</strong>。单侧尺度换算为 0.072/(2π) ≈ 0.011459 m/rad。履带中心距 128 mm，前后链轮中心距 192 mm。底部直段在参考相位为 15 节、180 mm，接地节数随转动略变。走带行程与车辆在地面的实际位移分别计算。</p>
+<p><strong>版本差异。</strong> <a rel="noreferrer" target="_blank" href="https://assets.prod.dbix.i.lego.com/pdf/8275/4529125.pdf#page=60">乐高第 2 册第 60 页，第 71 步</a>标出 84 块链板，每侧 42 节。作者的 <a href="https://library.ldraw.org/media/omr_models/971/8275-1.mpd" rel="noreferrer" target="_blank">OMR 文件</a>第 6423–6465 行有 43 块 57518，分别由第 238、239 行引用。本项目保留 <strong>每侧 43 节</strong>，包括上段下垂。复现实物原版时应参照乐高的 42 节图纸。这个差异影响整圈长度和回程段轮廓，不改变链轮齿数和上述 72 mm/转。</p>
+<p><strong>闭链。</strong> 先沿 MPD 给出的铰点建立周期导向轨迹，再将两端已啮合的销点约束在 10 齿正多边形的节圆上。半径按 12/(2 sin 18°) ≈ 19.42 mm 确定。每步用相邻铰点的距离约束同时修正剩余销点，含第 43 节接回第 1 节的接缝。每侧三块橙色链板随材料移动。16 组支重轮与托带轮取 5.6 mm 名义滚动半径。使用实际链板最低顶点作平地支承修正，循环中车架起伏小于 0.025 mm。回程段跟随重建轨迹，未计算逐链板的自重、摩擦和张力。</p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th><a href="../research/dozer/engine.webp">右前驱和六缸机构</a></th>
+<th><a href="../research/dozer/ripper.webp">后耙和万向节</a></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><img loading="lazy" src="../research/dozer/engine.webp" alt="右前 XL 与六缸"></td>
+<td><img loading="lazy" src="../research/dozer/ripper.webp" alt="后部松土器"></td>
+</tr>
+</tbody></table></div>
+<p><strong>右路六缸。</strong> 右前 XL 通过原文件第 323、347 行的一对 12 齿锥齿轮换向。再由 12T、20T、12T 传到纵向曲轴，曲轴转速与 B 输出相同。曲柄半径 4 mm，连杆球心距 16 mm，气缸沿横向和竖向的 4∶3 斜线分两排布置。每帧求解连杆长度和气缸导向线的交点，得到约 8 mm 的活塞行程。单独驱动 A 时，六缸机构不动。</p>
+<p><strong>前后工具。</strong> C 的横轴总减速为 72∶1，工作角为 −8° 至 78°。上限留出摇臂和 53178 模拟液压缸的间隙。D 的上动臂范围为 26.88° 至 49°，单万向节使输出轴瞬时转速随相位变化。两路都按离合器正常接合求解，端部以软件限位停止。详细关节、传力臂、地形采样点和干涉检查见<a href="dozer-tools.html">两套工具的计算说明</a>及<a href="../research/dozer/tools_report.json">工具回读结果</a>。</p>
+ <h2 id="s1">两种演示</h2>
+<p>工坊默认在原地展示四路机构。第 1–240 帧构成 8 秒循环，第 241 帧用于验证闭合。前铲在第 1–121 帧抬升，随后下降。后耙第 31–91 帧抬升，保持到第 151 帧，再降到第 211 帧。右转和左转是两条履带的指令组合，实际车身移动由遥控试验场的地面模型负责。</p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>循环时间</th>
+<th align="right">左履带</th>
+<th align="right">右履带</th>
+<th>指令</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0–2 s</td>
+<td align="right">+7 节</td>
+<td align="right">+7 节</td>
+<td>直行</td>
+</tr>
+<tr>
+<td>2–4 s</td>
+<td align="right">+4 节</td>
+<td align="right">−4 节</td>
+<td>右转</td>
+</tr>
+<tr>
+<td>4–6 s</td>
+<td align="right">−7 节</td>
+<td align="right">−7 节</td>
+<td>倒车</td>
+</tr>
+<tr>
+<td>6–8 s</td>
+<td align="right">−4 节</td>
+<td align="right">+4 节</td>
+<td>左转</td>
+</tr>
+</tbody></table></div>
+<p><a href="../research/dozer/Drive-cutaway.mp4">独立教学片</a>采用另一套时序，分段只给一个电机输入。主画面、整条支路和局部特写来自同一时刻的模型。齿轮另有分路着色，齿面的小标记便于追踪转角。前铲段把电机峰值降到约 97.7 rpm，使 8 齿轮的过齿频率约为 13.0 Hz，便于 30 fps 回放。画面中的转速、行程和高度均由本段输入计算。</p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>短片时间</th>
+<th>观察重点</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0–3 s</td>
+<td>整机和四只电机的位置关系</td>
+</tr>
+<tr>
+<td>3–8 s</td>
+<td>A 正转两圈，左履带走带 144 mm</td>
+</tr>
+<tr>
+<td>8–14 s</td>
+<td>B 正转两圈，右履带与 V6 同步</td>
+</tr>
+<tr>
+<td>14–25 s</td>
+<td>C 正转 17.20 圈，双摇臂提起铲刀</td>
+</tr>
+<tr>
+<td>25–31 s</td>
+<td>D 正转约 4.72 圈，万向节传力抬耙</td>
+</tr>
+</tbody></table></div>
+ <h2 id="s2">来源和装配改动</h2>
+<ul>
+<li><a rel="noreferrer" target="_blank" href="https://www.lego.com/en-us/service/building-instructions/8275">乐高 8275 搭建图</a>所列为 2007 年的 1,384 件套装。核对<a rel="noreferrer" target="_blank" href="https://assets.prod.dbix.i.lego.com/pdf/8275/4533636.pdf#page=24">第 1 册</a>第 23–25、39–41 页的两台 XL，以及<a rel="noreferrer" target="_blank" href="https://assets.prod.dbix.i.lego.com/pdf/8275/4533636.pdf#page=55">第 55 页</a>的六缸曲柄相位。<a rel="noreferrer" target="_blank" href="https://assets.prod.dbix.i.lego.com/pdf/8275/4520319.pdf#page=39">第 3 册第 39 页</a>列出两台 XL、两台 M、两只接收器、电池盒和手持遥控器。图册只作查阅，工程未附原图。</li>
+<li><a rel="noreferrer" target="_blank" href="https://library.ldraw.org/omr/sets/851">LDraw OMR 8275-1</a>由 Max Martin Richter（MMR1988）制作，technicbasics 于 2019 年整理。<a rel="noreferrer" target="_blank" href="https://library.ldraw.org/media/omr_models/971/8275-1.mpd">原始 MPD</a>保留 <a rel="noreferrer" target="_blank" href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> 许可。零件网格见 <a rel="noreferrer" target="_blank" href="https://library.ldraw.org/">LDraw Parts Library</a> 及<a href="../library/LDraw-Credits.txt">逐件署名</a>。</li>
+<li>车体向前为 +X，左为 +Y，上为 +Z。以孔距 8 mm 为单位校正 MPD 旋转矩阵、齿相、履带和关节原点。按原始行号和实例路径保留全部 3,029 个 DAT 引用，其中 1,630 段 LS70 线束合为 6 个网格。将两只 58121 和两只 58120 各拆为机壳和 47157 输出件，得到 1,403 个零件网格，加线束共 1,409 个网格。计数包含拆分件，原 MPD 仅含车载装配，未含手持发射器。改装控制器和换线方式另见<a href="pods-dozer.html">四通道套件</a>。</li>
+<li><a href="../research/dozer/estimate.json">体积估算</a>按非电气网格体积和 1.05 g/cm³ 密度得到约 1,172 g。另估两台 <a rel="noreferrer" target="_blank" href="https://www.bricklink.com/v2/catalog/catalogitem.page?P=58121c01">XL</a> 各 72 g、两台 <a rel="noreferrer" target="_blank" href="https://www.bricklink.com/v2/catalog/catalogitem.page?P=58120c01">M</a> 各 33.5 g、两只 <a rel="noreferrer" target="_blank" href="https://www.bricklink.com/v2/catalog/catalogitem.page?P=58123c01">IR 接收器</a>各 20.6 g、空电池盒约 59 g，六节 <a rel="noreferrer" target="_blank" href="https://data.energizer.com/pdfs/E91NA0426.pdf">AA 电池</a>合计 138 g，总计约 1.62 kg。另按 <a rel="noreferrer" target="_blank" href="https://www.brickmerge.de/8275-1_lego-technic-rc-bulldozer-mit-motor">Brickmerge 零件质量估值</a> 1,648 g 减去两只<a rel="noreferrer" target="_blank" href="https://www.bricklink.com/v2/catalog/catalogitem.page?P=58122c01">手持遥控器</a>再加电池，约 1.71 kg。仿真选取 1.68 kg，传动效率和负载参数为估计，未实际称重或通电测量。</li>
+</ul>
+ <h2 id="s3">动作回放与检查</h2>
+<p>机构求解器 中的 <code>motion(k)</code> 返回帧号减一时的四路累计角度。对无动画的原层级克隆调用 <code>bind("11", objects)</code>，得到 <code>apply(a,b,c,d)</code>。输入均为从最低工作位起算的电机弧度，左右正向前进，工具正向抬升。A/B 可连续正反转，C/D 夹在各自的机械工作范围内。根节点留给车身位姿和地形控制。四个电机输出节点带 <code>8275 factor</code> 标识，局部 Z 欧拉角依次为 −a、+b、+c、−d。</p>
+<p><a href="../research/dozer/checks.json">逐帧核验</a>覆盖第 1–241 帧，1,472 个模型对象的首尾世界矩阵分量一致，150 个有动作的节点与实时克隆的局部矩阵最大分量差小于 0.000001。链节销距、相邻链板端点、入齿销点和六缸球头的数值残差均小于 0.00001 mm。全行程顶点包络约为 498.62 × 246.40 × 220.45 mm。结果衡量数字装配自身的一致性。</p>
+<p><a href="../research/dozer/contact.json">独立齿面抽查</a>对九处行走与六缸传动啮合各取 16 个相位。四对 16 齿轮无相交样本，其余五处锥齿轮有面片接触或相交。仅在诊断副本中将一侧径向轮廓内缩 0.10、0.25、0.50 mm，仍有接触的齿轮副依次为 4、3、0 处。主场景保留原始齿形。该测试不能推断实际装配间隙或磨损，亦未证明任意四路输入下整车各处均无干涉。</p>
+
+
+
+
+
+<footer class="spaced"><a href="bucket.html">‹　09　42055 斗轮挖掘机</a><a href="insect.html">›　12　Insect 六足步行机</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

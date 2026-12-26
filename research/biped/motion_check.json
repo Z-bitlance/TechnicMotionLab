@@ -1,0 +1,82 @@
+{
+  "blender": "5.3.1",
+  "frames_checked_including_seam": 241,
+  "fps": 30,
+  "ldraw_mesh_instances": 114,
+  "animated_groups": 9,
+  "motors": [
+    "8883",
+    "8883"
+  ],
+  "demo_peak_rpm_M1_M2": [
+    380.003,
+    264.706
+  ],
+  "motion_bounds_studs": [
+    [
+      -18.85857,
+      -16.450274,
+      -1e-06
+    ],
+    [
+      21.361739,
+      13.775148,
+      12.6
+    ]
+  ],
+  "max_ground_offset_mm": 1.128e-05,
+  "max_ankle_pin_mismatch_mm": 1.869e-05,
+  "max_crank_length_error_mm": 2.003e-05,
+  "max_foot_slip_per_planted_frame_mm": 1.573e-05,
+  "max_drive_phase_error_rad": 9.6e-06,
+  "max_frame_1_241_matrix_difference": 0.0,
+  "estimated_no_slip_advance_mm": 109.73714,
+  "kinematic_turn_deg": 15.37132,
+  "kinematic_pitch_deg": 2.6052,
+  "feet_on_ground_inclusive": [
+    [
+      1,
+      16
+    ],
+    [
+      82,
+      136
+    ],
+    [
+      202,
+      241
+    ]
+  ],
+  "skid_on_ground_inclusive": [
+    [
+      17,
+      81
+    ],
+    [
+      137,
+      201
+    ]
+  ],
+  "tail_on_ground_inclusive": [
+    [
+      47,
+      53
+    ],
+    [
+      165,
+      171
+    ]
+  ],
+  "gear_contact_check": {
+    "sample_count": 240,
+    "method": "Diagnostic radial clearance per part on duplicate BVH points, no edits to actual meshes.",
+    "sampled_allowance_mm_to_remove_triangle_overlap": {
+      "M1 20T / 20T": 0.024,
+      "M2 12T / 12T": 0.12,
+      "Tail 8T / 24T": 0.0,
+      "Worm A / 24T": 0.024,
+      "Worm B / 24T": 0.024
+    }
+  },
+  "validity": "Kinematic reconstruction only. No torque, load, friction or physical build verification."
+}

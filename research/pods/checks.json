@@ -1,0 +1,883 @@
+{
+  "blender": "5.3.1",
+  "input": "lab.blend",
+  "autoexec": false,
+  "frames": 241,
+  "coarse_threshold_mm": 0.024,
+  "machines": {
+    "01": {
+      "support": "01  控制  ·  遥控车底盘",
+      "dock_origin_L": [
+        -2.0,
+        0.0,
+        7.8460001945495605
+      ],
+      "controller": {
+        "RF": {
+          "mass_g": 70.0,
+          "removed_g": 219.0,
+          "objects": 26,
+          "nominal_mm": [
+            64.0,
+            32.0,
+            30.4
+          ],
+          "mounts": 4,
+          "mount_max_error_mm": 1.9073486328125e-06,
+          "assignments": [
+            "AB",
+            "AC",
+            "AD",
+            "BA",
+            "BC",
+            "BD",
+            "CA",
+            "CB",
+            "CD",
+            "DA",
+            "DB",
+            "DC"
+          ],
+          "wire_centre_length_mm": {
+            "A>A": 108.062,
+            "B>B": 82.432,
+            "B>C": 125.299,
+            "B>D": 152.172,
+            "A>B": 154.441,
+            "B>A": 155.705,
+            "A>C": 163.034,
+            "A>D": 136.203
+          },
+          "removed_names": [
+            "01  8881 · 六节 AA 电池盒  ·  58119",
+            "01  8884 · 双路红外接收器  ·  58123",
+            "01  IR · 机身卡销  ·  6558",
+            "01  IR · 机身卡销  ·  6558.001",
+            "01  IR 供电线 · 1",
+            "01  IR 供电线 · 2",
+            "01  IR 供电线 · 3",
+            "01  IR 供电线 · 4",
+            "01  M 信号线 · 1",
+            "01  M 信号线 · 2",
+            "01  M 信号线 · 3",
+            "01  M 信号线 · 4",
+            "01  PF · M 插头  ·  58124c01",
+            "01  PF · Servo 插头  ·  58124c01",
+            "01  PF · 电池盒插头  ·  58124c01",
+            "01  Servo 信号线 · 1",
+            "01  Servo 信号线 · 2",
+            "01  Servo 信号线 · 3",
+            "01  Servo 信号线 · 4",
+            "01  电池盒 · 立柱固定  ·  2780",
+            "01  电池盒 · 立柱固定  ·  2780.001",
+            "01  电池盒 · 红色立柱  ·  32523",
+            "01  电池盒 · 红色立柱  ·  32523.001",
+            "01  电池盒 · 耳座销  ·  2780",
+            "01  电池盒 · 耳座销  ·  2780.001",
+            "01  电池盒 · 耳座销  ·  2780.002",
+            "01  电池盒 · 耳座销  ·  2780.003"
+          ]
+        },
+        "ESP": {
+          "mass_g": 74.0,
+          "removed_g": 219.0,
+          "objects": 28,
+          "nominal_mm": [
+            64.0,
+            32.0,
+            31.2
+          ],
+          "mounts": 4,
+          "mount_max_error_mm": 1.9073486328125e-06,
+          "assignments": [
+            "AB",
+            "BA"
+          ],
+          "wire_centre_length_mm": {
+            "A>A": 108.235,
+            "B>B": 89.523,
+            "A>B": 125.709,
+            "B>A": 123.229
+          },
+          "removed_names": [
+            "01  8881 · 六节 AA 电池盒  ·  58119",
+            "01  8884 · 双路红外接收器  ·  58123",
+            "01  IR · 机身卡销  ·  6558",
+            "01  IR · 机身卡销  ·  6558.001",
+            "01  IR 供电线 · 1",
+            "01  IR 供电线 · 2",
+            "01  IR 供电线 · 3",
+            "01  IR 供电线 · 4",
+            "01  M 信号线 · 1",
+            "01  M 信号线 · 2",
+            "01  M 信号线 · 3",
+            "01  M 信号线 · 4",
+            "01  PF · M 插头  ·  58124c01",
+            "01  PF · Servo 插头  ·  58124c01",
+            "01  PF · 电池盒插头  ·  58124c01",
+            "01  Servo 信号线 · 1",
+            "01  Servo 信号线 · 2",
+            "01  Servo 信号线 · 3",
+            "01  Servo 信号线 · 4",
+            "01  电池盒 · 立柱固定  ·  2780",
+            "01  电池盒 · 立柱固定  ·  2780.001",
+            "01  电池盒 · 红色立柱  ·  32523",
+            "01  电池盒 · 红色立柱  ·  32523.001",
+            "01  电池盒 · 耳座销  ·  2780",
+            "01  电池盒 · 耳座销  ·  2780.001",
+            "01  电池盒 · 耳座销  ·  2780.002",
+            "01  电池盒 · 耳座销  ·  2780.003"
+          ]
+        }
+      },
+      "rigid_mount_max_pose_error_L": 0.0,
+      "mesh_poses": 64,
+      "host_static": 84,
+      "host_mobile": 49,
+      "broad_tests": 761152,
+      "narrow_candidates": 44,
+      "socket_and_fastener_contacts": {
+        "pin in chassis beam": 8,
+        "motor cable socket": 12
+      },
+      "unexpected_host_contacts": [],
+      "lead_intersections": []
+    },
+    "02": {
+      "support": "02  滑橇 · 交替支承",
+      "dock_origin_L": [
+        6.0,
+        0.0,
+        0.5
+      ],
+      "controller": {
+        "RF": {
+          "mass_g": 59.0,
+          "removed_g": 70.0,
+          "objects": 20,
+          "nominal_mm": [
+            64.0,
+            32.0,
+            30.4
+          ],
+          "mounts": 32,
+          "mount_max_error_mm": 0.0,
+          "assignments": [
+            "AB",
+            "AC",
+            "AD",
+            "BA",
+            "BC",
+            "BD",
+            "CA",
+            "CB",
+            "CD",
+            "DA",
+            "DB",
+            "DC"
+          ],
+          "wire_centre_length_mm": {
+            "A>A": 86.638,
+            "B>B": 35.783,
+            "B>C": 121.935,
+            "B>D": 148.839,
+            "A>B": 177.918,
+            "B>A": 152.372,
+            "A>C": 186.51,
+            "A>D": 159.569
+          },
+          "removed_names": [
+            "02  BuWizz 2.0 · 外形复原",
+            "02  PF A · 1",
+            "02  PF A · 2",
+            "02  PF A · 3",
+            "02  PF A · 4",
+            "02  PF B · 1",
+            "02  PF B · 2",
+            "02  PF B · 3",
+            "02  PF B · 4",
+            "02  PF 插头 A  ·  58124c01",
+            "02  PF 插头 B  ·  58124c01"
+          ]
+        },
+        "ESP": {
+          "mass_g": 63.0,
+          "removed_g": 70.0,
+          "objects": 21,
+          "nominal_mm": [
+            64.0,
+            32.0,
+            31.2
+          ],
+          "mounts": 32,
+          "mount_max_error_mm": 0.0,
+          "assignments": [
+            "AB",
+            "BA"
+          ],
+          "wire_centre_length_mm": {
+            "A>A": 159.352,
+            "B>B": 107.775,
+            "A>B": 178.028,
+            "B>A": 144.687
+          },
+          "removed_names": [
+            "02  BuWizz 2.0 · 外形复原",
+            "02  PF A · 1",
+            "02  PF A · 2",
+            "02  PF A · 3",
+            "02  PF A · 4",
+            "02  PF B · 1",
+            "02  PF B · 2",
+            "02  PF B · 3",
+            "02  PF B · 4",
+            "02  PF 插头 A  ·  58124c01",
+            "02  PF 插头 B  ·  58124c01"
+          ]
+        }
+      },
+      "rigid_mount_max_pose_error_L": 9.5367431640625e-07,
+      "mesh_poses": 50,
+      "host_static": 57,
+      "host_mobile": 55,
+      "broad_tests": 665600,
+      "narrow_candidates": 4279,
+      "socket_and_fastener_contacts": {
+        "motor cable socket": 12,
+        "2x4 underside on stud grid": 16
+      },
+      "unexpected_host_contacts": [],
+      "lead_intersections": []
+    },
+    "03": {
+      "support": "03  机架 · 地面支承",
+      "dock_origin_L": [
+        0.0,
+        -1.1233826313628015e-07,
+        -9.569999694824219
+      ],
+      "controller": {
+        "RF": {
+          "mass_g": 67.0,
+          "removed_g": 212.0,
+          "objects": 26,
+          "nominal_mm": [
+            64.0,
+            32.0,
+            30.4
+          ],
+          "mounts": 4,
+          "mount_max_error_mm": 4.876850198343163e-06,
+          "assignments": [
+            "AB",
+            "AC",
+            "AD",
+            "BA",
+            "BC",
+            "BD",
+            "CA",
+            "CB",
+            "CD",
+            "DA",
+            "DB",
+            "DC"
+          ],
+          "wire_centre_length_mm": {
+            "A>A": 102.561,
+            "B>B": 98.257,
+            "B>C": 116.117,
+            "B>D": 144.34,
+            "A>B": 141.421,
+            "B>A": 147.874,
+            "A>C": 150.013,
+            "A>D": 121.698
+          },
+          "removed_names": [
+            "03  PF 8881 · AA 电池盒  ·  58119",
+            "03  PF 8884 · IR 接收器  ·  58123",
+            "03  右路 PF M → IR · 1",
+            "03  右路 PF M → IR · 2",
+            "03  右路 PF M → IR · 3",
+            "03  右路 PF M → IR · 4",
+            "03  右路 PF 插头  ·  58124c01",
+            "03  左路 PF M → IR · 1",
+            "03  左路 PF M → IR · 2",
+            "03  左路 PF M → IR · 3",
+            "03  左路 PF M → IR · 4",
+            "03  左路 PF 插头  ·  58124c01",
+            "03  电池 → IR · 1",
+            "03  电池 → IR · 2",
+            "03  电池 → IR · 3",
+            "03  电池 → IR · 4",
+            "03  电池插头  ·  58124c01"
+          ]
+        },
+        "ESP": {
+          "mass_g": 71.0,
+          "removed_g": 212.0,
+          "objects": 27,
+          "nominal_mm": [
+            64.0,
+            32.0,
+            31.2
+          ],
+          "mounts": 4,
+          "mount_max_error_mm": 4.876850198343163e-06,
+          "assignments": [
+            "AB",
+            "BA"
+          ],
+          "wire_centre_length_mm": {
+            "A>A": 104.269,
+            "B>B": 119.519,
+            "A>B": 118.77,
+            "B>A": 148.737
+          },
+          "removed_names": [
+            "03  PF 8881 · AA 电池盒  ·  58119",
+            "03  PF 8884 · IR 接收器  ·  58123",
+            "03  右路 PF M → IR · 1",
+            "03  右路 PF M → IR · 2",
+            "03  右路 PF M → IR · 3",
+            "03  右路 PF M → IR · 4",
+            "03  右路 PF 插头  ·  58124c01",
+            "03  左路 PF M → IR · 1",
+            "03  左路 PF M → IR · 2",
+            "03  左路 PF M → IR · 3",
+            "03  左路 PF M → IR · 4",
+            "03  左路 PF 插头  ·  58124c01",
+            "03  电池 → IR · 1",
+            "03  电池 → IR · 2",
+            "03  电池 → IR · 3",
+            "03  电池 → IR · 4",
+            "03  电池插头  ·  58124c01"
+          ]
+        }
+      },
+      "rigid_mount_max_pose_error_L": 9.5367431640625e-07,
+      "mesh_poses": 62,
+      "host_static": 167,
+      "host_mobile": 178,
+      "broad_tests": 2670030,
+      "narrow_candidates": 34,
+      "socket_and_fastener_contacts": {
+        "motor cable socket": 12,
+        "8881 pin/axle": 16
+      },
+      "unexpected_host_contacts": [],
+      "lead_intersections": []
+    },
+    "04": {
+      "support": "04  履带接地基准",
+      "dock_origin_L": [
+        -1.0,
+        2.569999933242798,
+        4.98199987411499
+      ],
+      "controller": {
+        "RF": {
+          "mass_g": 69.0,
+          "removed_g": 212.0,
+          "objects": 26,
+          "nominal_mm": [
+            64.0,
+            32.0,
+            30.4
+          ],
+          "mounts": 4,
+          "mount_max_error_mm": 6.38952315057395e-06,
+          "assignments": [
+            "AB",
+            "AC",
+            "AD",
+            "BA",
+            "BC",
+            "BD",
+            "CA",
+            "CB",
+            "CD",
+            "DA",
+            "DB",
+            "DC"
+          ],
+          "wire_centre_length_mm": {
+            "A>A": 169.257,
+            "B>B": 150.897,
+            "B>C": 197.432,
+            "B>D": 171.137,
+            "A>B": 210.459,
+            "B>A": 174.714,
+            "A>C": 219.051,
+            "A>D": 191.329
+          },
+          "removed_names": [
+            "04  8885 | 红外遥控器",
+            "04  PF 遥控器组件  ·  58132",
+            "04  PF 遥控器组件  ·  58133",
+            "04  PF 遥控器组件  ·  58134",
+            "04  PF 遥控器组件  ·  58135",
+            "04  PF 遥控器组件  ·  59365",
+            "04  PF 遥控器组件  ·  937",
+            "04  PF 遥控器组件  ·  937.001",
+            "04  PF 遥控器组件  ·  u9013",
+            "04  拨杆 • A",
+            "04  PF 控制杆  ·  58136.001",
+            "04  遥控帽  ·  3713.001",
+            "04  遥控延长轴  ·  32062.001",
+            "04  拨杆 • B",
+            "04  PF 控制杆  ·  58136",
+            "04  遥控帽  ·  3713",
+            "04  遥控延长轴  ·  32062",
+            "04  8881 · AA 电池盒  ·  58119",
+            "04  8884 · IR  ·  58123",
+            "04  PF 插头  ·  58124c01",
+            "04  PF 插头  ·  58124c01.001",
+            "04  PF 插头  ·  58124c01.002",
+            "04  四芯线束 107",
+            "04  四芯线束 152",
+            "04  四芯线束 85"
+          ]
+        },
+        "ESP": {
+          "mass_g": 73.0,
+          "removed_g": 212.0,
+          "objects": 27,
+          "nominal_mm": [
+            64.0,
+            32.0,
+            31.2
+          ],
+          "mounts": 4,
+          "mount_max_error_mm": 6.38952315057395e-06,
+          "assignments": [
+            "AB",
+            "BA"
+          ],
+          "wire_centre_length_mm": {
+            "A>A": 133.773,
+            "B>B": 181.978,
+            "A>B": 154.221,
+            "B>A": 211.236
+          },
+          "removed_names": [
+            "04  8885 | 红外遥控器",
+            "04  PF 遥控器组件  ·  58132",
+            "04  PF 遥控器组件  ·  58133",
+            "04  PF 遥控器组件  ·  58134",
+            "04  PF 遥控器组件  ·  58135",
+            "04  PF 遥控器组件  ·  59365",
+            "04  PF 遥控器组件  ·  937",
+            "04  PF 遥控器组件  ·  937.001",
+            "04  PF 遥控器组件  ·  u9013",
+            "04  拨杆 • A",
+            "04  PF 控制杆  ·  58136.001",
+            "04  遥控帽  ·  3713.001",
+            "04  遥控延长轴  ·  32062.001",
+            "04  拨杆 • B",
+            "04  PF 控制杆  ·  58136",
+            "04  遥控帽  ·  3713",
+            "04  遥控延长轴  ·  32062",
+            "04  8881 · AA 电池盒  ·  58119",
+            "04  8884 · IR  ·  58123",
+            "04  PF 插头  ·  58124c01",
+            "04  PF 插头  ·  58124c01.001",
+            "04  PF 插头  ·  58124c01.002",
+            "04  四芯线束 107",
+            "04  四芯线束 152",
+            "04  四芯线束 85"
+          ]
+        }
+      },
+      "rigid_mount_max_pose_error_L": 4.76837158203125e-07,
+      "mesh_poses": 62,
+      "host_static": 233,
+      "host_mobile": 124,
+      "broad_tests": 1867254,
+      "narrow_candidates": 238,
+      "socket_and_fastener_contacts": {
+        "8881 pin/axle": 16,
+        "original 42065 8881 bracket flange": 4,
+        "motor cable socket": 12
+      },
+      "unexpected_host_contacts": [],
+      "lead_intersections": []
+    },
+    "05": {
+      "support": "05  机身与轴承座",
+      "dock_origin_L": [
+        1.5,
+        0.0,
+        10.239999771118164
+      ],
+      "controller": {
+        "RF": {
+          "mass_g": 72.0,
+          "removed_g": 0.0,
+          "objects": 24,
+          "nominal_mm": [
+            64.0,
+            32.0,
+            30.4
+          ],
+          "mounts": 4,
+          "mount_max_error_mm": 7.62939453125e-06,
+          "assignments": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "wire_centre_length_mm": {
+            "A>A": 71.363,
+            "A>B": 145.734,
+            "A>C": 154.326,
+            "A>D": 127.409
+          },
+          "removed_names": []
+        },
+        "ESP": {
+          "mass_g": 76.0,
+          "removed_g": 0.0,
+          "objects": 26,
+          "nominal_mm": [
+            64.0,
+            32.0,
+            31.2
+          ],
+          "mounts": 4,
+          "mount_max_error_mm": 7.62939453125e-06,
+          "assignments": [
+            "A",
+            "B"
+          ],
+          "wire_centre_length_mm": {
+            "A>A": 130.446,
+            "A>B": 148.648
+          },
+          "removed_names": []
+        }
+      },
+      "rigid_mount_max_pose_error_L": 9.5367431640625e-07,
+      "mesh_poses": 52,
+      "host_static": 84,
+      "host_mobile": 84,
+      "broad_tests": 1057056,
+      "narrow_candidates": 14,
+      "socket_and_fastener_contacts": {
+        "pin in chassis beam": 8,
+        "motor cable socket": 4
+      },
+      "unexpected_host_contacts": [],
+      "lead_intersections": []
+    },
+    "06": {
+      "support": "06  控制  ·  直线连杆仪",
+      "dock_origin_L": [
+        0.0,
+        3.5,
+        1.5299999713897705
+      ],
+      "controller": {
+        "RF": {
+          "mass_g": 65.0,
+          "removed_g": 0.0,
+          "objects": 24,
+          "nominal_mm": [
+            64.0,
+            32.0,
+            30.4
+          ],
+          "mounts": 4,
+          "mount_max_error_mm": 0.0,
+          "assignments": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "wire_centre_length_mm": {
+            "A>A": 165.795,
+            "A>B": 168.031,
+            "A>C": 176.731,
+            "A>D": 203.537
+          },
+          "removed_names": [
+            "06  伺服信号线 1",
+            "06  伺服信号线 2",
+            "06  伺服信号线 3",
+            "06  伺服信号线 4",
+            "06  外接 PF 插头  ·  58124c01"
+          ]
+        },
+        "ESP": {
+          "mass_g": 69.0,
+          "removed_g": 0.0,
+          "objects": 27,
+          "nominal_mm": [
+            64.0,
+            32.0,
+            31.2
+          ],
+          "mounts": 4,
+          "mount_max_error_mm": 0.0,
+          "assignments": [
+            "A",
+            "B"
+          ],
+          "wire_centre_length_mm": {
+            "A>A": 193.994,
+            "A>B": 203.425
+          },
+          "removed_names": [
+            "06  伺服信号线 1",
+            "06  伺服信号线 2",
+            "06  伺服信号线 3",
+            "06  伺服信号线 4",
+            "06  外接 PF 插头  ·  58124c01"
+          ]
+        }
+      },
+      "rigid_mount_max_pose_error_L": 0.0,
+      "mesh_poses": 54,
+      "host_static": 61,
+      "host_mobile": 23,
+      "broad_tests": 302616,
+      "narrow_candidates": 1474,
+      "socket_and_fastener_contacts": {
+        "pin in chassis beam": 8,
+        "motor cable socket": 6
+      },
+      "unexpected_host_contacts": [],
+      "lead_intersections": []
+    },
+    "07": {
+      "support": "07  控制  ·  42052 共轴直升机",
+      "dock_origin_L": [
+        15.0,
+        2.569999933242798,
+        19.5
+      ],
+      "controller": {
+        "RF": {
+          "mass_g": 66.0,
+          "removed_g": 192.0,
+          "objects": 24,
+          "nominal_mm": [
+            64.0,
+            32.0,
+            30.4
+          ],
+          "mounts": 4,
+          "mount_max_error_mm": 3.4969110629390343e-07,
+          "assignments": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "wire_centre_length_mm": {
+            "A>A": 123.5,
+            "A>B": 137.386,
+            "A>C": 145.298,
+            "A>D": 171.43
+          },
+          "removed_names": [
+            "07  8881 · 六节 AA 电池盒  ·  58119",
+            "07  8883 · 四芯线束",
+            "07  PF 供电插头  ·  58124c01"
+          ]
+        },
+        "ESP": {
+          "mass_g": 70.0,
+          "removed_g": 192.0,
+          "objects": 26,
+          "nominal_mm": [
+            64.0,
+            32.0,
+            31.2
+          ],
+          "mounts": 4,
+          "mount_max_error_mm": 3.4969110629390343e-07,
+          "assignments": [
+            "A",
+            "B"
+          ],
+          "wire_centre_length_mm": {
+            "A>A": 145.607,
+            "A>B": 149.237
+          },
+          "removed_names": [
+            "07  8881 · 六节 AA 电池盒  ·  58119",
+            "07  8883 · 四芯线束",
+            "07  PF 供电插头  ·  58124c01"
+          ]
+        }
+      },
+      "rigid_mount_max_pose_error_L": 0.0,
+      "mesh_poses": 52,
+      "host_static": 924,
+      "host_mobile": 122,
+      "broad_tests": 1576952,
+      "narrow_candidates": 1280,
+      "socket_and_fastener_contacts": {
+        "8881 pin/axle": 16,
+        "motor cable socket": 6
+      },
+      "unexpected_host_contacts": [],
+      "lead_intersections": []
+    },
+    "08": {
+      "support": "08  42042 · 回转中心",
+      "dock_origin_L": [
+        -23.0,
+        4.910462176986466e-15,
+        10.930000305175781
+      ],
+      "controller": {
+        "RF": {
+          "mass_g": 67.0,
+          "removed_g": 192.0,
+          "objects": 24,
+          "nominal_mm": [
+            64.0,
+            32.0,
+            30.4
+          ],
+          "mounts": 4,
+          "mount_max_error_mm": 6.67572021484375e-06,
+          "assignments": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "wire_centre_length_mm": {
+            "A>A": 212.51,
+            "A>B": 258.887,
+            "A>C": 267.479,
+            "A>D": 234.516
+          },
+          "removed_names": [
+            "08  PF · 四芯线束",
+            "08  电源与线束 / 1080  ·  58124c01",
+            "08  电源与线束 / 334  ·  58119"
+          ]
+        },
+        "ESP": {
+          "mass_g": 71.0,
+          "removed_g": 192.0,
+          "objects": 26,
+          "nominal_mm": [
+            64.0,
+            32.0,
+            31.2
+          ],
+          "mounts": 4,
+          "mount_max_error_mm": 6.67572021484375e-06,
+          "assignments": [
+            "A",
+            "B"
+          ],
+          "wire_centre_length_mm": {
+            "A>A": 238.047,
+            "A>B": 249.701
+          },
+          "removed_names": [
+            "08  PF · 四芯线束",
+            "08  电源与线束 / 1080  ·  58124c01",
+            "08  电源与线束 / 334  ·  58119"
+          ]
+        }
+      },
+      "rigid_mount_max_pose_error_L": 0.0,
+      "mesh_poses": 52,
+      "host_static": 1268,
+      "host_mobile": 148,
+      "broad_tests": 1920672,
+      "narrow_candidates": 54827,
+      "socket_and_fastener_contacts": {
+        "motor cable socket": 6,
+        "8881 pin/axle": 8
+      },
+      "unexpected_host_contacts": [],
+      "lead_intersections": []
+    },
+    "09": {
+      "support": "09  控制  ·  42055 斗轮挖掘机",
+      "dock_origin_L": [
+        -45.00054931640625,
+        -1.4486526644930109e-08,
+        35.54005813598633
+      ],
+      "controller": {
+        "RF": {
+          "mass_g": 67.0,
+          "removed_g": 192.0,
+          "objects": 24,
+          "nominal_mm": [
+            64.0,
+            32.0,
+            30.4
+          ],
+          "mounts": 4,
+          "mount_max_error_mm": 3.074304913752712e-05,
+          "assignments": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "wire_centre_length_mm": {
+            "A>A": 157.953,
+            "A>B": 225.435,
+            "A>C": 234.027,
+            "A>D": 206.881
+          },
+          "removed_names": [
+            "09  8881 · 电池盒  ·  58119",
+            "09  8882 · 原装四芯线束",
+            "09  PF 插头  ·  58124c01"
+          ]
+        },
+        "ESP": {
+          "mass_g": 71.0,
+          "removed_g": 192.0,
+          "objects": 26,
+          "nominal_mm": [
+            64.0,
+            32.0,
+            31.2
+          ],
+          "mounts": 4,
+          "mount_max_error_mm": 3.074304913752712e-05,
+          "assignments": [
+            "A",
+            "B"
+          ],
+          "wire_centre_length_mm": {
+            "A>A": 215.657,
+            "A>B": 222.831
+          },
+          "removed_names": [
+            "09  8881 · 电池盒  ·  58119",
+            "09  8882 · 原装四芯线束",
+            "09  PF 插头  ·  58124c01"
+          ]
+        }
+      },
+      "rigid_mount_max_pose_error_L": 0.0,
+      "mesh_poses": 52,
+      "host_static": 3150,
+      "host_mobile": 359,
+      "broad_tests": 4662788,
+      "narrow_candidates": 41461,
+      "socket_and_fastener_contacts": {
+        "8881 pin/axle": 8,
+        "motor cable socket": 6
+      },
+      "unexpected_host_contacts": [],
+      "lead_intersections": []
+    }
+  },
+  "assignments": 86
+}

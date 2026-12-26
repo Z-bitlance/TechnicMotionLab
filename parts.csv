@@ -1,0 +1,928 @@
+﻿序号,机组,LDraw,文件说明,LDraw 色号,网格实例数
+01,遥控车底盘,10130c01,Electric Power Functions Servo Motor Case,71,1
+01,遥控车底盘,10152,Electric Power Functions Servo Motor Axle Hub,25,1
+01,遥控车底盘,11946,Technic Panel Fairing Smooth #21 (Thin Short),4,1
+01,遥控车底盘,11947,Technic Panel Fairing Smooth #22 (Thin Short),4,2
+01,遥控车底盘,15413,Tyre 20/ 48 x 30,256,4
+01,遥控车底盘,18575,Technic Gear 20 Tooth Double Bevel Reinforced,19,1
+01,遥控车底盘,2780,Technic Pin with Friction and Slots,0,38
+01,遥控车底盘,32062,Technic Axle  2 Notched,4,2
+01,遥控车底盘,32073,Technic Axle  5,14,2
+01,遥控车底盘,32123a,Technic Bush  1/2 Smooth with Axle Hole Reduced,19,2
+01,遥控车底盘,32270,Technic Gear 12 Tooth Double Bevel,14,1
+01,遥控车底盘,32278,Technic Beam 15,4,1
+01,遥控车底盘,32316,Technic Beam  5,4,1
+01,遥控车底盘,32316,Technic Beam  5,72,2
+01,遥控车底盘,32523,Technic Beam  3,4,2
+01,遥控车底盘,32524,Technic Beam  7,0,1
+01,遥控车底盘,32524,Technic Beam  7,4,4
+01,遥控车底盘,3707,Technic Axle  8,72,1
+01,遥控车底盘,3713,Technic Bush with Two Flanges,4,10
+01,遥控车底盘,3713,Technic Bush with Two Flanges,71,2
+01,遥控车底盘,40490,Technic Beam  9,4,3
+01,遥控车底盘,41239,Technic Beam 13,4,2
+01,遥控车底盘,42003,Technic Cross Block 1 x 3 (Axle/Pin/Pin),71,2
+01,遥控车底盘,42003,Technic Cross Block 1 x 3 (Axle/Pin/Pin),72,2
+01,遥控车底盘,4274,Technic Pin  1/2,0,2
+01,遥控车底盘,4274,Technic Pin  1/2,1,2
+01,遥控车底盘,4274,Technic Pin  1/2,71,8
+01,遥控车底盘,43093,Technic Axle Pin with Friction,1,4
+01,遥控车底盘,44294,Technic Axle  7,14,2
+01,遥控车底盘,4519,Technic Axle  3,14,1
+01,遥控车底盘,47157,~Electric Technic Motor 9V Geared (480 RPM) Axle Bush,25,1
+01,遥控车底盘,48989,Technic Cross Block 1 x 3 (Pin/Pin/Pin) with 4 Pins,71,2
+01,遥控车底盘,56145,Wheel Rim 20 x 30 with  6 Dual Spokes and External Ribs,71,4
+01,遥控车底盘,58119,Electric Power Functions 9V Battery Box (Complete),71,1
+01,遥控车底盘,58123,Electric Power Functions IR Receiver,71,1
+01,遥控车底盘,58124c01,Electric Power Functions Connector with PF Bottom,72,3
+01,遥控车底盘,59143c01,Electric Power Functions Medium Motor Body,71,1
+01,遥控车底盘,62821,Technic Differential with One Gear 28 Tooth Bevel,72,1
+01,遥控车底盘,64178,Technic Beam 11 x  5 with Open Center  5 x  3,72,1
+01,遥控车底盘,64179,Technic Beam  7 x  5 with Open Center  5 x  3,0,1
+01,遥控车底盘,6536,Technic Cross Block 1 x 2 (Axle/Pin),72,2
+01,遥控车底盘,6558,Technic Pin Long with Friction and Slot,1,9
+01,遥控车底盘,6589,Technic Gear 12 Tooth Bevel,14,1
+01,遥控车底盘,6589,Technic Gear 12 Tooth Bevel,19,2
+01,遥控车底盘,87761,Technic Gear Rack  1 x  7 with Pegholes and Axleholes,0,1
+01,遥控车底盘,98138,Tile  1 x  1 Round with Groove,15,2
+01,遥控车底盘,98138,Tile  1 x  1 Round with Groove,25,4
+01,遥控车底盘,98138,Tile  1 x  1 Round with Groove,36,2
+01,遥控车底盘,98138,Tile  1 x  1 Round with Groove,71,2
+02,双足行走器,10928,Technic Gear  8 Tooth Reinforced,72,1
+02,双足行走器,2780,Technic Pin with Friction and Slots,1,8
+02,双足行走器,3009,Brick  1 x  6,14,1
+02,双足行走器,3010,Brick  1 x  4,14,2
+02,双足行走器,3021,Plate  2 x  3,14,2
+02,双足行走器,3021,Plate  2 x  3,25,2
+02,双足行走器,3023b,Plate  1 x  2,14,2
+02,双足行走器,3033,Plate  6 x 10,0,2
+02,双足行走器,3033,Plate  6 x 10,14,2
+02,双足行走器,3036,Plate  6 x  8,25,1
+02,双足行走器,3069b,Tile  1 x  2 with Groove,72,1
+02,双足行走器,32002,Technic Pin  3/4,71,4
+02,双足行走器,32039,Technic Connector (Axle/Bush) Type 1,0,4
+02,双足行走器,32039,Technic Connector (Axle/Bush) Type 1,72,5
+02,双足行走器,32062,Technic Axle  2 Notched,4,2
+02,双足行走器,32073,Technic Axle  5,71,1
+02,双足行走器,32269,Technic Gear 20 Tooth Double Bevel,14,1
+02,双足行走器,32269,Technic Gear 20 Tooth Double Bevel,25,1
+02,双足行走器,32270,Technic Gear 12 Tooth Double Bevel,25,1
+02,双足行走器,32270,Technic Gear 12 Tooth Double Bevel,72,1
+02,双足行走器,32523,Technic Beam  3,25,5
+02,双足行走器,3648b,Technic Gear 24 Tooth with Single Axle Hole,14,1
+02,双足行走器,3648b,Technic Gear 24 Tooth with Single Axle Hole,25,2
+02,双足行走器,3700,Technic Brick  1 x  2 with Hole,14,4
+02,双足行走器,3701,Technic Brick  1 x  4 with Holes,14,12
+02,双足行走器,3706,Technic Axle  6,14,4
+02,双足行走器,3708,Technic Axle 12,0,2
+02,双足行走器,3713,Technic Bush with Two Flanges,0,4
+02,双足行走器,3713,Technic Bush with Two Flanges,71,1
+02,双足行走器,3737,Technic Axle 10,0,2
+02,双足行走器,3895,Technic Brick  1 x 12 with Holes,14,2
+02,双足行走器,3958,Plate  6 x  6,25,2
+02,双足行走器,4519,Technic Axle  3,71,2
+02,双足行走器,47157,~Electric Technic Motor 9V Geared (480 RPM) Axle Bush,25,2
+02,双足行走器,4716,Technic Worm Gear 2L,71,2
+02,双足行走器,58124c01,Electric Power Functions Connector with PF Bottom,72,2
+02,双足行走器,59143c01,Electric Power Functions Medium Motor Body,71,2
+02,双足行走器,59443,Technic Axle Joiner Inline Smooth,25,1
+02,双足行走器,60483,Technic Beam  2 Liftarm,25,1
+02,双足行走器,6112,Brick  1 x 12,14,3
+02,双足行走器,64782,Technic Panel  5 x 11,0,4
+02,双足行走器,65249,Technic Axle Pin Long without Friction with  2L Axle,19,4
+02,双足行走器,6558,Technic Pin Long with Friction and Slot,1,4
+02,双足行走器,6588,Technic Gearbox  2 x  4 x  3 & 1/3,47,2
+03,Klann 八足蜘蛛,10928,Technic Gear  8 Tooth Reinforced,14,2
+03,Klann 八足蜘蛛,18654,Technic Beam  1,72,4
+03,Klann 八足蜘蛛,2780,Technic Pin with Friction and Slots,0,50
+03,Klann 八足蜘蛛,2780,Technic Pin with Friction and Slots,1,16
+03,Klann 八足蜘蛛,32073,Technic Axle  5,71,8
+03,Klann 八足蜘蛛,32123ac01,Technic Bush  1/2 Smooth with Axle Hole Reduced with Black Tyre  4/ 80 x  8 Single Smooth Type 2,71,8
+03,Klann 八足蜘蛛,32123b,Technic Bush 1/2 Smooth with Axle Hole Semi-Reduced,27,8
+03,Klann 八足蜘蛛,32123b,Technic Bush 1/2 Smooth with Axle Hole Semi-Reduced,72,8
+03,Klann 八足蜘蛛,32278,Technic Beam 15,0,10
+03,Klann 八足蜘蛛,32278,Technic Beam 15,3,14
+03,Klann 八足蜘蛛,32278,Technic Beam 15,27,8
+03,Klann 八足蜘蛛,32278,Technic Beam 15,72,12
+03,Klann 八足蜘蛛,32316,Technic Beam  5,3,8
+03,Klann 八足蜘蛛,32449,Technic Beam  4 x  0.5 Liftarm,27,16
+03,Klann 八足蜘蛛,32523,Technic Beam  3,71,2
+03,Klann 八足蜘蛛,32524,Technic Beam  7,0,1
+03,Klann 八足蜘蛛,32524,Technic Beam  7,3,8
+03,Klann 八足蜘蛛,32525,Technic Beam 11,0,8
+03,Klann 八足蜘蛛,32525,Technic Beam 11,72,8
+03,Klann 八足蜘蛛,32526,Technic Beam  3 x  5 Bent 90,3,8
+03,Klann 八足蜘蛛,32556a,Technic Pin Long without Friction with Single Slot,19,8
+03,Klann 八足蜘蛛,3649,Technic Gear 40 Tooth,71,2
+03,Klann 八足蜘蛛,3673,Technic Pin,71,16
+03,Klann 八足蜘蛛,3705,Technic Axle  4,0,6
+03,Klann 八足蜘蛛,3706,Technic Axle  6,0,2
+03,Klann 八足蜘蛛,3713,Technic Bush with Two Flanges,27,4
+03,Klann 八足蜘蛛,3713,Technic Bush with Two Flanges,72,12
+03,Klann 八足蜘蛛,40490,Technic Beam  9,0,8
+03,Klann 八足蜘蛛,40490,Technic Beam  9,3,8
+03,Klann 八足蜘蛛,4519,Technic Axle  3,71,8
+03,Klann 八足蜘蛛,47157,~Electric Technic Motor 9V Geared (480 RPM) Axle Bush,25,2
+03,Klann 八足蜘蛛,58119,Electric Power Functions 9V Battery Box (Complete),71,1
+03,Klann 八足蜘蛛,58123,Electric Power Functions IR Receiver,71,1
+03,Klann 八足蜘蛛,58124c01,Electric Power Functions Connector with PF Bottom,72,3
+03,Klann 八足蜘蛛,59143c01,Electric Power Functions Medium Motor Body,71,2
+03,Klann 八足蜘蛛,6558,Technic Pin Long with Friction and Slot,1,16
+04,42065 履带赛车,10197,Technic Axle and Pin Connector Hub with 2 Axles at 90 Degrees,0,2
+04,42065 履带赛车,11214,Technic Axle Pin Long with Friction with  2L Pin,72,9
+04,42065 履带赛车,11946,Technic Panel Fairing Smooth #21 (Thin Short),15,1
+04,42065 履带赛车,11947,Technic Panel Fairing Smooth #22 (Thin Short),15,1
+04,42065 履带赛车,15458,Technic Panel  3 x 11,0,1
+04,42065 履带赛车,15462,Technic Axle  5 with Stop,70,10
+04,42065 履带赛车,2335,Flag  2 x  2,15,1
+04,42065 履带赛车,24119,Technic Panel Smooth  7 x  2 x  3,0,2
+04,42065 履带赛车,2780,Technic Pin with Friction and Slots,0,36
+04,42065 履带赛车,3069b,Tile  1 x  2 with Groove,1,1
+04,42065 履带赛车,3069b,Tile  1 x  2 with Groove,4,1
+04,42065 履带赛车,32013,Technic Angle Connector #1,0,5
+04,42065 履带赛车,32016,Technic Angle Connector #3 (157.5 degree),0,4
+04,42065 履带赛车,32039,Technic Connector (Axle/Bush) Type 1,71,2
+04,42065 履带赛车,32054,Technic Pin Long with Stop Bush,0,11
+04,42065 履带赛车,32054,Technic Pin Long with Stop Bush,4,9
+04,42065 履带赛车,32056,Technic Beam  3 x  3 x  0.5 Liftarm Bent 90,71,4
+04,42065 履带赛车,32062,Technic Axle  2 Notched,4,4
+04,42065 履带赛车,32073,Technic Axle  5,14,1
+04,42065 履带赛车,32123a,Technic Bush  1/2 Smooth with Axle Hole Reduced,71,8
+04,42065 履带赛车,32138,Technic Pin  3L Double with Axlehole,71,2
+04,42065 履带赛车,32209,Technic Axle  5.5 with Stop Type 1,72,4
+04,42065 履带赛车,32278,Technic Beam 15,71,4
+04,42065 履带赛车,32291,Technic Cross Block 2 x 2 (Axle/Twin Pin),72,2
+04,42065 履带赛车,32316,Technic Beam  5,0,3
+04,42065 履带赛车,32316,Technic Beam  5,15,2
+04,42065 履带赛车,32523,Technic Beam  3,27,2
+04,42065 履带赛车,32523,Technic Beam  3,72,5
+04,42065 履带赛车,32523p01,"Technic Beam  3 with ""40 1977 - 2017"" Text and 24 Tooth Gear Pattern",15,1
+04,42065 履带赛车,32524,Technic Beam  7,15,2
+04,42065 履带赛车,32526,Technic Beam  3 x  5 Bent 90,0,9
+04,42065 履带赛车,32526,Technic Beam  3 x  5 Bent 90,27,6
+04,42065 履带赛车,3713,Technic Bush with Two Flanges,4,14
+04,42065 履带赛车,3749,Technic Axle Pin,19,4
+04,42065 履带赛车,40490,Technic Beam  9,72,4
+04,42065 履带赛车,41239,Technic Beam 13,27,2
+04,42065 履带赛车,41669,Technic Tooth  1 x  3 with Axlehole with Rounded Bottom Cavity,47,2
+04,42065 履带赛车,41678,Technic Cross Block 2 x 2 Split (Axle/Twin Pin),4,4
+04,42065 履带赛车,4185,~Moved to 4185a,15,12
+04,42065 履带赛车,42003,Technic Cross Block 1 x 3 (Axle/Pin/Pin),0,4
+04,42065 履带赛车,43093,Technic Axle Pin with Friction,1,18
+04,42065 履带赛车,4519,Technic Axle  3,71,5
+04,42065 履带赛车,47157,~Electric Technic Motor 9V Geared (480 RPM) Axle Bush,25,2
+04,42065 履带赛车,57518,Technic Chain Tread 5 Wide,0,74
+04,42065 履带赛车,57519,Technic Sprocket Wheel  40.4,15,4
+04,42065 履带赛车,58119,Electric Power Functions 9V Battery Box (Complete),71,1
+04,42065 履带赛车,58123,Electric Power Functions IR Receiver,71,1
+04,42065 履带赛车,58124c01,Electric Power Functions Connector with PF Bottom,72,3
+04,42065 履带赛车,58132,~Electric Power Functions IR Remote Control Top (Needs Work),71,1
+04,42065 履带赛车,58133,~Electric Power Functions IR Remote Control Front Glass,32,1
+04,42065 履带赛车,58134,~Electric Power Functions IR Remote Control Bottom (Needs Work),72,1
+04,42065 履带赛车,58135,~Electric Power Functions IR Remote Control Battery Lid,72,1
+04,42065 履带赛车,58136,~Electric Power Functions IR Remote Control Direction Switch,25,2
+04,42065 履带赛车,59143c01,Electric Power Functions Medium Motor Body,71,2
+04,42065 履带赛车,59365,~Electric Power Functions IR Remote Control Channel Selector,25,1
+04,42065 履带赛车,59443,Technic Axle Joiner Inline Smooth,0,4
+04,42065 履带赛车,60483,Technic Beam  2 Liftarm,72,3
+04,42065 履带赛车,60484,Technic Beam  3 x  3 T-shaped,0,3
+04,42065 履带赛车,60485,Technic Axle  9,71,1
+04,42065 履带赛车,63869,Technic Cross Block 3 x 2 (Axle/Triple Pin),71,3
+04,42065 履带赛车,64391,Technic Panel Fairing Smooth #4 (Medium),15,1
+04,42065 履带赛车,64391,Technic Panel Fairing Smooth #4 (Medium),27,1
+04,42065 履带赛车,64683,Technic Panel Fairing Smooth #3 (Medium),15,1
+04,42065 履带赛车,64683,Technic Panel Fairing Smooth #3 (Medium),27,1
+04,42065 履带赛车,6536,Technic Cross Block 1 x 2 (Axle/Pin),71,6
+04,42065 履带赛车,6558,Technic Pin Long with Friction and Slot,1,26
+04,42065 履带赛车,71551,Technic Flex-System Hose 13L (260LDU),0,1
+04,42065 履带赛车,76250,Technic Flex-System Hose  4L (80LDU),0,2
+04,42065 履带赛车,87082,Technic Pin Long with Pin Hole Type 1,71,2
+04,42065 履带赛车,937,~Electric Power Functions IR Remote Control Direction Reverser,0,2
+04,42065 履带赛车,u9013,~Screw 12 x  6 Pan Cruciform,0,1
+05,Walker1 四足,3001,Brick  2 x  4,1,8
+05,Walker1 四足,32013,Technic Angle Connector #1,0,4
+05,Walker1 四足,32062,Technic Axle  2 Notched,0,1
+05,Walker1 四足,32140,Technic Beam  2 x  4 Liftarm Bent 90,72,2
+05,Walker1 四足,32269,Technic Gear 20 Tooth Double Bevel,19,1
+05,Walker1 四足,32270,Technic Gear 12 Tooth Double Bevel,0,3
+05,Walker1 四足,32316,Technic Beam  5,1,8
+05,Walker1 四足,32523,Technic Beam  3,1,4
+05,Walker1 四足,32524,Technic Beam  7,0,2
+05,Walker1 四足,32524,Technic Beam  7,1,4
+05,Walker1 四足,32524,Technic Beam  7,72,2
+05,Walker1 四足,32525,Technic Beam 11,0,6
+05,Walker1 四足,32526,Technic Beam  3 x  5 Bent 90,72,2
+05,Walker1 四足,32556,~Moved to 32556a,71,16
+05,Walker1 四足,3647,Technic Gear  8 Tooth,71,1
+05,Walker1 四足,3648b,Technic Gear 24 Tooth with Single Axle Hole,71,2
+05,Walker1 四足,3673,Technic Pin,71,12
+05,Walker1 四足,3701,Technic Brick  1 x  4 with Holes,0,8
+05,Walker1 四足,3706,Technic Axle  6,0,2
+05,Walker1 四足,3713,Technic Bush with Two Flanges,71,4
+05,Walker1 四足,3749,Technic Axle Pin,71,11
+05,Walker1 四足,4143,Technic Gear 14 Tooth Bevel,19,2
+05,Walker1 四足,42003,Technic Cross Block 1 x 3 (Axle/Pin/Pin),72,4
+05,Walker1 四足,4265a,Technic Bush  1/2 Type 1,71,2
+05,Walker1 四足,44294,Technic Axle  7,71,4
+05,Walker1 四足,4459,Technic Pin with Friction,0,24
+05,Walker1 四足,47157,~Electric Technic Motor 9V Geared (480 RPM) Axle Bush,25,1
+05,Walker1 四足,59154c01,Electric Power Functions XL Motor Body,71,1
+05,Walker1 四足,60483,Technic Beam  2 Liftarm,0,4
+05,Walker1 四足,60485,Technic Axle  9,71,2
+05,Walker1 四足,64178,Technic Beam 11 x  5 with Open Center  5 x  3,72,1
+05,Walker1 四足,6536,Technic Cross Block 1 x 2 (Axle/Pin),0,16
+05,Walker1 四足,6558,Technic Pin Long with Friction and Slot,0,4
+06,直线连杆仪,10130c01,Electric Power Functions Servo Motor Case,71,1
+06,直线连杆仪,10152,Electric Power Functions Servo Motor Axle Hub,25,1
+06,直线连杆仪,2780,Technic Pin with Friction and Slots,0,7
+06,直线连杆仪,2780,Technic Pin with Friction and Slots,1,7
+06,直线连杆仪,32073,Technic Axle  5,0,1
+06,直线连杆仪,32073,Technic Axle  5,4,1
+06,直线连杆仪,32123b,Technic Bush 1/2 Smooth with Axle Hole Semi-Reduced,25,5
+06,直线连杆仪,32123b,Technic Bush 1/2 Smooth with Axle Hole Semi-Reduced,71,3
+06,直线连杆仪,32278,Technic Beam 15,4,1
+06,直线连杆仪,32278,Technic Beam 15,15,1
+06,直线连杆仪,32278,Technic Beam 15,72,1
+06,直线连杆仪,32316,Technic Beam  5,15,2
+06,直线连杆仪,32316,Technic Beam  5,25,2
+06,直线连杆仪,32449,Technic Beam  4 x  0.5 Liftarm,25,2
+06,直线连杆仪,32523,Technic Beam  3,72,1
+06,直线连杆仪,32525,Technic Beam 11,0,4
+06,直线连杆仪,32526,Technic Beam  3 x  5 Bent 90,15,2
+06,直线连杆仪,32556,~Moved to 32556a,71,1
+06,直线连杆仪,3705,Technic Axle  4,0,3
+06,直线连杆仪,3713,Technic Bush with Two Flanges,4,1
+06,直线连杆仪,3713,Technic Bush with Two Flanges,25,1
+06,直线连杆仪,3713,Technic Bush with Two Flanges,71,6
+06,直线连杆仪,3713,Technic Bush with Two Flanges,72,2
+06,直线连杆仪,40490,Technic Beam  9,3,2
+06,直线连杆仪,44294,Technic Axle  7,0,1
+06,直线连杆仪,4519,Technic Axle  3,0,1
+06,直线连杆仪,58124c01,Electric Power Functions Connector with PF Bottom,72,1
+06,直线连杆仪,6558,Technic Pin Long with Friction and Slot,1,2
+06,直线连杆仪,71710,Technic Beam 15 with Alternating Holes,72,2
+07,42052 共轴直升机,10928,Technic Gear  8 Tooth Reinforced,72,3
+07,42052 共轴直升机,11214,Technic Axle Pin Long with Friction with  2L Pin,72,13
+07,42052 共轴直升机,11455,Technic Link  2 x  4 Bent 90 with One Offset Transverse Peghole,0,1
+07,42052 共轴直升机,11478,Technic Beam  5 x  0.5 Liftarm with Axle Holes at Both Ends,0,7
+07,42052 共轴直升机,11946,Technic Panel Fairing Smooth #21 (Thin Short),15,2
+07,42052 共轴直升机,11947,Technic Panel Fairing Smooth #22 (Thin Short),15,2
+07,42052 共轴直升机,13971,"Wheel Rim  8 x 18 with Deep Centre Groove, Deep Spokes and Peghole",71,2
+07,42052 共轴直升机,14720,Technic Beam  5 x  3 H-shaped,71,2
+07,42052 共轴直升机,15100,Technic Pin with Friction with Perpendicular Pin Hole Type 1,0,17
+07,42052 共轴直升机,15458,Technic Panel  3 x 11,2,2
+07,42052 共轴直升机,15458,Technic Panel  3 x 11,15,3
+07,42052 共轴直升机,15458,Technic Panel  3 x 11,25,2
+07,42052 共轴直升机,15462,Technic Axle  5 with Stop,28,11
+07,42052 共轴直升机,15573,"Plate  1 x  2 with Groove with 1 Centre Stud, without Understud",14,1
+07,42052 共轴直升机,18651,Technic Axle Pin Long with Friction with  2L Axle,0,6
+07,42052 共轴直升机,18654,Technic Beam  1,72,6
+07,42052 共轴直升机,18945,Technic Panel  5 x 11 Trapezium,15,2
+07,42052 共轴直升机,18946,Technic Gear 16 Tooth with Clutch on Both Sides,4,10
+07,42052 共轴直升机,18947,Technic Transmission Driving Ring  3L,72,2
+07,42052 共轴直升机,18948,Technic Axle Joiner  3L with Ridges for Driving Ring,15,6
+07,42052 共轴直升机,22961,Technic Axle with Perpendicular Pin Hole,71,6
+07,42052 共轴直升机,24116,Technic Panel Bent  4 x  5 x  3,1,2
+07,42052 共轴直升机,2723,Technic Disc  3 x  3 with Axlehole,71,1
+07,42052 共轴直升机,2780,Technic Pin with Friction and Slots,0,185
+07,42052 共轴直升机,2819,Technic Steering Wheel Small,71,1
+07,42052 共轴直升机,30367c,Cylinder  2 x  2 with Dome Top with Axle Hole and Hollow Stud,25,2
+07,42052 共轴直升机,30395,Hook with Towball,72,1
+07,42052 共轴直升机,3068b,Tile  2 x  2 with Groove,72,2
+07,42052 共轴直升机,32002,Technic Pin  3/4,19,5
+07,42052 共轴直升机,32009,Technic Beam  3 x  3.8 x  7 Liftarm Bent 45 Double,15,2
+07,42052 共轴直升机,32012,Technic Reel  2.5 x  2,72,1
+07,42052 共轴直升机,32013,Technic Angle Connector #1,0,2
+07,42052 共轴直升机,32013,Technic Angle Connector #1,15,19
+07,42052 共轴直升机,32015,Technic Angle Connector #5 (112.5 degree),15,4
+07,42052 共轴直升机,32034,Technic Angle Connector #2 (180 degree),71,13
+07,42052 共轴直升机,32039,Technic Connector (Axle/Bush) Type 1,71,8
+07,42052 共轴直升机,32054,Technic Pin Long with Stop Bush,71,33
+07,42052 共轴直升机,32056,Technic Beam  3 x  3 x  0.5 Liftarm Bent 90,71,12
+07,42052 共轴直升机,32062,Technic Axle  2 Notched,4,14
+07,42052 共轴直升机,32063,Technic Beam  6 x  0.5,71,7
+07,42052 共轴直升机,32073,Technic Axle  5,14,8
+07,42052 共轴直升机,32123a,Technic Bush  1/2 Smooth with Axle Hole Reduced,14,12
+07,42052 共轴直升机,32126,Technic Connector Toggle Joint Smooth,0,2
+07,42052 共轴直升机,32138,Technic Pin  3L Double with Axlehole,71,2
+07,42052 共轴直升机,32140,Technic Beam  2 x  4 Liftarm Bent 90,15,7
+07,42052 共轴直升机,32140,Technic Beam  2 x  4 Liftarm Bent 90,71,14
+07,42052 共轴直升机,32184,Technic Cross Block 1 x 3 (Axle/Pin/Axle),71,16
+07,42052 共轴直升机,32269,Technic Gear 20 Tooth Double Bevel,19,1
+07,42052 共轴直升机,32270,Technic Gear 12 Tooth Double Bevel,0,4
+07,42052 共轴直升机,32278,Technic Beam 15,15,6
+07,42052 共轴直升机,32293,Technic Steering Link 9L,0,1
+07,42052 共轴直升机,32316,Technic Beam  5,15,17
+07,42052 共轴直升机,32316,Technic Beam  5,71,3
+07,42052 共轴直升机,32449,Technic Beam  4 x  0.5 Liftarm,72,6
+07,42052 共轴直升机,32523,Technic Beam  3,15,15
+07,42052 共轴直升机,32524,Technic Beam  7,25,4
+07,42052 共轴直升机,32525,Technic Beam 11,15,2
+07,42052 共轴直升机,32525,Technic Beam 11,72,13
+07,42052 共轴直升机,32526,Technic Beam  3 x  5 Bent 90,15,16
+07,42052 共轴直升机,32526,Technic Beam  3 x  5 Bent 90,72,2
+07,42052 共轴直升机,32556,~Moved to 32556a,19,10
+07,42052 共轴直升机,33299b,Technic Beam  3 x  0.5 Liftarm with Boss and Pin with Open Central Axle Hole,71,1
+07,42052 共轴直升机,3648b,Technic Gear 24 Tooth with Single Axle Hole,72,1
+07,42052 共轴直升机,3673,Technic Pin,71,8
+07,42052 共轴直升机,3705,Technic Axle  4,0,8
+07,42052 共轴直升机,3706,Technic Axle  6,4,3
+07,42052 共轴直升机,3713,Technic Bush with Two Flanges,4,9
+07,42052 共轴直升机,3737,Technic Axle 10,0,2
+07,42052 共轴直升机,3749,Technic Axle Pin,19,4
+07,42052 共轴直升机,4032a,Plate  2 x  2 Round with Axlehole,72,4
+07,42052 共轴直升机,40490,Technic Beam  9,15,18
+07,42052 共轴直升机,41239,Technic Beam 13,25,3
+07,42052 共轴直升机,41239,Technic Beam 13,72,2
+07,42052 共轴直升机,41669,Technic Tooth  1 x  3 with Axlehole with Rounded Bottom Cavity,25,1
+07,42052 共轴直升机,41677,Technic Beam  2 x  0.5 Liftarm,1,4
+07,42052 共轴直升机,4185,~Moved to 4185a,72,4
+07,42052 共轴直升机,42003,Technic Cross Block 1 x 3 (Axle/Pin/Pin),72,6
+07,42052 共轴直升机,4274,Technic Pin  1/2,1,19
+07,42052 共轴直升机,43093,Technic Axle Pin with Friction,1,51
+07,42052 共轴直升机,44294,Technic Axle  7,71,6
+07,42052 共轴直升机,4519,Technic Axle  3,71,34
+07,42052 共轴直升机,47157,~Electric Technic Motor 9V Geared (480 RPM) Axle Bush,25,1
+07,42052 共轴直升机,4716,Technic Worm Gear 2L,71,3
+07,42052 共轴直升机,55013,Technic Axle  8 with Stop,72,4
+07,42052 共轴直升机,55981,Wheel Rim 14 x 18 with Holes on Both Sides (Needs Work),71,2
+07,42052 共轴直升机,57792,Cylinder  6 x  3 x 10 Half with Taper and Four Pin Holes,15,2
+07,42052 共轴直升机,58090,Tyre 14/ 50 x 17 VR,256,2
+07,42052 共轴直升机,58119,Electric Power Functions 9V Battery Box (Complete),71,1
+07,42052 共轴直升机,58124c01,Electric Power Functions Connector with PF Bottom,72,1
+07,42052 共轴直升机,58176,Cylinder Domed  1 x  1 x  1.667 with Bar,36,2
+07,42052 共轴直升机,59143c01,Electric Power Functions Medium Motor Body,71,1
+07,42052 共轴直升机,59426,Technic Axle  5.5 with Stop Type 2,72,2
+07,42052 共轴直升机,59443,Technic Axle Joiner Inline Smooth,4,6
+07,42052 共轴直升机,59443,Technic Axle Joiner Inline Smooth,72,7
+07,42052 共轴直升机,60208,Wheel Rim 16 x 31 with 6 Pegholes,72,5
+07,42052 共轴直升机,60474,Plate  4 x  4 Round with Hole and Snapstud,71,2
+07,42052 共轴直升机,60483,Technic Beam  2 Liftarm,72,8
+07,42052 共轴直升机,61254,Tyre  7/ 45 x 17 Offset Tread with Middle Band,256,2
+07,42052 共轴直升机,62519,Technic Universal Joint 3L Centre,71,2
+07,42052 共轴直升机,62520,Technic Universal Joint 3L End,71,4
+07,42052 共轴直升机,62531,Technic Panel Smooth 11 x  2 x  3,15,2
+07,42052 共轴直升机,62531,Technic Panel Smooth 11 x  2 x  3,25,6
+07,42052 共轴直升机,63869,Technic Cross Block 3 x 2 (Axle/Triple Pin),71,4
+07,42052 共轴直升机,64391,Technic Panel Fairing Smooth #4 (Medium),15,1
+07,42052 共轴直升机,64391,Technic Panel Fairing Smooth #4 (Medium),25,1
+07,42052 共轴直升机,64393,Technic Panel Fairing Smooth #6 (Long),15,4
+07,42052 共轴直升机,64394,Technic Panel Fairing Smooth #13 (Wide Medium),15,1
+07,42052 共轴直升机,64680,Technic Panel Fairing Smooth #14 (Wide Medium),15,1
+07,42052 共轴直升机,64681,Technic Panel Fairing Smooth #5 (Long),15,4
+07,42052 共轴直升机,64683,Technic Panel Fairing Smooth #3 (Medium),15,1
+07,42052 共轴直升机,64683,Technic Panel Fairing Smooth #3 (Medium),25,1
+07,42052 共轴直升机,64782,Technic Panel  5 x 11,15,7
+07,42052 共轴直升机,64782,Technic Panel  5 x 11,25,1
+07,42052 共轴直升机,6536,Technic Cross Block 1 x 2 (Axle/Pin),15,29
+07,42052 共轴直升机,6553,Technic Connector (Axle) with Axle 1.5,72,2
+07,42052 共轴直升机,6558,Technic Pin Long with Friction and Slot,1,84
+07,42052 共轴直升机,6587,Technic Axle  3 with Stud,28,5
+07,42052 共轴直升机,6628,Technic Pin Towball with Friction,0,3
+07,42052 共轴直升机,6629,Technic Beam  4 x  6 Liftarm Bent 53.13,0,1
+07,42052 共轴直升机,6632,Technic Beam  3 x  0.5 Liftarm,15,4
+07,42052 共轴直升机,6641,Technic Transmission Changeover Catch Type 1,4,2
+07,42052 共轴直升机,76019,Technic Gear 24 Tooth Clutch with Dark Grey Centre,15,1
+07,42052 共轴直升机,87080,Technic Panel Fairing Smooth #1 (Short),15,2
+07,42052 共轴直升机,87080,Technic Panel Fairing Smooth #1 (Short),25,1
+07,42052 共轴直升机,87082,Technic Pin Long with Pin Hole Type 1,71,7
+07,42052 共轴直升机,87083,Technic Axle  4 with Stop,72,11
+07,42052 共轴直升机,87086,Technic Panel Fairing Smooth #2 (Short),15,2
+07,42052 共轴直升机,87086,Technic Panel Fairing Smooth #2 (Short),25,1
+07,42052 共轴直升机,87994,Bar  3L,0,1
+07,42052 共轴直升机,88646,Plate  3 x  4 with 4 Studs in Centre,71,1
+07,42052 共轴直升机,92907,Technic Cross Block  2 x  2 x  2 Bent 90 Split (Pin/Twin Axle),71,2
+07,42052 共轴直升机,94925,Technic Gear 16 Tooth Reinforced,71,6
+07,42052 共轴直升机,98138,Tile  1 x  1 Round with Groove,34,1
+07,42052 共轴直升机,98138,Tile  1 x  1 Round with Groove,36,1
+07,42052 共轴直升机,98138,Tile  1 x  1 Round with Groove,47,2
+07,42052 共轴直升机,98138pc1,Tile  1 x  1 Round with Groove with Gauge with Red Pointer Pattern,87,2
+07,42052 共轴直升机,99008,Technic Axle  4 with Middle Cylindrical Stop,19,1
+07,42052 共轴直升机,99009,Technic Turntable 28 Tooth Bottom,71,2
+07,42052 共轴直升机,99010,Technic Turntable 28 Tooth Top,0,2
+07,42052 共轴直升机,99013p01,Technic Rotor  1 Blade 31L with Beam  3L with Black Rubber Tip,72,6
+08,42042 履带起重机,10089c01,Electric Power Functions Large Motor Case,71,1
+08,42042 履带起重机,10095,Electric Power Functions Large Motor Axle Hub,25,1
+08,42042 履带起重机,10928,Technic Gear  8 Tooth Reinforced,72,6
+08,42042 履带起重机,11214,Technic Axle Pin Long with Friction with  2L Pin,72,18
+08,42042 履带起重机,11478,Technic Beam  5 x  0.5 Liftarm with Axle Holes at Both Ends,0,6
+08,42042 履带起重机,11953,Technic Grabber Arm Claw / Hook with  3L Liftarm Thick,0,4
+08,42042 履带起重机,11954,Technic Panel Smooth 11 x  2 x  3 with 10 Front Pin Holes,1,4
+08,42042 履带起重机,13971,"Wheel Rim  8 x 18 with Deep Centre Groove, Deep Spokes and Peghole",71,1
+08,42042 履带起重机,14720,Technic Beam  5 x  3 H-shaped,71,1
+08,42042 履带起重机,15100,Technic Pin with Friction with Perpendicular Pin Hole Type 1,0,2
+08,42042 履带起重机,15458,Technic Panel  3 x 11,15,2
+08,42042 履带起重机,15462,Technic Axle  5 with Stop,28,11
+08,42042 履带起重机,18654,Technic Beam  1,72,12
+08,42042 履带起重机,18938,Technic Turntable 60 Tooth Top,71,1
+08,42042 履带起重机,18939,Technic Turntable 60 Tooth Bottom,0,1
+08,42042 履带起重机,18946,Technic Gear 16 Tooth with Clutch on Both Sides,4,11
+08,42042 履带起重机,18947,Technic Transmission Driving Ring  3L,72,4
+08,42042 履带起重机,18948,Technic Axle Joiner  3L with Ridges for Driving Ring,15,6
+08,42042 履带起重机,2431,Tile  1 x  4 with Groove,1,2
+08,42042 履带起重机,2637,Technic Link 16L,71,4
+08,42042 履带起重机,2780,Technic Pin with Friction and Slots,0,186
+08,42042 履带起重机,3020,Plate  2 x  4,72,2
+08,42042 履带起重机,3021,Plate  2 x  3,1,6
+08,42042 履带起重机,30292,~Moved to 30292a,272,1
+08,42042 履带起重机,30374,Bar  4L Lightsaber Blade,0,2
+08,42042 履带起重机,32000,Technic Brick  1 x  2 with Holes,0,4
+08,42042 履带起重机,32002,Technic Pin  3/4,19,4
+08,42042 履带起重机,32009,Technic Beam  3 x  3.8 x  7 Liftarm Bent 45 Double,1,2
+08,42042 履带起重机,32009,Technic Beam  3 x  3.8 x  7 Liftarm Bent 45 Double,15,2
+08,42042 履带起重机,32013,Technic Angle Connector #1,15,2
+08,42042 履带起重机,32015,Technic Angle Connector #5 (112.5 degree),15,2
+08,42042 履带起重机,32015,Technic Angle Connector #5 (112.5 degree),71,2
+08,42042 履带起重机,32034,Technic Angle Connector #2 (180 degree),0,3
+08,42042 履带起重机,32039,Technic Connector (Axle/Bush) Type 1,0,9
+08,42042 履带起重机,32054,Technic Pin Long with Stop Bush,0,36
+08,42042 履带起重机,32054,Technic Pin Long with Stop Bush,71,50
+08,42042 履带起重机,32062,Technic Axle  2 Notched,4,15
+08,42042 履带起重机,32063,Technic Beam  6 x  0.5,0,16
+08,42042 履带起重机,32073,Technic Axle  5,71,14
+08,42042 履带起重机,32123a,Technic Bush  1/2 Smooth with Axle Hole Reduced,14,2
+08,42042 履带起重机,32123a,Technic Bush  1/2 Smooth with Axle Hole Reduced,71,26
+08,42042 履带起重机,32126,Technic Connector Toggle Joint Smooth,1,2
+08,42042 履带起重机,32138,Technic Pin  3L Double with Axlehole,0,2
+08,42042 履带起重机,32140,Technic Beam  2 x  4 Liftarm Bent 90,1,6
+08,42042 履带起重机,32140,Technic Beam  2 x  4 Liftarm Bent 90,71,16
+08,42042 履带起重机,32184,Technic Cross Block 1 x 3 (Axle/Pin/Axle),71,3
+08,42042 履带起重机,32198,~Moved to 32198a,19,4
+08,42042 履带起重机,32269,Technic Gear 20 Tooth Double Bevel,19,6
+08,42042 履带起重机,32270,Technic Gear 12 Tooth Double Bevel,0,5
+08,42042 履带起重机,32271,Technic Beam  3 x  7 Liftarm Bent 53.13,15,2
+08,42042 履带起重机,32278,Technic Beam 15,1,40
+08,42042 履带起重机,32278,Technic Beam 15,72,5
+08,42042 履带起重机,32316,Technic Beam  5,0,8
+08,42042 履带起重机,32449,Technic Beam  4 x  0.5 Liftarm,15,8
+08,42042 履带起重机,32523,Technic Beam  3,0,1
+08,42042 履带起重机,32523,Technic Beam  3,1,17
+08,42042 履带起重机,32523,Technic Beam  3,15,5
+08,42042 履带起重机,32524,Technic Beam  7,1,27
+08,42042 履带起重机,32524,Technic Beam  7,15,1
+08,42042 履带起重机,32524,Technic Beam  7,72,4
+08,42042 履带起重机,32525,Technic Beam 11,0,3
+08,42042 履带起重机,32525,Technic Beam 11,1,5
+08,42042 履带起重机,32525,Technic Beam 11,72,8
+08,42042 履带起重机,32526,Technic Beam  3 x  5 Bent 90,1,7
+08,42042 履带起重机,32526,Technic Beam  3 x  5 Bent 90,15,5
+08,42042 履带起重机,32526,Technic Beam  3 x  5 Bent 90,72,18
+08,42042 履带起重机,32556,~Moved to 32556a,19,15
+08,42042 履带起重机,32557,Technic Cross Block 2 x 3 (Pin/Pin/Twin Pin),0,4
+08,42042 履带起重机,33299b,Technic Beam  3 x  0.5 Liftarm with Boss and Pin with Open Central Axle Hole,71,4
+08,42042 履带起重机,3623,Plate  1 x  3,15,2
+08,42042 履带起重机,3648b,Technic Gear 24 Tooth with Single Axle Hole,72,4
+08,42042 履带起重机,3673,Technic Pin,71,16
+08,42042 履带起重机,3705,Technic Axle  4,0,10
+08,42042 履带起重机,3706,Technic Axle  6,0,11
+08,42042 履带起重机,3707,Technic Axle  8,0,3
+08,42042 履带起重机,3713,Technic Bush with Two Flanges,71,20
+08,42042 履带起重机,3737,Technic Axle 10,0,2
+08,42042 履带起重机,40490,Technic Beam  9,71,7
+08,42042 履带起重机,41239,Technic Beam 13,15,3
+08,42042 履带起重机,41239,Technic Beam 13,72,20
+08,42042 履带起重机,41677,Technic Beam  2 x  0.5 Liftarm,15,2
+08,42042 履带起重机,41678,Technic Cross Block 2 x 2 Split (Axle/Twin Pin),71,4
+08,42042 履带起重机,4185,~Moved to 4185a,71,4
+08,42042 履带起重机,42003,Technic Cross Block 1 x 3 (Axle/Pin/Pin),0,10
+08,42042 履带起重机,42610,Wheel Rim  8 x 11.2 with Centre Groove,71,28
+08,42042 履带起重机,4274,Technic Pin  1/2,71,14
+08,42042 履带起重机,43093,Technic Axle Pin with Friction,1,39
+08,42042 履带起重机,44294,Technic Axle  7,71,3
+08,42042 履带起重机,44809,Technic Cross Block 2 x 2 Bent 90 (Pin/Pin/Pin),0,5
+08,42042 履带起重机,4519,Technic Axle  3,71,40
+08,42042 履带起重机,4716,Technic Worm Gear 2L,71,2
+08,42042 履带起重机,47994,Technic Connector  3 x  1 x  3 with 2 Clips and 2 Pins with Round Inside,0,1
+08,42042 履带起重机,48989,Technic Cross Block 1 x 3 (Pin/Pin/Pin) with 4 Pins,71,11
+08,42042 履带起重机,53586,Technic Axle Joiner Perpendicular with Extension,87,1
+08,42042 履带起重机,55013,Technic Axle  8 with Stop,72,5
+08,42042 履带起重机,55615,"Technic Pin Connector Perpendicular  3 x  3 Bent 90 with 4 Pins, Slots Along Beam",71,2
+08,42042 履带起重机,55982,Wheel Rim 14 x 18 with Axlehole,71,2
+08,42042 履带起重机,57518,Technic Chain Tread 5 Wide,72,90
+08,42042 履带起重机,57519,Technic Sprocket Wheel  40.4,0,4
+08,42042 履带起重机,58119,Electric Power Functions 9V Battery Box (Complete),71,1
+08,42042 履带起重机,58124c01,Electric Power Functions Connector with PF Bottom,72,1
+08,42042 履带起重机,59426,Technic Axle  5.5 with Stop Type 2,72,4
+08,42042 履带起重机,59443,Technic Axle Joiner Inline Smooth,0,4
+08,42042 履带起重机,59443,Technic Axle Joiner Inline Smooth,4,12
+08,42042 履带起重机,60483,Technic Beam  2 Liftarm,72,23
+08,42042 履带起重机,60484,Technic Beam  3 x  3 T-shaped,71,12
+08,42042 履带起重机,60484,Technic Beam  3 x  3 T-shaped,72,2
+08,42042 履带起重机,60485,Technic Axle  9,71,2
+08,42042 履带起重机,61409,~Slope Brick 18  2 x  1 x  0.667 Grille (Obsolete),72,8
+08,42042 履带起重机,6141,Plate  1 x  1 Round,47,3
+08,42042 履带起重机,6141,Plate  1 x  1 Round,57,2
+08,42042 履带起重机,61510,Technic Reel  2 x  1,71,1
+08,42042 履带起重机,62462,Technic Pin Joiner Round with Slot,14,1
+08,42042 履带起重机,62462,Technic Pin Joiner Round with Slot,71,3
+08,42042 履带起重机,62519,Technic Universal Joint 3L Centre,71,1
+08,42042 履带起重机,62520,Technic Universal Joint 3L End,71,2
+08,42042 履带起重机,63869,Technic Cross Block 3 x 2 (Axle/Triple Pin),71,14
+08,42042 履带起重机,64178,Technic Beam 11 x  5 with Open Center  5 x  3,71,2
+08,42042 履带起重机,64179,Technic Beam  7 x  5 with Open Center  5 x  3,71,2
+08,42042 履带起重机,6536,Technic Cross Block 1 x 2 (Axle/Pin),71,8
+08,42042 履带起重机,6558,Technic Pin Long with Friction and Slot,1,129
+08,42042 履带起重机,6587,Technic Axle  3 with Stud,28,6
+08,42042 履带起重机,6589,Technic Gear 12 Tooth Bevel,19,4
+08,42042 履带起重机,6628,Technic Pin Towball with Friction,0,4
+08,42042 履带起重机,6629,Technic Beam  4 x  6 Liftarm Bent 53.13,1,4
+08,42042 履带起重机,6632,Technic Beam  3 x  0.5 Liftarm,0,4
+08,42042 履带起重机,6632,Technic Beam  3 x  0.5 Liftarm,1,6
+08,42042 履带起重机,6641,Technic Transmission Changeover Catch Type 1,4,2
+08,42042 履带起重机,76019,Technic Gear 24 Tooth Clutch with Dark Grey Centre,15,2
+08,42042 履带起重机,87079,Tile  2 x  4,15,2
+08,42042 履带起重机,87080,Technic Panel Fairing Smooth #1 (Short),1,6
+08,42042 履带起重机,87083,Technic Axle  4 with Stop,72,14
+08,42042 履带起重机,87086,Technic Panel Fairing Smooth #2 (Short),1,5
+08,42042 履带起重机,87408,Technic Connector Toggle Joint Double with Axle and Pin Holes,0,3
+08,42042 履带起重机,87994,Bar  3L,71,2
+08,42042 履带起重机,92693c01,Technic Linear Actuator  4 x  1 x  1 Body Assembly,71,1
+08,42042 履带起重机,92695,Technic Linear Actuator  4 x  1 x  1 Axle Actuator,25,1
+08,42042 履带起重机,92696,Technic Linear Actuator  4 x  1 x  1 Piston,72,1
+08,42042 履带起重机,92907,Technic Cross Block  2 x  2 x  2 Bent 90 Split (Pin/Twin Axle),0,6
+08,42042 履带起重机,94925,Technic Gear 16 Tooth Reinforced,71,3
+08,42042 履带起重机,99008,Technic Axle  4 with Middle Cylindrical Stop,19,5
+08,42042 履带起重机,99773,Technic Beam  5 x  3 x  0.5 Liftarm Triangle Type 2,0,2
+08,42042 履带起重机,99773,Technic Beam  5 x  3 x  0.5 Liftarm Triangle Type 2,72,2
+09,42055 斗轮挖掘机,10197,Technic Axle and Pin Connector Hub with 2 Axles at 90 Degrees,72,1
+09,42055 斗轮挖掘机,10928,Technic Gear  8 Tooth Reinforced,72,5
+09,42055 斗轮挖掘机,11214,Technic Axle Pin Long with Friction with  2L Pin,72,57
+09,42055 斗轮挖掘机,11478,Technic Beam  5 x  0.5 Liftarm with Axle Holes at Both Ends,71,4
+09,42055 斗轮挖掘机,11946,Technic Panel Fairing Smooth #21 (Thin Short),15,2
+09,42055 斗轮挖掘机,11947,Technic Panel Fairing Smooth #22 (Thin Short),15,2
+09,42055 斗轮挖掘机,13971,"Wheel Rim  8 x 18 with Deep Centre Groove, Deep Spokes and Peghole",71,13
+09,42055 斗轮挖掘机,14720,Technic Beam  5 x  3 H-shaped,71,5
+09,42055 斗轮挖掘机,15100,Technic Pin with Friction with Perpendicular Pin Hole Type 1,0,33
+09,42055 斗轮挖掘机,15458,Technic Panel  3 x 11,72,8
+09,42055 斗轮挖掘机,15458,Technic Panel  3 x 11,272,13
+09,42055 斗轮挖掘机,15462,Technic Axle  5 with Stop,28,8
+09,42055 斗轮挖掘机,18651,Technic Axle Pin Long with Friction with  2L Axle,0,26
+09,42055 斗轮挖掘机,18654,Technic Beam  1,72,3
+09,42055 斗轮挖掘机,18938,Technic Turntable 60 Tooth Top,0,2
+09,42055 斗轮挖掘机,18939,Technic Turntable 60 Tooth Bottom,71,2
+09,42055 斗轮挖掘机,18945,Technic Panel  5 x 11 Trapezium,14,2
+09,42055 斗轮挖掘机,18946,Technic Gear 16 Tooth with Clutch on Both Sides,4,22
+09,42055 斗轮挖掘机,18947,Technic Transmission Driving Ring  3L,72,4
+09,42055 斗轮挖掘机,18948,Technic Axle Joiner  3L with Ridges for Driving Ring,15,7
+09,42055 斗轮挖掘机,22961,Technic Axle with Perpendicular Pin Hole,71,4
+09,42055 斗轮挖掘机,23948,Technic Axle 11,14,3
+09,42055 斗轮挖掘机,24116,Technic Panel Bent  4 x  5 x  3,14,4
+09,42055 斗轮挖掘机,24120,Technic Excavator Bucket  4 x  5,14,8
+09,42055 斗轮挖掘机,24121,Technic Gear Ring Quarter 11 x 11 with 35 Teeth,14,14
+09,42055 斗轮挖掘机,24316,Technic Axle  3 with Stop,70,2
+09,42055 斗轮挖掘机,2780,Technic Pin with Friction and Slots,0,688
+09,42055 斗轮挖掘机,3023,~Moved to 3023b,0,11
+09,42055 斗轮挖掘机,30374,Bar  4L Lightsaber Blade,14,1
+09,42055 斗轮挖掘机,32002,Technic Pin  3/4,19,34
+09,42055 斗轮挖掘机,32009,Technic Beam  3 x  3.8 x  7 Liftarm Bent 45 Double,72,10
+09,42055 斗轮挖掘机,32013,Technic Angle Connector #1,14,32
+09,42055 斗轮挖掘机,32014,Technic Angle Connector #6 (90 degree),14,15
+09,42055 斗轮挖掘机,32017,Technic Beam  5 x  0.5,14,1
+09,42055 斗轮挖掘机,32034,Technic Angle Connector #2 (180 degree),0,12
+09,42055 斗轮挖掘机,32039,Technic Connector (Axle/Bush) Type 1,71,3
+09,42055 斗轮挖掘机,32054,Technic Pin Long with Stop Bush,4,14
+09,42055 斗轮挖掘机,32054,Technic Pin Long with Stop Bush,71,64
+09,42055 斗轮挖掘机,32056,Technic Beam  3 x  3 x  0.5 Liftarm Bent 90,71,2
+09,42055 斗轮挖掘机,32062,Technic Axle  2 Notched,4,36
+09,42055 斗轮挖掘机,32063,Technic Beam  6 x  0.5,0,8
+09,42055 斗轮挖掘机,32065,Technic Beam  7 x  0.5,14,3
+09,42055 斗轮挖掘机,32073,Technic Axle  5,14,61
+09,42055 斗轮挖掘机,32123a,Technic Bush  1/2 Smooth with Axle Hole Reduced,14,35
+09,42055 斗轮挖掘机,32140,Technic Beam  2 x  4 Liftarm Bent 90,71,38
+09,42055 斗轮挖掘机,32184,Technic Cross Block 1 x 3 (Axle/Pin/Axle),0,26
+09,42055 斗轮挖掘机,32198,~Moved to 32198a,19,2
+09,42055 斗轮挖掘机,32269,Technic Gear 20 Tooth Double Bevel,0,2
+09,42055 斗轮挖掘机,32269,Technic Gear 20 Tooth Double Bevel,19,9
+09,42055 斗轮挖掘机,32270,Technic Gear 12 Tooth Double Bevel,0,22
+09,42055 斗轮挖掘机,32271,Technic Beam  3 x  7 Liftarm Bent 53.13,71,9
+09,42055 斗轮挖掘机,32278,Technic Beam 15,14,6
+09,42055 斗轮挖掘机,32278,Technic Beam 15,71,4
+09,42055 斗轮挖掘机,32278,Technic Beam 15,72,73
+09,42055 斗轮挖掘机,32291,Technic Cross Block 2 x 2 (Axle/Twin Pin),0,11
+09,42055 斗轮挖掘机,32316,Technic Beam  5,14,10
+09,42055 斗轮挖掘机,32316,Technic Beam  5,15,6
+09,42055 斗轮挖掘机,32316,Technic Beam  5,71,101
+09,42055 斗轮挖掘机,32348,Technic Beam  4 x  4 Liftarm Bent 53.13,71,9
+09,42055 斗轮挖掘机,32449,Technic Beam  4 x  0.5 Liftarm,14,8
+09,42055 斗轮挖掘机,32494,Technic Wheel Spindle Axle Driver,71,5
+09,42055 斗轮挖掘机,32523,Technic Beam  3,14,2
+09,42055 斗轮挖掘机,32523,Technic Beam  3,15,2
+09,42055 斗轮挖掘机,32523,Technic Beam  3,72,90
+09,42055 斗轮挖掘机,32524,Technic Beam  7,14,7
+09,42055 斗轮挖掘机,32524,Technic Beam  7,72,50
+09,42055 斗轮挖掘机,32525,Technic Beam 11,72,57
+09,42055 斗轮挖掘机,32526,Technic Beam  3 x  5 Bent 90,72,51
+09,42055 斗轮挖掘机,32556,~Moved to 32556a,19,15
+09,42055 斗轮挖掘机,32557,Technic Cross Block 2 x 3 (Pin/Pin/Twin Pin),71,2
+09,42055 斗轮挖掘机,3648b,Technic Gear 24 Tooth with Single Axle Hole,72,2
+09,42055 斗轮挖掘机,3673,Technic Pin,71,19
+09,42055 斗轮挖掘机,3701,Technic Brick  1 x  4 with Holes,71,1
+09,42055 斗轮挖掘机,3705,Technic Axle  4,0,9
+09,42055 斗轮挖掘机,3706,Technic Axle  6,4,4
+09,42055 斗轮挖掘机,3707,Technic Axle  8,0,7
+09,42055 斗轮挖掘机,3708,Technic Axle 12,0,1
+09,42055 斗轮挖掘机,3713,Technic Bush with Two Flanges,4,46
+09,42055 斗轮挖掘机,3737,Technic Axle 10,4,2
+09,42055 斗轮挖掘机,3749,Technic Axle Pin,19,3
+09,42055 斗轮挖掘机,40490,Technic Beam  9,71,24
+09,42055 斗轮挖掘机,41239,Technic Beam 13,71,18
+09,42055 斗轮挖掘机,41677,Technic Beam  2 x  0.5 Liftarm,15,8
+09,42055 斗轮挖掘机,4185,~Moved to 4185a,72,32
+09,42055 斗轮挖掘机,42003,Technic Cross Block 1 x 3 (Axle/Pin/Pin),71,36
+09,42055 斗轮挖掘机,42610,Wheel Rim  8 x 11.2 with Centre Groove,71,4
+09,42055 斗轮挖掘机,4274,Technic Pin  1/2,71,23
+09,42055 斗轮挖掘机,43093,Technic Axle Pin with Friction,1,151
+09,42055 斗轮挖掘机,43857,Technic Beam  2,1,4
+09,42055 斗轮挖掘机,43857,Technic Beam  2,14,29
+09,42055 斗轮挖掘机,44294,Technic Axle  7,71,10
+09,42055 斗轮挖掘机,44809,Technic Cross Block 2 x 2 Bent 90 (Pin/Pin/Pin),71,2
+09,42055 斗轮挖掘机,4519,Technic Axle  3,71,34
+09,42055 斗轮挖掘机,47157,~Electric Technic Motor 9V Geared (480 RPM) Axle Bush,25,1
+09,42055 斗轮挖掘机,4716,Technic Worm Gear 2L,71,1
+09,42055 斗轮挖掘机,48989,Technic Cross Block 1 x 3 (Pin/Pin/Pin) with 4 Pins,71,9
+09,42055 斗轮挖掘机,50746,=Slope Brick 31  1 x  1 x  0.667,47,22
+09,42055 斗轮挖掘机,50746,=Slope Brick 31  1 x  1 x  0.667,71,2
+09,42055 斗轮挖掘机,51739,Wing  2 x  4,71,1
+09,42055 斗轮挖掘机,55013,Technic Axle  8 with Stop,72,8
+09,42055 斗轮挖掘机,55615,"Technic Pin Connector Perpendicular  3 x  3 Bent 90 with 4 Pins, Slots Along Beam",71,22
+09,42055 斗轮挖掘机,57518,Technic Chain Tread 5 Wide,0,88
+09,42055 斗轮挖掘机,57518,Technic Chain Tread 5 Wide,25,4
+09,42055 斗轮挖掘机,57518,Technic Chain Tread 5 Wide,72,112
+09,42055 斗轮挖掘机,57520,Technic Sprocket Wheel 25.4,0,8
+09,42055 斗轮挖掘机,58119,Electric Power Functions 9V Battery Box (Complete),71,1
+09,42055 斗轮挖掘机,58124c01,Electric Power Functions Connector with PF Bottom,72,1
+09,42055 斗轮挖掘机,59154c01,Electric Power Functions XL Motor Body,71,1
+09,42055 斗轮挖掘机,59426,Technic Axle  5.5 with Stop Type 2,72,8
+09,42055 斗轮挖掘机,59443,Technic Axle Joiner Inline Smooth,14,49
+09,42055 斗轮挖掘机,6020,Bar  7 x  3 with Double Clips,0,4
+09,42055 斗轮挖掘机,60483,Technic Beam  2 Liftarm,71,23
+09,42055 斗轮挖掘机,60484,Technic Beam  3 x  3 T-shaped,71,13
+09,42055 斗轮挖掘机,60485,Technic Axle  9,14,14
+09,42055 斗轮挖掘机,61254,Tyre  7/ 45 x 17 Offset Tread with Middle Band,0,1
+09,42055 斗轮挖掘机,61904,Technic Linear Actuator  2 x  2 Bracket Hinged Mount,72,2
+09,42055 斗轮挖掘机,61927c01,~Moved to 61927-f2,71,2
+09,42055 斗轮挖掘机,62462,Technic Pin Joiner Round with Slot,4,8
+09,42055 斗轮挖掘机,62519,Technic Universal Joint 3L Centre,71,2
+09,42055 斗轮挖掘机,62520,Technic Universal Joint 3L End,71,4
+09,42055 斗轮挖掘机,63869,Technic Cross Block 3 x 2 (Axle/Triple Pin),71,15
+09,42055 斗轮挖掘机,64178,Technic Beam 11 x  5 with Open Center  5 x  3,71,3
+09,42055 斗轮挖掘机,64179,Technic Beam  7 x  5 with Open Center  5 x  3,71,53
+09,42055 斗轮挖掘机,64782,Technic Panel  5 x 11,71,4
+09,42055 斗轮挖掘机,6536,Technic Cross Block 1 x 2 (Axle/Pin),14,4
+09,42055 斗轮挖掘机,6536,Technic Cross Block 1 x 2 (Axle/Pin),72,32
+09,42055 斗轮挖掘机,6558,Technic Pin Long with Friction and Slot,1,424
+09,42055 斗轮挖掘机,6587,Technic Axle  3 with Stud,28,9
+09,42055 斗轮挖掘机,6589,Technic Gear 12 Tooth Bevel,19,12
+09,42055 斗轮挖掘机,6629,Technic Beam  4 x  6 Liftarm Bent 53.13,72,13
+09,42055 斗轮挖掘机,6632,Technic Beam  3 x  0.5 Liftarm,72,31
+09,42055 斗轮挖掘机,6641,Technic Transmission Changeover Catch Type 1,4,4
+09,42055 斗轮挖掘机,76019,Technic Gear 24 Tooth Clutch with Dark Grey Centre,15,3
+09,42055 斗轮挖掘机,84954,Windscreen  3 x  4 x  3,40,1
+09,42055 斗轮挖掘机,87082,Technic Pin Long with Pin Hole Type 1,71,17
+09,42055 斗轮挖掘机,87083,Technic Axle  4 with Stop,72,17
+09,42055 斗轮挖掘机,87087,Brick  1 x  1 with Stud on 1 Side,71,2
+09,42055 斗轮挖掘机,87407,Technic Gear 20 Tooth Bevel with Peghole,71,19
+09,42055 斗轮挖掘机,87408,Technic Connector Toggle Joint Double with Axle and Pin Holes,0,6
+09,42055 斗轮挖掘机,87994,Bar  3L,71,1
+09,42055 斗轮挖掘机,92906,Technic Steering Constant Velocity 4.8mm Joint Female,72,5
+09,42055 斗轮挖掘机,92907,Technic Cross Block  2 x  2 x  2 Bent 90 Split (Pin/Twin Axle),0,4
+09,42055 斗轮挖掘机,94925,Technic Gear 16 Tooth Reinforced,71,22
+09,42055 斗轮挖掘机,99008,Technic Axle  4 with Middle Cylindrical Stop,19,17
+09,42055 斗轮挖掘机,99009,Technic Turntable 28 Tooth Bottom,71,2
+09,42055 斗轮挖掘机,99010,Technic Turntable 28 Tooth Top,0,2
+09,42055 斗轮挖掘机,99773,Technic Beam  5 x  3 x  0.5 Liftarm Triangle Type 2,71,8
+11,8275 遥控推土机,2412b,Tile  1 x  2 Grille with Groove,0,30
+11,8275 遥控推土机,2412b,Tile  1 x  2 Grille with Groove,14,6
+11,8275 遥控推土机,2431,Tile  1 x  4 with Groove,14,2
+11,8275 遥控推土机,2431,Tile  1 x  4 with Groove,71,3
+11,8275 遥控推土机,2445,Plate  2 x 12,71,5
+11,8275 遥控推土机,2730,Technic Brick  1 x 10 with Holes,14,6
+11,8275 遥控推土机,2736,Technic Axle Towball,71,2
+11,8275 遥控推土机,2780,Technic Pin with Friction and Slots,0,157
+11,8275 遥控推土机,2817,Plate  2 x  2 with Holes,71,6
+11,8275 遥控推土机,2850a,Technic Engine Cylinder Head with Side Slots,71,6
+11,8275 遥控推土机,2851,Technic Engine Piston Round,14,6
+11,8275 遥控推土机,2852,Technic Engine Connecting Rod,71,6
+11,8275 遥控推土机,2853,~Moved to 2853a,71,2
+11,8275 遥控推土机,2854,Technic Engine Crankshaft Centre,72,2
+11,8275 遥控推土机,2905,Technic Beam  5 x  3 x  0.5 Liftarm Triangle,0,6
+11,8275 遥控推土机,2905,Technic Beam  5 x  3 x  0.5 Liftarm Triangle,14,24
+11,8275 遥控推土机,3020,Plate  2 x  4,14,4
+11,8275 遥控推土机,3021,Plate  2 x  3,14,4
+11,8275 遥控推土机,3021,Plate  2 x  3,71,2
+11,8275 遥控推土机,3022,Plate  2 x  2,14,4
+11,8275 遥控推土机,3022,Plate  2 x  2,71,1
+11,8275 遥控推土机,3023,~Moved to 3023b,14,6
+11,8275 遥控推土机,3023,~Moved to 3023b,47,2
+11,8275 遥控推土机,3029,Plate  4 x 12,71,1
+11,8275 遥控推土机,3031,Plate  4 x  4,14,1
+11,8275 遥控推土机,3031,Plate  4 x  4,71,2
+11,8275 遥控推土机,3034,Plate  2 x  8,14,2
+11,8275 遥控推土机,3034,Plate  2 x  8,71,1
+11,8275 遥控推土机,3035,Plate  4 x  8,72,1
+11,8275 遥控推土机,3036,Plate  6 x  8,72,1
+11,8275 遥控推土机,3069b,Tile  1 x  2 with Groove,1,2
+11,8275 遥控推土机,3069b,Tile  1 x  2 with Groove,4,2
+11,8275 遥控推土机,32002,Technic Pin  3/4,72,12
+11,8275 遥控推土机,32006,=Technic Beam  4 x  0.5 Liftarm with Boss,71,4
+11,8275 遥控推土机,32013,Technic Angle Connector #1,0,6
+11,8275 遥控推土机,32017,Technic Beam  5 x  0.5,14,16
+11,8275 遥控推土机,32028,Plate  1 x  2 with Door Rail,14,2
+11,8275 遥控推土机,32034,Technic Angle Connector #2 (180 degree),0,13
+11,8275 遥控推土机,32039,Technic Connector (Axle/Bush) Type 1,0,4
+11,8275 遥控推土机,32054,Technic Pin Long with Stop Bush,0,6
+11,8275 遥控推土机,32054,Technic Pin Long with Stop Bush,4,4
+11,8275 遥控推土机,32054,Technic Pin Long with Stop Bush,71,26
+11,8275 遥控推土机,32056,Technic Beam  3 x  3 x  0.5 Liftarm Bent 90,71,14
+11,8275 遥控推土机,32062,Technic Axle  2 Notched,4,14
+11,8275 遥控推土机,32063,Technic Beam  6 x  0.5,0,4
+11,8275 遥控推土机,32065,Technic Beam  7 x  0.5,0,6
+11,8275 遥控推土机,32073,Technic Axle  5,71,26
+11,8275 遥控推土机,32123b,Technic Bush 1/2 Smooth with Axle Hole Semi-Reduced,14,6
+11,8275 遥控推土机,32123b,Technic Bush 1/2 Smooth with Axle Hole Semi-Reduced,71,25
+11,8275 遥控推土机,32140,Technic Beam  2 x  4 Liftarm Bent 90,14,8
+11,8275 遥控推土机,32184,Technic Cross Block 1 x 3 (Axle/Pin/Axle),71,22
+11,8275 遥控推土机,32209,Technic Axle  5.5 with Stop Type 1,72,5
+11,8275 遥控推土机,32269,Technic Gear 20 Tooth Double Bevel,71,3
+11,8275 遥控推土机,32270,Technic Gear 12 Tooth Double Bevel,0,4
+11,8275 遥控推土机,32271,Technic Beam  3 x  7 Liftarm Bent 53.13,71,4
+11,8275 遥控推土机,32278,Technic Beam 15,0,4
+11,8275 遥控推土机,32278,Technic Beam 15,14,11
+11,8275 遥控推土机,32291,Technic Cross Block 2 x 2 (Axle/Twin Pin),0,2
+11,8275 遥控推土机,32316,Technic Beam  5,0,8
+11,8275 遥控推土机,32316,Technic Beam  5,1,1
+11,8275 遥控推土机,32316,Technic Beam  5,14,2
+11,8275 遥控推土机,32333,Technic Brick  5 x  3 x  1 with  8 Pegholes and  2 Studs,71,2
+11,8275 遥控推土机,32449,Technic Beam  4 x  0.5 Liftarm,0,16
+11,8275 遥控推土机,32449,Technic Beam  4 x  0.5 Liftarm,1,2
+11,8275 遥控推土机,32449,Technic Beam  4 x  0.5 Liftarm,14,6
+11,8275 遥控推土机,32523,Technic Beam  3,14,16
+11,8275 遥控推土机,32524,Technic Beam  7,14,6
+11,8275 遥控推土机,32524,Technic Beam  7,71,5
+11,8275 遥控推土机,32525,Technic Beam 11,0,18
+11,8275 遥控推土机,32525,Technic Beam 11,14,4
+11,8275 遥控推土机,32525,Technic Beam 11,71,3
+11,8275 遥控推土机,32526,Technic Beam  3 x  5 Bent 90,0,6
+11,8275 遥控推土机,32526,Technic Beam  3 x  5 Bent 90,1,2
+11,8275 遥控推土机,32526,Technic Beam  3 x  5 Bent 90,14,2
+11,8275 遥控推土机,32529,Technic Pin Joiner Plate  1 x  2 x  1 & 1/2,14,4
+11,8275 遥控推土机,32530,Technic Tile  1 x  2 with Two Holes,72,1
+11,8275 遥控推土机,32532,~Moved to 32532a,14,2
+11,8275 遥控推土机,32556,~Moved to 32556a,71,8
+11,8275 遥控推土机,32557,Technic Cross Block 2 x 3 (Pin/Pin/Twin Pin),0,6
+11,8275 遥控推土机,3326b,Technic Universal Joint Centre Type 2,71,1
+11,8275 遥控推土机,3460,Plate  1 x  8,14,5
+11,8275 遥控推土机,3647,Technic Gear  8 Tooth,71,2
+11,8275 遥控推土机,3648b,Technic Gear 24 Tooth with Single Axle Hole,71,2
+11,8275 遥控推土机,3665a,Slope Brick 45  2 x  1 Inverted without Inner Stopper Ring,14,2
+11,8275 遥控推土机,3666,Plate  1 x  6,71,1
+11,8275 遥控推土机,3673,Technic Pin,71,2
+11,8275 遥控推土机,3700,Technic Brick  1 x  2 with Hole,14,4
+11,8275 遥控推土机,3702,Technic Brick  1 x  8 with Holes,0,2
+11,8275 遥控推土机,3703,Technic Brick  1 x 16 with Holes,14,7
+11,8275 遥控推土机,3705,Technic Axle  4,0,15
+11,8275 遥控推土机,3707,Technic Axle  8,0,2
+11,8275 遥控推土机,3708,Technic Axle 12,0,5
+11,8275 遥控推土机,3710,Plate  1 x  4,14,4
+11,8275 遥控推土机,3712,Technic Universal Joint 4L End with Bush End,71,2
+11,8275 遥控推土机,3713,Technic Bush with Two Flanges,71,40
+11,8275 遥控推土机,3737,Technic Axle 10,0,3
+11,8275 遥控推土机,3749,Technic Axle Pin,19,3
+11,8275 遥控推土机,3795,Plate  2 x  6,0,1
+11,8275 遥控推土机,3795,Plate  2 x  6,14,2
+11,8275 遥控推土机,3894,Technic Brick  1 x  6 with Holes,0,4
+11,8275 遥控推土机,3894,Technic Brick  1 x  6 with Holes,14,9
+11,8275 遥控推土机,3895,Technic Brick  1 x 12 with Holes,14,2
+11,8275 遥控推土机,3941,Brick  2 x  2 Round without Reinforcement,0,6
+11,8275 遥控推土机,3941,Brick  2 x  2 Round without Reinforcement,14,8
+11,8275 遥控推土机,4019,Technic Gear 16 Tooth,71,8
+11,8275 遥控推土机,40344,=Technic Brick  4 x  6 with Open Centre  2 x  4 with Cross Underside Studs,71,1
+11,8275 遥控推土机,40490,Technic Beam  9,0,2
+11,8275 遥控推土机,40490,Technic Beam  9,14,9
+11,8275 遥控推土机,40490,Technic Beam  9,71,2
+11,8275 遥控推土机,4150,Tile  2 x  2 Round with Cross Underside Stud,14,2
+11,8275 遥控推土机,4162,Tile  1 x  8,14,7
+11,8275 遥控推土机,41677,Technic Beam  2 x  0.5 Liftarm,0,1
+11,8275 遥控推土机,41677,Technic Beam  2 x  0.5 Liftarm,1,18
+11,8275 遥控推土机,41769,~Moved to 41769a,14,3
+11,8275 遥控推土机,41770,~Moved to 41770a,14,3
+11,8275 遥控推土机,42003,Technic Cross Block 1 x 3 (Axle/Pin/Pin),14,17
+11,8275 遥控推土机,42023,Slope Brick Curved  6 x  1 Inverted,14,3
+11,8275 遥控推土机,42610,Wheel Rim  8 x 11.2 with Centre Groove,71,16
+11,8275 遥控推土机,4274,Technic Pin  1/2,1,16
+11,8275 遥控推土机,4282,Plate  2 x 16,14,2
+11,8275 遥控推土机,4282,Plate  2 x 16,71,1
+11,8275 遥控推土机,43093,Technic Axle Pin with Friction,1,77
+11,8275 遥控推土机,43722,~Moved to 43722a,14,1
+11,8275 遥控推土机,43723,~Moved to 43723a,14,1
+11,8275 遥控推土机,43857,Technic Beam  2,14,6
+11,8275 遥控推土机,43898,Dish  3 x  3 Inverted,0,2
+11,8275 遥控推土机,44294,Technic Axle  7,71,8
+11,8275 遥控推土机,44352,Technic Panel Fairing #22,0,1
+11,8275 遥控推土机,44353,Technic Panel Fairing #23,0,1
+11,8275 遥控推土机,4519,Technic Axle  3,71,45
+11,8275 遥控推土机,47157,~Electric Technic Motor 9V Geared (480 RPM) Axle Bush,25,4
+11,8275 遥控推土机,4716,Technic Worm Gear 2L,71,2
+11,8275 遥控推土机,47397,Wing  3 x 12 Left,71,1
+11,8275 遥控推土机,47398,Wing  3 x 12 Right,71,1
+11,8275 遥控推土机,4740,Dish  2 x  2 Inverted,0,1
+11,8275 遥控推土机,48989,Technic Cross Block 1 x 3 (Pin/Pin/Pin) with 4 Pins,71,8
+11,8275 遥控推土机,50304,Wing  3 x  8 Pentagonal Right,0,1
+11,8275 遥控推土机,50304,Wing  3 x  8 Pentagonal Right,14,2
+11,8275 遥控推土机,50305,Wing  3 x  8 Pentagonal Left,0,1
+11,8275 遥控推土机,50305,Wing  3 x  8 Pentagonal Left,14,2
+11,8275 遥控推土机,53178,Technic Pneumatic Cylinder Bracket,14,4
+11,8275 遥控推土机,55013,Technic Axle  8 with Stop,72,3
+11,8275 遥控推土机,55615,"Technic Pin Connector Perpendicular  3 x  3 Bent 90 with 4 Pins, Slots Along Beam",71,2
+11,8275 遥控推土机,57518,Technic Chain Tread 5 Wide,25,6
+11,8275 遥控推土机,57518,Technic Chain Tread 5 Wide,72,80
+11,8275 遥控推土机,57519,Technic Sprocket Wheel  40.4,14,4
+11,8275 遥控推土机,58119,Electric Power Functions 9V Battery Box (Complete),71,1
+11,8275 遥控推土机,58123,Electric Power Functions IR Receiver,71,1
+11,8275 遥控推土机,58124c01,Electric Power Functions Connector with PF Bottom,72,6
+11,8275 遥控推土机,58147,~Electric Power Functions Infra-Red Receiver Top (Needs Work),71,1
+11,8275 遥控推土机,58148,~Electric Power Functions Infrared Receiver Bottom,72,1
+11,8275 遥控推土机,58149,~Electric Power Functions Infra-Red Receiver Lens,32,1
+11,8275 遥控推土机,58150,~Electric Power Functions Infra-Red Receiver Switch (Needs Work),25,1
+11,8275 遥控推土机,59143c01,Electric Power Functions Medium Motor Body,71,2
+11,8275 遥控推土机,59154c01,Electric Power Functions XL Motor Body,71,2
+11,8275 遥控推土机,6141,Plate  1 x  1 Round,36,6
+11,8275 遥控推土机,6178,Plate  6 x 12 with 22 Studs on Three Edges,71,2
+11,8275 遥控推土机,6179,Plate  4 x  4 with 4 Studs on One Edge,71,6
+11,8275 遥控推土机,6180,Plate  4 x  6 with 12 Studs on Three Edges,71,2
+11,8275 遥控推土机,6536,Technic Cross Block 1 x 2 (Axle/Pin),14,12
+11,8275 遥控推土机,6536,Technic Cross Block 1 x 2 (Axle/Pin),71,23
+11,8275 遥控推土机,6538b,Technic Axle Joiner Offset,71,18
+11,8275 遥控推土机,6542a,Technic Gear 16 Tooth with Clutch,72,2
+11,8275 遥控推土机,6558,Technic Pin Long with Friction and Slot,0,75
+11,8275 遥控推土机,6587,Technic Axle  3 with Stud,72,11
+11,8275 遥控推土机,6589,Technic Gear 12 Tooth Bevel,71,8
+11,8275 遥控推土机,6629,Technic Beam  4 x  6 Liftarm Bent 53.13,14,8
+11,8275 遥控推土机,6632,Technic Beam  3 x  0.5 Liftarm,0,14
+11,8275 遥控推土机,6632,Technic Beam  3 x  0.5 Liftarm,14,2
+11,8275 遥控推土机,6636,Tile  1 x  6,14,10
+11,8275 遥控推土机,76019,Technic Gear 24 Tooth Clutch with Dark Grey Centre,15,2
+11,8275 遥控推土机,s/58124s03,~Electric Power Functions 4-way Ribbon Cable End,0,1
+12,Insect 六足步行机,10089c01,Electric Power Functions Large Motor Case,71,1
+12,Insect 六足步行机,10095,Electric Power Functions Large Motor Axle Hub,25,1
+12,Insect 六足步行机,2780,Technic Pin with Friction and Slots,0,72
+12,Insect 六足步行机,32013,Technic Angle Connector #1,0,6
+12,Insect 六足步行机,32013,Technic Angle Connector #1,75,6
+12,Insect 六足步行机,32039,Technic Connector (Axle/Bush) Type 1,0,6
+12,Insect 六足步行机,32054,Technic Pin Long with Stop Bush,71,2
+12,Insect 六足步行机,32062,Technic Axle  2 Notched,4,10
+12,Insect 六足步行机,32073,Technic Axle  5,71,4
+12,Insect 六足步行机,32123b,Technic Bush 1/2 Smooth with Axle Hole Semi-Reduced,71,12
+12,Insect 六足步行机,32140,Technic Beam  2 x  4 Liftarm Bent 90,72,6
+12,Insect 六足步行机,32184,Technic Cross Block 1 x 3 (Axle/Pin/Axle),71,5
+12,Insect 六足步行机,32209,Technic Axle  5.5 with Stop Type 1,72,2
+12,Insect 六足步行机,32269,Technic Gear 20 Tooth Double Bevel,0,2
+12,Insect 六足步行机,32269,Technic Gear 20 Tooth Double Bevel,19,6
+12,Insect 六足步行机,32270,Technic Gear 12 Tooth Double Bevel,0,7
+12,Insect 六足步行机,32316,Technic Beam  5,71,10
+12,Insect 六足步行机,32449,Technic Beam  4 x  0.5 Liftarm,14,6
+12,Insect 六足步行机,32523,Technic Beam  3,14,7
+12,Insect 六足步行机,32523,Technic Beam  3,71,18
+12,Insect 六足步行机,32523,Technic Beam  3,72,5
+12,Insect 六足步行机,32524,Technic Beam  7,72,20
+12,Insect 六足步行机,32524,Technic Beam  7,151,4
+12,Insect 六足步行机,32525,Technic Beam 11,72,6
+12,Insect 六足步行机,32526,Technic Beam  3 x  5 Bent 90,72,9
+12,Insect 六足步行机,33299,~Moved to 33299a,0,3
+12,Insect 六足步行机,3648b,Technic Gear 24 Tooth with Single Axle Hole,72,3
+12,Insect 六足步行机,3705,Technic Axle  4,0,7
+12,Insect 六足步行机,3706,Technic Axle  6,0,2
+12,Insect 六足步行机,3707,Technic Axle  8,0,4
+12,Insect 六足步行机,3711,Technic Chain Link,0,72
+12,Insect 六足步行机,3711,Technic Chain Link,1,6
+12,Insect 六足步行机,3713,Technic Bush with Two Flanges,71,14
+12,Insect 六足步行机,3737,Technic Axle 10,0,4
+12,Insect 六足步行机,3749,Technic Axle Pin,1,6
+12,Insect 六足步行机,3749,Technic Axle Pin,19,15
+12,Insect 六足步行机,41239,Technic Beam 13,71,19
+12,Insect 六足步行机,41678,Technic Cross Block 2 x 2 Split (Axle/Twin Pin),71,11
+12,Insect 六足步行机,42610,Wheel Rim  8 x 11.2 with Centre Groove,71,3
+12,Insect 六足步行机,43093,Technic Axle Pin with Friction,1,8
+12,Insect 六足步行机,44294,Technic Axle  7,71,4
+12,Insect 六足步行机,4519,Technic Axle  3,71,19
+12,Insect 六足步行机,4716,Technic Worm Gear 2L,71,3
+12,Insect 六足步行机,48989,Technic Cross Block 1 x 3 (Pin/Pin/Pin) with 4 Pins,71,6
+12,Insect 六足步行机,55013,Technic Axle  8 with Stop,72,7
+12,Insect 六足步行机,55615,"Technic Pin Connector Perpendicular  3 x  3 Bent 90 with 4 Pins, Slots Along Beam",71,6
+12,Insect 六足步行机,58119,Electric Power Functions 9V Battery Box (Complete),71,1
+12,Insect 六足步行机,58124c01,Electric Power Functions Connector with PF Bottom,72,1
+12,Insect 六足步行机,59443,Technic Axle Joiner Inline Smooth,71,18
+12,Insect 六足步行机,60483,Technic Beam  2 Liftarm,0,8
+12,Insect 六足步行机,60483,Technic Beam  2 Liftarm,71,6
+12,Insect 六足步行机,60484,Technic Beam  3 x  3 T-shaped,72,5
+12,Insect 六足步行机,64179,Technic Beam  7 x  5 with Open Center  5 x  3,71,4
+12,Insect 六足步行机,6536,Technic Cross Block 1 x 2 (Axle/Pin),0,4
+12,Insect 六足步行机,6536,Technic Cross Block 1 x 2 (Axle/Pin),71,5
+12,Insect 六足步行机,6558,Technic Pin Long with Friction and Slot,1,111
+12,Insect 六足步行机,6632,Technic Beam  3 x  0.5 Liftarm,0,2
+12,Insect 六足步行机,87082,Technic Pin Long with Pin Hole Type 1,0,8
+12,Insect 六足步行机,87083,Technic Axle  4 with Stop,72,1
+12,Insect 六足步行机,94925,Technic Gear 16 Tooth Reinforced,71,7
+12,Insect 六足步行机,99008,Technic Axle  4 with Middle Cylindrical Stop,19,3
+12,Insect 六足步行机,99009,Technic Turntable 28 Tooth Bottom,71,3
+12,Insect 六足步行机,99010,Technic Turntable 28 Tooth Top,0,3

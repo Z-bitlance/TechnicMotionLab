@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>08　42042 履带起重机 · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#08">← 回到 42042 履带起重机</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　14</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html" aria-current="page">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　14</div>
+<h1>08　42042 履带起重机</h1>
+<ul class="notetoc"><li><a href="#s0">对照资料</a></li><li><a href="#s1">装配和传动</a></li><li><a href="#s2">核验</a></li></ul><p class="minor">本章记录 Blender 工程的建模与核验过程。网页可查看影片、图解和数据，场景操作需在桌面工坊进行。</p><p>这台模型演示右侧操纵杆的外档 D。电机正转时前卷筒收绳，抓斗升高约 45.87 毫米。顶部停留后电机反转，抓斗按原路落回。整机底座、履带、上车回转、臂架变幅、驾驶室和手动开爪机构保持原位。</p>
+<p>选择「换向与绞车」机位后开启机构模式，可以看到红色的两列 16 齿轮反向空转。拨杆下的接合套只扣住 D 档后排齿轮。选择「滑轮与抓斗」机位观察两条承重绳的长度变化。橙黄标记画在实际零件表面，用来追踪各级传动。</p>
+ <h2 id="s0">对照资料</h2>
+<ul>
+<li><a rel="noreferrer" target="_blank" href="https://www.lego.com/en-se/product/crawler-crane-42042">LEGO 42042 产品页</a>和<a rel="noreferrer" target="_blank" href="https://www.lego.com/en-us/service/building-instructions/42042">搭建说明入口</a>。核对了 2015 年 A 模型<a rel="noreferrer" target="_blank" href="https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6151636.pdf">原版搭建图 6151636</a>共 240 页中的传动、双卷筒与抓斗路线。第 107–114 页为两组蜗杆和卷筒，第 128–129 页为选挡杆，第 204–207 页为独立的变幅绳，第 208–210、223–224 页为起升绳与抓斗，第 234 页标出 A、B、C、D 四个操纵位置。原版 PDF 只用于查对。</li>
+<li><a rel="noreferrer" target="_blank" href="https://library.ldraw.org/omr/sets/52">Philippe Hurbain（Philo）的 OMR 模型</a>和<a rel="noreferrer" target="_blank" href="https://library.ldraw.org/media/omr_models/55/42042-1.mpd">源文件</a>。参见原始 <a href="https://library.ldraw.org/media/omr_models/55/42042-1.mpd" rel="noreferrer" target="_blank">42042-1.mpd</a>，源文件声明 <a rel="noreferrer" target="_blank" href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>。各零件按 LDraw 当前零件库的独立声明署名。模型源数据与官方图纸权利分别归各自权利方。</li>
+<li><a rel="noreferrer" target="_blank" href="https://brickset.com/inventories/42042-1/unique">Brickset 的 42042 专用件清单</a>列出直径 1.2 毫米的 100 厘米与 180 厘米两根绳。<a rel="noreferrer" target="_blank" href="https://philohome.com/motors/motorcomp.htm">Philo 的电机实测表</a>列出 9 V 下 PF Large 空载 390 rpm。本动画设置 360 rpm 的演示峰值，未估算带载转速。</li>
+</ul>
+ <h2 id="s1">装配和传动</h2>
+<p>机构求解器 递归展开主模型引用的 1,401 个刚性放置项，保留颜色并以原坐标为基准。LDraw 99499 拆成 PF L 88003 的 10089c01 定子与 10095 轴套，因此场景含 1,402 个 LDraw 网格实例。套装标称颗数和数字化实例的统计口径不同。已转正的 13971、18938、33299b 使用本地官方库版本。原四芯线的 3,400 个四边面合并成一件。省略源模型没有的贴纸。对象的 <code>OMR line</code> 属性可直接定位到源文件。</p>
+<h3>电池盒与尾板校正</h3>
+<p>对照官方搭建图第 165–166、172–173 和 176 页，右侧后角板与左侧应当镜像。原文件第 12546、12547、12553–12558 行的 8 件零件沿机身 Y 轴外移 1L，右尾灯第 12556 行另沿 X 轴后移 0.25L。电池盒与插头第 334、1080 行沿 X 轴前移 0.5L，使电池盒两侧支耳的间隙对准原来的销与轴套。线束最后约 6L 平滑过渡至新插头位置。原件、两根止轴与黄色半轴套的位置关系按第 176 页装配，原 MPD 文件未改写。检查修正后的电池盒与左右共八个销、轴套与底部弯梁，三角网格均无交叉。</p>
+<h3>动力路径</h3>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>部位</th>
+<th>源文件行</th>
+<th>输入正转时的动作</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>PF L 与 24 齿限扭轮</td>
+<td>1077、1043、1024–1027、817</td>
+<td>沿输出端的局部正轴旋转，世界轴为 −X</td>
+</tr>
+<tr>
+<td>24/12 齿中间轴、20/16 齿分配轴</td>
+<td>816、1014–1023</td>
+<td>按 +X 计，角速度依次为输入的 +1、−0.6 倍</td>
+</tr>
+<tr>
+<td>后排直驱和前排换向</td>
+<td>809、811、838、990–992 等</td>
+<td>后排 D 齿轮为 +0.6 倍，前排 D 齿轮为 −0.6 倍。未选的空套轮只自转</td>
+</tr>
+<tr>
+<td>D 档与右旋单头蜗杆</td>
+<td>806、789、231、12096–12099</td>
+<td>拨杆横移约 1L 并摆动，接合套后移 0.49L。20 齿带 12 齿，蜗杆沿 +X 为 −1 倍</td>
+</tr>
+<tr>
+<td>前卷筒与滑轮</td>
+<td>12091–12092、12107–12114、12735–12737、14475–14476</td>
+<td>8 齿蜗轮沿 +Y 为 −1/8 倍。绳子先过两只固定导轮，再绕过抓斗上的两只动轮后系在臂端</td>
+</tr>
+</tbody></table></div>
+<p>原档按中立位绘制。重建时调了选挡与齿相，抓斗横向移动 0.25L 对齐轮槽。行程按实际斜绳与包角求解。1L 为 8 毫米，轮槽中心线半径为 0.575L，前卷筒第二层中心线半径为 0.725L。绳子在 32524 臂架横梁的圆角处轻微改变方向。每帧联立切点、包角、螺旋排绳间距和总绳长，求出抓斗高度，再由相对绳速求各轮转角。前卷筒绕 2.5 圈，实际收绳 91.158 毫米。</p>
+<p>原文件内 LDCad 的两条绳路约为 1699 与 1321 毫米。本次按套装绳长重新计算绕层。模型在起点的中心线折线长度约为 1783 毫米和 978 毫米，余量留给系结。绳结和缠绕层为几何近似。三段直绳使用 Blender 原生 STRETCH_TO 约束，横截面保持不变。四段弧线与卷线的末端由卷筒角通过原生 AVERAGE 驱动器控制，烘焙版仍保留这四条从属驱动，无需执行脚本。</p>
+ <h2 id="s2">核验</h2>
+
+
+<p><a href="../research/crane/motion_check.json">验证结果</a>记录了 241 帧、暂停、反转与变速的独立检查。关闭自动脚本后重开文件，全部物体首尾变换一致。动态绳弧端点的最大离散误差约 0.0032 毫米。模型不含弹性、摩擦、打滑、起重量或抓斗摆动模拟。61 个抽样姿态中，18 对元件有 6 对在部分帧出现三角面接触或相交，分别为双面斜齿、斜置惰轮与蜗杆啮合。未修改源零件齿形，也未核验实体装配公差。</p>
+
+<footer class="spaced"><a href="heli.html">‹　07　42052 共轴直升机</a><a href="bucket.html">›　09　42055 斗轮挖掘机</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

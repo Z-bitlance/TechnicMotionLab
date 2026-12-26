@@ -1,0 +1,51 @@
+{
+  "analytic": {
+    "crank_samples": 3600,
+    "fore_aft_banks": 2,
+    "max_length_or_common_pin_error_mm": 7.105427357601002e-14,
+    "min_distance_to_circle_tangency_mm": 5.75912622044882,
+    "foot_fore_aft_range_in_frame_mm": 109.39039684797191,
+    "foot_vertical_range_in_frame_mm": 44.605033698905835,
+    "crank_rpm_left": [
+      30.0,
+      30.0
+    ],
+    "crank_rpm_right": [
+      -29.99012,
+      30.0
+    ],
+    "motor_crank_signed_ratio": -5.0
+  },
+  "blender": {
+    "frames": 241,
+    "ldraw_object_count": 306,
+    "actions": 39,
+    "coupled_hole_and_crank_probes_per_frame": 124,
+    "max_hole_centre_error_mm": 0.00021557125891865606,
+    "max_loop_matrix_coefficient_error": 1.33514404296875e-05,
+    "max_hub_angle_error_rad": 0.0,
+    "max_gear_phase_error_rad": 1.0650356939923e-05,
+    "max_pitch_distance_error_mm": 3.814697265625e-06,
+    "worst_ground_gap_or_penetration_mm": 2.288818359375e-05,
+    "grounded_pads_at_0_1mm": [
+      3,
+      4
+    ],
+    "minimum_grounded_pads_straight": 4,
+    "contact_threshold_mm": 0.1,
+    "near_ground_hull_min_crank_centre_margin_mm": 0.5251518487930298,
+    "smallest_margin_frame": 98,
+    "frames_with_three_contacts": 75,
+    "frames_with_four_contacts": 165,
+    "heave_mm": 4.8019256591796875,
+    "overlap_screen_object_count": 135,
+    "overlap_screen_bvh_tests": 3907,
+    "overlap_screen_distinct_pairs": 26,
+    "unexpected_overlap_screen_hits": 0,
+    "overlap_screen_chassis_span_mm": [
+      364.488,
+      376.0,
+      218.732
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>09 · 42055 斗轮挖掘机 · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#09">← 回到 42055 斗轮挖掘机</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　15</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html" aria-current="page">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　15</div>
+<h1>09 · 42055 斗轮挖掘机</h1>
+<ul class="notetoc"><li><a href="#s0">一台电机，两条工作支路</a></li><li><a href="#s1">资料与改动</a></li><li><a href="#s2">校验与局限</a></li></ul><p class="minor">本章记录 Blender 工程的建模与核验过程。网页可查看影片、图解和数据，场景操作需在桌面工坊进行。</p><p><a href="../research/bucket/structure.svg">结构卡</a> · <a href="../research/bucket/overview.webp">全机装配</a> · <a href="../research/bucket/input.webp">输入与限矩</a> · <a href="../research/bucket/wheel.webp">双圈斗轮</a> · <a href="../research/bucket/checks.json">运动核验</a> · <a href="../research/bucket/contact.json">齿面抽查</a> · <a href="https://library.ldraw.org/media/omr_models/330/42055-1.mpd" rel="noreferrer" target="_blank">原始 MPD</a></p>
+<p><img loading="lazy" src="../research/bucket/overview.webp" alt="按 Philippe Hurbain 的装配模型重建的 42055"></p>
+<p>模型固定在<a rel="noreferrer" target="_blank" href="https://assets.prod.dbix.i.lego.com/pdf/42055/6198466.pdf#page=543">说明书第 543 页</a>的 A 档。观察从臂尾电机到斗轮的动力路径时，先隐藏分组 01 至 05。打开“限矩与换档”机位，看两个黑色 8 齿轮并排驱动两个白色限矩齿轮。再切至“双圈斗轮”，沿橙色标记链板观察力如何传到前端的黄色内齿圈。</p>
+ <h2 id="s0">一台电机，两条工作支路</h2>
+<p><img loading="lazy" src="../research/bucket/input.webp" alt="电池盒、XL、电机轴、双限矩齿轮、拨叉和链板"></p>
+<ol>
+<li><strong>共同输入</strong>。一台 Power Functions XL 8882 带动两副并联的 8 齿至 24 齿限矩齿轮。再由 12 齿带动 20 齿，转速降至电机的 1/5。16 齿惰轮、工作档滑环和纵轴把运动送到两端。未结合的回转档空套轮可绕静止的轴旋转。</li>
+<li><strong>主带和斗轮</strong>。一对 12 齿锥齿轮驱动六齿链轮。66 节链板同时承担运料和远距离传力。前端六齿链轮驱动 16∶16 传动，再经同轴 20 齿带动 12 齿小齿轮。左右两道 140 齿内齿圈由六对小齿轮支承，总减速比为 5 × 140/20 = <strong>35∶1</strong>。每侧齿圈由四片 24121 拼成。八只 24120 铲斗随整套 80 件斗轮组件一起转动。</li>
+<li><strong>卸料带</strong>。纵轴另一端经臂铰点的 12∶20∶12 锥齿组、斜轴和等速接头下传，经过 16 齿惰轮组穿过上转台中心。12∶12 锥齿换向，接 12∶16 及两级 16∶16 齿轮，驱动 50 节卸料带。卸料链轮转速为电机的 3/20。</li>
+</ol>
+<p><img loading="lazy" src="../research/bucket/wheel.webp" alt="主带前端、复合轴、六组支承齿轮和内齿圈"></p>
+<h3>演示时间轴</h3>
+<p>第 1 到 121 帧为实际工作方向，动力 XL 共转六圈。首尾各半秒按余弦曲线变速。中段最高 102.86 rpm，使八齿小轮的过齿频率约 13.71 Hz，便于 30 fps 动画中辨认齿标。此速度用于慢速观察。<a rel="noreferrer" target="_blank" href="https://www.philohome.com/motors/motorcomp.htm">Philo 的电机测试</a>列出的 9 V 空载 XL 转速约 220 rpm。第 121 至 241 帧按原动作倒放以便无缝复位，原套装电池盒保持单向工作。第 241 帧和首帧相同，播放范围为 1 至 240。</p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>观测点</th>
+<th align="right">相对电机转速</th>
+<th align="right">演示匀速段 rpm</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>XL 输出</td>
+<td align="right">+1</td>
+<td align="right">+102.86</td>
+</tr>
+<tr>
+<td>双 24 齿限矩轴</td>
+<td align="right">−1/3</td>
+<td align="right">−34.29</td>
+</tr>
+<tr>
+<td>工作档</td>
+<td align="right">+1/5</td>
+<td align="right">+20.57</td>
+</tr>
+<tr>
+<td>主带链轮</td>
+<td align="right">−1/5</td>
+<td align="right">−20.57</td>
+</tr>
+<tr>
+<td>八斗轮</td>
+<td align="right">−1/35</td>
+<td align="right">−2.94</td>
+</tr>
+<tr>
+<td>卸料链轮</td>
+<td align="right">−3/20</td>
+<td align="right">−15.43</td>
+</tr>
+</tbody></table></div>
+<p>正负号按各节点局部轴的右手方向定义。前四秒内，斗轮累计转动约 61.71°，主带推进 7.2 个节距，卸料带推进 5.4 个节距。链板节距为 12 mm，端点在六边形链轮上运动，直线段随节距变化有轻微的速度波动。</p>
+<h3>连续驱动</h3>
+<p>实时接口的 <code>bind("09", objects)</code> 读取原始层级和自定义属性，返回 <code>apply(a, b=0)</code>。以第一帧为零，<code>a</code> 是 XL 的累计弧度，<code>b</code> 保留。每条带按自身节数周期循环，两个橙色标记随链板完整绕行。控制器可持续单向工作，负值也可用于手动回看。实时绑定依赖 机构求解器 的闭链算法及 Blender 内置 NumPy，使用已生成对象时无需重新读取零件库或 MPD。</p>
+ <h2 id="s1">资料与改动</h2>
+<ul>
+<li>原装配来自 Philippe Hurbain（Philo）的 <a rel="noreferrer" target="_blank" href="https://library.ldraw.org/omr/sets/302">LDraw OMR 42055-1</a>。<a rel="noreferrer" target="_blank" href="https://library.ldraw.org/media/omr_models/330/42055-1.mpd">下载原始 MPD</a> 的文件头声明 CCAL 2.0，依据 <a rel="noreferrer" target="_blank" href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> 署名并说明以下修改。场景内各物件的 <code>MPD row</code> 属性可回查原始文件行号。LDraw 零件作者另见<a href="../library/LDraw-Credits.txt">零件署名</a>。</li>
+<li>对照 <a rel="noreferrer" target="_blank" href="https://www.lego.com/en-us/product/bucket-wheel-excavator-42055">LEGO 产品页</a>、<a rel="noreferrer" target="_blank" href="https://www.lego.com/en-us/service/building-instructions/42055">官方搭建图</a>和 <a rel="noreferrer" target="_blank" href="https://www.eurobricks.com/forum/forums/topic/139364-review-42055-bucket-wheel-excavator/">Blakbird 的传动拆解</a>。官方 PDF 的<a rel="noreferrer" target="_blank" href="https://assets.prod.dbix.i.lego.com/pdf/42055/6198466.pdf#page=243">第 243 页</a>可核对 50 节卸料带，<a rel="noreferrer" target="_blank" href="https://assets.prod.dbix.i.lego.com/pdf/42055/6198466.pdf#page=371">第 371 页</a>可核对 66 节主带、11 个横隔板与 22 个固定销，<a rel="noreferrer" target="_blank" href="https://assets.prod.dbix.i.lego.com/pdf/42055/6198466.pdf#page=418">第 418 页</a>和<a rel="noreferrer" target="_blank" href="https://assets.prod.dbix.i.lego.com/pdf/42055/6198466.pdf#page=428">第 428 页</a>可核对 XL 电机和双限矩机构。</li>
+<li>原 MPD 展开得到 3,928 个 DAT 引用。省去 306 个矿车引用与 112 个散料引用，保留主机 3,510 个。将 58121 电机拆为 59154c01 机身和 47157 输出轴套，得到 3,511 个 LDraw 网格对象。另将原装四芯线的 78 段几何合并为一个网格。引用数量包括组合件，与包装的零件统计口径不同。保留原模型的无贴纸外观。</li>
+<li>统一使用项目的 LDraw 零件库。把 MPD 的舍入矩阵投影为正交姿态，按 8 mm 孔距定标。重排两条固定的 44 节行走履带以闭合接缝。横隔板及其两枚固定销各自绑定到同一块链板。两条工作带按 30 与 22 个直线段节距、两端各三个节距组成闭链。</li>
+<li>将工作滑环沿轴移动 0.5 个孔距，同步转动拨叉约 14.48°。主链轮沿轴移动 0.8 mm，卸料换向齿沿轴移动 0.4 mm。齿轮分相按齿数和轴心方向调整，并在 51 个齿轮或链轮表面标出单齿。两条带各设两块橙色标记板。托轮按等效半径 10 mm 估计转速。</li>
+<li>回转、行驶及手动臂架升降保持静止。当前演示采用无打滑的几何传动，不解算限矩离合器过载、砂石堆积、柔性链条振动、轴孔间隙或材料弹性。</li>
+</ul>
+ <h2 id="s2">校验与局限</h2>
+<p>背景验证程序对第 1 至 241 帧全部回读。全机 132 种 LDraw 代号均能在离线库解析。48 个旋转节点与 116 个链板节点共 164 组动作。每帧检查链板首尾销点、四只链轮的入齿位置、六组斗轮支承半径、转速表、循环和实时克隆。链板销点的最大数值残差为 0.000069 mm，链轮入齿位置最大残差为 0.000070 mm。457 个相关克隆的变换矩阵与动画最大分量差小于 0.000002。连续驱动到正负千圈附近时，链板位置仍与解析轨迹一致，差值小于 0.000015 mm。数值误差只衡量数字运动学的一致性。</p>
+<p>单独的齿面检查按每齿 12 个相位抽查 34 处啮合，记录 <a href="../research/bucket/contact.json">BVH 三角面相交的采样位置数</a>。原始 LDraw 多边形齿面有 20 处在至少一个采样位置相接或相交，包含锥齿轮与内齿圈。仅在独立诊断副本中把其中一个齿轮的径向轮廓内缩 0.10、0.25、0.50 mm 后，仍检出接触的啮合位置依次为 5、2、0 处。场景保留原始齿形。此项检查无法给出实际穿透深度、装配间隙或耐久性结论。</p>
+
+
+
+<footer class="spaced"><a href="crane.html">‹　08　42042 履带起重机</a><a href="dozer.html">›　11　8275 遥控推土机</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

@@ -1,0 +1,6 @@
+*.mp4 binary
+*.jpg binary
+*.webp binary
+assets/catalog.js linguist-generated=true
+*.csv linguist-generated=true
+*.json linguist-generated=true

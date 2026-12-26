@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>可拆装控制模块 · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#lab">← 返回工坊</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　04</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html" aria-current="page">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　04</div>
+<h1>可拆装控制模块</h1>
+<ul class="notetoc"><li><a href="#s0">取用一个模块</a></li><li><a href="#s1">看懂接线</a></li><li><a href="#s2">九种安装位置</a></li><li><a href="#s3">资料、假设与边界</a></li><li><a href="#s4">模块装配核验</a></li></ul><p class="minor">本章记录 Blender 工程的建模与核验过程。网页可查看影片、图解和数据，场景操作需在桌面工坊进行。</p><p><a href="../research/pods/Modules.webp">控制模块总览</a> · <a href="../research/pods/RF.webp">四通道电池盒</a> · <a href="../research/pods/ESP.webp">双路调速器</a> · <a href="../research/pods/ESP-open.webp">翻盖细节</a> · <a href="../research/pods/TX.webp">四拨杆手柄</a> · <a href="../research/pods/checks.json">装配检查</a></p>
+<p><img loading="lazy" src="../research/pods/Modules.webp" alt="手柄、四通道电池盒和可开罩双路调速器"></p>
+ <h2 id="s0">取用一个模块</h2>
+<p>三个模块均可在 Blender 桌面工程独立装配。下表列出了外壳尺寸、安装姿态和活动部件。</p><div class="tableScroll"><table>
+<thead>
+<tr>
+<th>场景</th>
+<th>资产集合</th>
+<th>本体名义尺寸，毫米</th>
+<th>可操作部件</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>01</td>
+<td>RF · 2.4 GHz 四通道电池盒</td>
+<td>64 × 32 × 30.4</td>
+<td>选“上盖”，沿局部 +Z 提起，四个 PF 输出座随盖移动</td>
+</tr>
+<tr>
+<td>02</td>
+<td>ESP · ESP32-C3 双路调速器</td>
+<td>64 × 32 × 31.2</td>
+<td>选“护罩铰轴”，把局部 X 旋转从 0° 调至 −100°</td>
+</tr>
+<tr>
+<td>03</td>
+<td>TX · 四通道双向手柄</td>
+<td>128 × 64 × 40</td>
+<td>选 A/B/C/D“双向拨杆”，分别绕局部 X 旋转 ±24°。正角朝加号侧，即局部 −Y</td>
+</tr>
+</tbody></table></div>
+<p>RF 和 ESP 的根物体位于底板中央，扣合面为 Z = 0。仿真中 1 个 Blender 单位对应 8 mm。</p><p>独立库包含外壳、端口、板件、内部电池和手柄。机型专用安装架与可换线束在主工程内生成。独立 ESP 默认有两个双线端子。安装到 01 和 06 时，为 PF 伺服电机换上紫色四线转接头。模型未内置固件，无网络控制和真实设备连接。</p>
+ <h2 id="s1">看懂接线</h2>
+<ul>
+<li><strong>RF</strong> 从端口正面看，A 橙色在左下，B 青色在左上，C 黄色在右上，D 紫色在右下。端口按实物 PF 2 × 2 触点座建模。插头朝外出线，避免同侧线束重叠。手柄四杆从左至右为 A、B、C、D。</li>
+<li><strong>ESP</strong> 黑色主控板和红色驱动板分别露在两个观察窗内，右侧为双路输出端，两个端子之间为带电感的逻辑电源转换电路。下层为独立 2S 电池仓。双线普通电机在蓝色螺钉座上接出，四线伺服接口上有数字 4 的防误插锁扣。</li>
+<li><strong>换通道</strong> 以 01 为例，RF 默认 A 后驱、B 转向，若改配 DC，后驱插头移动至 D，转向插头移至 C。ESP 的 BA 会交换蓝色输出座和四线转接头，标记 A/B 固定在原位置。同一台机器的两个电机占用不同端口。改变电机正反向只改变逻辑极性，插头位置保持不变。</li>
+<li><strong>读电机线</strong> <a rel="noreferrer" target="_blank" href="https://www.philohome.com/pf/pf.htm">Philippe Hurbain 的 PF 电气说明</a>区分普通直流电机和 PF 伺服电机。M、L 和 XL 使用 C1/C2 两根有效线。原版 PF 线缆是四芯，换装后的简化线束仅画出有效导线。88004 还需要供电和回流线，四线均保留。紫色适配器是模拟用的专用组件。线色用于区分导体，不代表实物线序。</li>
+</ul>
+ <h2 id="s2">九种安装位置</h2>
+<p>下表的坐标原点和方向均跟随电机外壳的支承物体。数值是模块底部扣合面中心的局部坐标，单位 L，每格 8 mm。侧装、斜装的方向沿用原电池盒。最后一列依次为 RF 整套增加质量、ESP 整套增加质量、相应拆下部件质量，单位为克。两种方案各自包含本体、转接架和所需线束，只启用其中一种。机身质量变化等于相应新增质量减去拆下质量。</p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>机组</th>
+<th>默认 A / B</th>
+<th>安装方式</th>
+<th>局部 X、Y、Z</th>
+<th>RF / ESP / 拆下</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>01 遥控车底盘</td>
+<td>后驱 M / 转向 Servo</td>
+<td>中梁上方四销支架，拆下侧置电池盒、红外接收器与原支座</td>
+<td>−2，0，7.846</td>
+<td>70 / 74 / 219</td>
+</tr>
+<tr>
+<td>02 双足</td>
+<td>行走 M / 尾拨 M</td>
+<td>沿用随动滑橇上的 BuWizz 2.0 扣合面</td>
+<td>6，0，0.5</td>
+<td>59 / 63 / 70</td>
+</tr>
+<tr>
+<td>03 八足蜘蛛</td>
+<td>左 M / 右 M</td>
+<td>中央下置，复用 8881 四耳座孔位，移除原红外接收器</td>
+<td>0，0，−9.57</td>
+<td>67 / 71 / 212</td>
+</tr>
+<tr>
+<td>04 履带车</td>
+<td>左履带 M / 右履带 M</td>
+<td>保留电池舱侧向孔位，移除红外接收器和旧手持遥控器</td>
+<td>−1，2.57，4.982</td>
+<td>69 / 73 / 212</td>
+</tr>
+<tr>
+<td>05 四足</td>
+<td>XL</td>
+<td>上部四柱支架，立柱从两侧纵梁向内扣接，避开摇杆</td>
+<td>1.5，0，10.24</td>
+<td>72 / 76 / 0</td>
+</tr>
+<tr>
+<td>06 直线连杆仪</td>
+<td>Servo</td>
+<td>底座双梁内侧四销托盘，收起原外接线束</td>
+<td>0，3.5，1.53</td>
+<td>65 / 69 / 0</td>
+</tr>
+<tr>
+<td>07 共轴直升机</td>
+<td>M</td>
+<td>机首原 8881 横置舱，端口朝局部 −Y</td>
+<td>15，2.57，19.5</td>
+<td>66 / 70 / 192</td>
+</tr>
+<tr>
+<td>08 履带起重机</td>
+<td>L</td>
+<td>随上车回转的电池舱，按修正后的四耳座定位</td>
+<td>−23，0，10.93</td>
+<td>67 / 71 / 192</td>
+</tr>
+<tr>
+<td>09 斗轮挖掘机</td>
+<td>XL</td>
+<td>后甲板原电池座，沿用倾角</td>
+<td>−45.001，0，35.54</td>
+<td>67 / 71 / 192</td>
+</tr>
+</tbody></table></div>
+<p>03、04、07、08、09 的定制托架使用与 8881 相同的四个 <code>s/919s01</code> 耳座，保留原车销轴。01、05、06 使用四枚 2780 摩擦销和孔径 4.94 mm 的适配耳板。01 孔位取 X 为 −4、0，Y 为 2、−3，Z 为 3.096。05 取 X 为 3、4，Y 为 ±3，Z 为 4。06 取 X 为 ±5，Y 为 3、4，Z 为 0.5。02 直接使用 8 × 4 网格。各机组的支承物体名称、被替换零件名称和各路线中心线长度均记录在 <a href="../research/pods/checks.json">checks.json</a>。</p>
+ <h2 id="s3">资料、假设与边界</h2>
+<p><strong>四通道原型。</strong> <a rel="noreferrer" target="_blank" href="https://www.blockshop.cz/files/prod_files/1760085780_modul-4_0-manual_cz_1--1-.pdf#page=1">Mould King 4.0 使用说明书，第 1 页</a>用于核对 A–D 端口次序和双向指令。手柄改为四个并排拨杆，便于同时辨认四路正反向。外壳配色、底座、拨杆布局和转接架由本项目设计。<a rel="noreferrer" target="_blank" href="https://reluctantcitydwellers2.wordpress.com/2025/01/30/mould-king-4-0-v2-battery-box-teardown-lego-alternative/">4.0 V2 拆解记录</a>给出 8 × 4、三砖高的外形和约 47 × 25 × 15 mm 的两节 802540 软包。模型按每节标称 3.7 V、串联 7.4 V 表示。该作者报告的样品输出为 5 V，电池组电压和电机端电压须分开理解。模拟器的电源模型可选 5 V 上限。实际版本的驱动压降、稳压行为与伺服兼容性可能不同。</p>
+<p><strong>控制板。</strong> <a rel="noreferrer" target="_blank" href="https://www.espboards.dev/esp32/esp32-c3-super-mini/">ESPboards 外形数据</a>与 <a rel="noreferrer" target="_blank" href="https://protosupplies.com/product/esp32c3-supermini/">ProtoSupplies 双排针尺寸</a>分别支持 SuperMini 的 22.52 × 18 mm 板面、2 × 8 针脚、2.54 mm 针距和 15.24 mm 排距。红色双路驱动板按 <a rel="noreferrer" target="_blank" href="https://www.sparkfun.com/sparkfun-motor-driver-dual-tb6612fng-1a.html">SparkFun ROB-14451</a> 的 0.8 英寸方板换算为 20.32 × 20.32 mm。板厚按 1 mm 估计。USB-C、按键、天线、芯片和周边元件为便于观察调整了布局。板件属性沿用现有 ESP32-C3 小车工程的仿真通道标识，A 的方向、PWM 对应 GPIO 1、10、6，B 对应 4、5、7。母板和电源分配只展示功能分区，没有做 PCB 布线、保护电路或散热核验，不能据此直接制作硬件。</p>
+<p><strong>质量。</strong> RF 本体按 56 g 估算，含电池 28 g、外壳与底板 20 g、板件及端口 8 g。ESP 本体按 60 g 估算，板件及端口计 12 g。不同安装架与线束另计 3–16 g。旧件按 <a rel="noreferrer" target="_blank" href="https://buwizz.com/shop/1-buwizz-2/?clang=en">BuWizz 2.0 厂商数据</a> 70 g、<a rel="noreferrer" target="_blank" href="https://www.brickshop.eu/lego/lego-power-functions/lego-power-functions-battery-box/Page-3-50.html?tab=review">8881 空盒</a>约 59.4 g 加六节各 22.1 g 的 AA 共 192 g、<a rel="noreferrer" target="_blank" href="https://bricker.info/parts/58123c01/">8884 接收器</a>约 20 g 计算。01 的旧支座另计 7 g，04 的手持发射器不计入车重。<a rel="noreferrer" target="_blank" href="https://sariel.pl/2009/06/8878-rechargeable-battery-box-8887-transformer/">Sariel 对不同电池的比较</a>也说明所用电芯足以显著改变整盒质量。这些整机增减量只用于估算负载，尚未实物称量。</p>
+<p><strong>数字零件。</strong> 3020 底板、2780 插销、<code>s/919s01</code> 耳座、<code>s/58124s01</code> 输出座和 <code>58124c01</code> 插头取自 <a rel="noreferrer" target="_blank" href="https://library.ldraw.org/">LDraw</a>。参见<a href="../library/LDraw-Credits.txt">主工程零件署名与许可</a>。独立资产库引用的零件子集及变更也列在 Blender 内的 <code>LDraw Credits.txt</code>。</p>
+ <h2 id="s4">模块装配核验</h2>
+<p>装配验证脚本在禁用自动脚本的 Blender 5.3.1 中逐帧检查 1–241 帧。双电机的四台机组每台有 12 个 RF 排列和 2 个 ESP 排列，单电机的五台机组每台各有 4、2 个选择，共 86 种。核对了换线后插头定位、四线伺服专座、非法重复端口拒绝、切回原线和两个集合相互隔离。</p>
+<p>将重复的静态姿态合并后，针对模块与原机组共做 15,484,120 对包围盒初筛，进入精查的候选共 103,651 对。排除电机出线口、插销与孔、卡扣和原支座等预期配合后，没有检出额外机架交叉或新线束与相邻件交叉。按定义轴线或原耳座中心核对，最大计算偏差小于 0.000031 mm。02 单独核对底板网格。这里的精度描述数字坐标一致性。初筛阈值为 0.024 mm，未覆盖帧间连续碰撞、任意独立步态、开盖间隙、单个线束内部、PCB 内部自交、导线弯曲寿命、制造公差与实物承载。</p>
+
+
+
+
+
+<footer class="spaced"><a href="benchfit.html">‹　逐轴校正与跑偏试验</a><a href="pods-dozer.html">›　四通道推土机装配</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

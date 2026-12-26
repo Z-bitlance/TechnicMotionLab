@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12 · Insect Walker v2 六足步行机 · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#12">← 回到 Insect 六足步行机</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　17</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html" aria-current="page">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　17</div>
+<h1>12 · Insect Walker v2 六足步行机</h1>
+<ul class="notetoc"><li><a href="#s0">原始资料与适用范围</a></li><li><a href="#s1">装配与校相</a></li><li><a href="#s2">从电机到六只足</a></li><li><a href="#s3">接地与控制</a></li><li><a href="#s4">校验与误差边界</a></li></ul><p class="minor">本章记录 Blender 工程的建模与核验过程。网页可查看影片、图解和数据，场景操作需在桌面工坊进行。</p><p>Frank van der Most 的 <a rel="noreferrer" target="_blank" href="https://frankvandermost.com/mocs/insect-walker-v2/">Insect Walker v2</a> 用 <strong>一台 PF L 88003</strong> 同时驱动六足。中间一对足与前后两对足反向摆动。看第 1、34、61、88 帧，可以依次看到左前组支撑、六足交接、右前组支撑和第二次交接。第 121 帧开始倒走。原机只有一个行走输入，没有独立转向电机。</p>
+<p><a href="../research/insect/structure.html">可拖动的结构图</a> · <a href="../research/insect/structure.svg">静态结构图</a> · <a href="https://bricksafe.com/files/Frank_van_der_Most/insect-walker-v2/Lego%20Insect%20walker%20v2.ldr" rel="noreferrer" target="_blank">原始 LDraw</a> · <a href="../research/insect/validation.json">本次校验结果</a></p>
+<p><img loading="lazy" src="../research/insect/structure.svg" alt="六足的传动、支撑三角和前足升降曲线"></p>
+ <h2 id="s0">原始资料与适用范围</h2>
+<ul>
+<li>作者的 <a rel="noreferrer" target="_blank" href="https://frankvandermost.com/mocs/insect-walker-v2/">V2 说明及实拍</a> 介绍了简化滑足和传动校相，页面链接至 <a rel="noreferrer" target="_blank" href="https://bricksafe.com/files/Frank_van_der_Most/insect-walker-v2/Lego%20Insect%20walker%20v2.ldr">BrickSafe 上的原始文件</a>。<a rel="noreferrer" target="_blank" href="https://rebrickable.com/mocs/MOC-18949/Frank_van_der_Most/insect-walker-v2/">Rebrickable 作品编号为 MOC-18949</a>。</li>
+<li>作者的 <a rel="noreferrer" target="_blank" href="https://frankvandermost.com/mocs/insect-walker/">第一代说明</a> 用于核对摆臂、支撑次序和步态原理。这里装配的是第二代的滑轴足。没有混用第一代较重的足部结构。</li>
+<li>原网页和 LDraw 文件未见适用于该设计的明确开源许可证。这里按<strong>公开搭建资料</strong>署名，原设计和零件库各自保留权利。对外再分发原作或衍生模型前应核实授权。建模时核对的文件 SHA-256 为 <code>0c68e8c4eeeaa620653f7c77714783fe59a1cbbdd6c4e0a004d2a47c43e38d31</code>。</li>
+<li>作者报告 V2 自重约 650 g，最大附加载荷约 525 g。两项相加约 1.175 kg。V1 数据为自重约 925 g、加 275 g 时接近停转。作者没有给出 V2 在 525 g 下的速度、电压、载荷位置或堵转电流。文中的 V2 载荷仅用作量级对照。</li>
+</ul>
+ <h2 id="s1">装配与校相</h2>
+<p>建模代码 递归展开原文件的 643 个零件引用。每个实例保留 <code>Insect line</code> 原行号、<code>Insect path</code> 父装配路径和 <code>Insect sub</code> 子模型名。第 113、501 行是教学箭头的三角面，未制成实体。</p>
+<p>第 585 行的 99499 拆为 10089c01 定子和 10095 十字孔输出。原装 58119 电池盒对应 PF AA 8881。补配一个 58124c01 插头和四条沿机身绕开开关的导线，共 645 个网格和 4 条线芯。线材路径是复原方案，未经实物长度校核。电池、插头和四线均标记为第 632 行，模拟更换控制模块时保留原来的六枚固定销和两根托梁。</p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>原图行号</th>
+<th>在工坊中的处理</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>51、54、57</td>
+<td>每站两根立轴的十字键保持同相。16T 链轮不改变转向和平均传动比。</td>
+</tr>
+<tr>
+<td>73</td>
+<td>12T 双斜齿轮用作导向。链条从齿顶滑过。它和另一侧光轮的可视转速按滚动半径估算，允许滑动。</td>
+</tr>
+<tr>
+<td>112</td>
+<td>作者故意倒装了第 111 行的中蜗杆。按其提示绕长轴翻转 180°，统一三根蜗杆的螺纹相位。</td>
+</tr>
+<tr>
+<td>147、253</td>
+<td>保留黄色侧标与电机锁轴，平地演示中黄色侧为左侧。</td>
+</tr>
+<tr>
+<td>366</td>
+<td>原图链节位置是示意。每条保留 26 枚 3711，按导轮、3L 横梁及蜗杆外缘重新求路径。每条第 1、14 枚改成蓝色，便于追踪行程。</td>
+</tr>
+<tr>
+<td>502</td>
+<td>保留原图横轴及两端曲柄的键位关系。按齿面校验，前后横轴取 +9°，中横轴取 −9°，避免两枚 20T 齿顶相对。具体半齿选择是本复原的装配解。</td>
+</tr>
+</tbody></table></div>
+<p>另将 12 根斜撑的原图整数角 37° 修正到 3∶4∶5 孔位角 36.8699°。输入轴保留原有孔位，按两级齿隙重定零位。纵轴初相为 −45°。所有校正都保存在 Blender 变换中，未覆写归档文件。</p>
+ <h2 id="s2">从电机到六只足</h2>
+<p>坐标为 +X 向前、+Y 向左、+Z 向上，1 L 为一个孔距 8 mm。原稿的 LDraw 坐标映射成 <code>((z+50)/20, −(x+50)/20, −y/20)</code>。三个回转中心分别位于 x = +13、0、−13 L，两两间隔 104 mm。左右足轴中心各距中线 9 L。原图静态零件外廓约 368 × 152 × 188 mm。模型发生侧滚时最外侧足缘会稍微向外伸。</p>
+<p>取 PF L 输出累计角为 a，前进为正，曲柄角为 θ。下表为工坊正向匀速段。绕 X 轴的符号按右手系计算，电机轴朝 −X。</p>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>零件与连接</th>
+<th>累计角变化</th>
+<th>转速</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>L 电机输出轴套及 20T 输入轴</td>
+<td>电机本地 +a，机身 X 轴 −a</td>
+<td>电机 +192 rpm</td>
+</tr>
+<tr>
+<td>16T 与 20T 同轴</td>
+<td>+5a/4</td>
+<td>+240 rpm</td>
+</tr>
+<tr>
+<td>12T 纵轴与三只 4716</td>
+<td>−25a/12</td>
+<td>−400 rpm</td>
+</tr>
+<tr>
+<td>单头蜗杆各自驱动一只 24T</td>
+<td>θ = 25a/288</td>
+<td>+16.67 rpm</td>
+</tr>
+<tr>
+<td>三套 16T 至 16T 开式链</td>
+<td>θ</td>
+<td>+16.67 rpm，每圈走 8 节</td>
+</tr>
+<tr>
+<td>20T 立轴与 20T 横轴</td>
+<td>横轴相对摆动横梁转过 θ − ψ</td>
+<td>随摆角变化，前横轴峰值约 23.32 rpm</td>
+</tr>
+</tbody></table></div>
+<p>三组蜗杆共享纵轴。横梁绕回转中心自由摆动，立轴绕机身旋转，所以锥齿轮传递的相对角要扣掉横梁摆角 ψ。若直接让横轴跟随 θ，抬足时序会偏移。</p>
+<p>设前后两站 h = +1，中站 h = −1。以各站回转中心为原点，偏心销的水平坐标为 <code>Q = (7 + 2h cos θ, 2h sin θ)</code>。横梁朝向 <code>ψ = atan2(Qy, Qx)</code>，双滑杆沿梁移动到 <code>|Q|</code>，范围 5–9 L。偏心销、滑杆和横梁形成几何闭环。摆角最大绝对值 16.60°。</p>
+<p>横轴曲柄相位为 <code>φ = θ − ψ + hπ/20</code>。左、右分别取 s = +1、−1。曲柄半径 1 L，销在随动侧视平面的位置为 <code>(−sh sin φ, −6 − sh cos φ)</code>。导向孔保持在 <code>(0, −12)</code>。8 L 带止挡轴通过该导孔，足杆始终沿销到导孔的直线移动，销至止挡端面为 8.5 L。前后站与中站选择相反的合法半齿相位，使两次六足交接均能闭合。</p>
+ <h2 id="s3">接地与控制</h2>
+<p>实时计算 使用标准库。接口的电机输入以弧度计，输出长度使用米。第二个输入 b 被忽略。</p>
+<ul>
+<li><code>pose('12', a, b)</code> 从 55013 止挡头真实 16 边形端面求各足最低点，联立支撑面的高度与侧滚。每足返回最低顶点及三个等间隔顶点，共 24 个地形采样点。前缀为左前、右前、左中、右中、左后、右后。</li>
+<li><code>increment('12', a0, b0, a1, b1)</code> 分段处理支撑切换。按横向及纵向力矩平衡分配支撑权重，以平面最小二乘配准求进给、侧移、偏航。在横梁不同步摆动时允许小量滑移。输出平移以该步中间航向为基准。</li>
+<li><code>bind('12', objects)</code> 返回实时应用函数。它更新机身高度、侧滚及全套运动件。行进、地形俯仰和世界偏航由外层动力学负责。工坊烘焙时，机身按同一接触解先前进再倒回。两种方式共用 116 个运动节点。</li>
+<li><code>Insect rig</code> 可索引轴和连杆。电机输出节点同时带 <code>Insect signed input = 1</code>。主要键为 <code>motor</code>、<code>input</code>、<code>compound</code>、<code>long</code>。各站按“前、中、后”组合 <code>crank前</code>、<code>driven前</code>、<code>leg前</code>、<code>cross前</code> 等。轴角使用局部欧拉角。原装电机及电池可通过上述行号核对。</li>
+</ul>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>平地计算量</th>
+<th>数值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>每个完整步态周期</td>
+<td>电机 11.52 圈，曲柄 1 圈，两次换脚</td>
+</tr>
+<tr>
+<td>前向净位移、侧移、偏航</td>
+<td>+66.278 mm、−0.032 mm、+0.903°</td>
+</tr>
+<tr>
+<td>平均前向等效力臂</td>
+<td>0.00091567 m/rad</td>
+</tr>
+<tr>
+<td>机架基准高度、侧滚</td>
+<td>115.585–123.972 mm，−0.146° 至 +2.744°</td>
+</tr>
+<tr>
+<td>最大抬足净高</td>
+<td>15.857 mm</td>
+</tr>
+<tr>
+<td>两组支撑</td>
+<td>左前、右中、左后 ↔ 右前、左中、右后</td>
+</tr>
+<tr>
+<td>交接相位</td>
+<td>θ = 90°、270°</td>
+</tr>
+</tbody></table></div>
+<p>实际航迹还受重心、摩擦、间隙和地形影响。将全部质量简化到机架基准点，按 <code>m g × max|dz/da|</code> 估算，650 g 与 1 175 g 的理想峰值重力矩约为 4.04、7.31 mN·m。未包含齿面及导杆摩擦、滑移、偏载或起步惯性，不能据此拟合最大负载或堵转点。192 rpm 是工坊演示的匀速段参数。</p>
+ <h2 id="s4">校验与误差边界</h2>
+
+
+<p>本次在 Blender 5.3.1 回读独立文件并逐帧校验。详见 <a href="../research/insect/validation.json">validation.json</a>。</p>
+<ul>
+<li>7 200 个角样本中，7 198 点三足着地，2 点六足同时着地。整周期中间航向的前向增量为正，正反向位移可逆。</li>
+<li>F1–241 六只实体足底与计算接触点的最大位置差约 0.000031 mm。末首世界矩阵最大元素差小于 4.8 × 10⁻⁷，烘焙与实时局部变换抽样差小于 3.5 × 10⁻⁶。</li>
+<li>对同构链路抽取 256 个链相位，将 6 656 次链节姿态与两端链轮、两个导轮、3 L 横梁和大蜗杆逐一作网格面相交测试，共 39 936 对，未出现交面。该项只覆盖这些配对。</li>
+<li>链节保留 3711 原网格和尺寸。为遵循作者的 26 节数量并绕过各支承，采用连续切线与避让圆弧，销心距相对 6.4 mm 标称节距存在 0.016–0.216 mm 的几何余差。该值是模型近似，不能当成实物容差。链销不作弹性接触、跳齿或断链求解。</li>
+<li>其他接触副按装配轴、齿比和刚性约束驱动。轴销压配、库件齿面离散误差与轴向端面贴合可能产生网格交面。未做整机无干涉认证、样机承重测试或真实硬件遥控测试。</li>
+</ul>
+
+<footer class="spaced"><a href="dozer.html">‹　11　8275 遥控推土机</a><a href="biped-drive.html">›　双足与四足的实时步态</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

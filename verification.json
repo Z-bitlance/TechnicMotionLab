@@ -1,0 +1,338 @@
+{
+  "Blender": "5.3.1",
+  "scenes": 14,
+  "frames_per_test": 241,
+  "frame_rate": 30,
+  "workspace": "TECHNIC  ·  运动工坊",
+  "unit_mm": 8,
+  "external_dependencies": 0,
+  "models": {
+    "01": {
+      "name": "01  ·  遥控车底盘",
+      "animated_nodes": 11,
+      "drivers": 13,
+      "motors": [
+        "8883",
+        "88004"
+      ],
+      "peak_hub_rpm": [
+        82.458,
+        17.484
+      ],
+      "max_matrix_error_vs_actions": 0.0,
+      "action_seam_matrix_error": 0.0,
+      "clock_matrix_error": 0.0,
+      "mesh_ground_extrema_mm": [
+        0.001560211181640625,
+        0.0752105712890625
+      ],
+      "mesh_ground_min_frame": 1,
+      "max_errors": {
+        "drive20_28_rad": 9.5367431640625e-07,
+        "diff_mean_rad": 4.76837158203125e-07
+      }
+    },
+    "02": {
+      "name": "02  ·  双足行走器",
+      "animated_nodes": 9,
+      "drivers": 15,
+      "motors": [
+        "8883",
+        "8883"
+      ],
+      "peak_hub_rpm": [
+        380.003,
+        264.706
+      ],
+      "max_matrix_error_vs_actions": 0.0,
+      "action_seam_matrix_error": 0.0,
+      "clock_matrix_error": 0.0,
+      "mesh_ground_extrema_mm": [
+        -1.1444091796875e-05,
+        2.86102294921875e-06
+      ],
+      "mesh_ground_min_frame": 48,
+      "max_errors": {
+        "worm_output_rad": 3.338853851175827e-07,
+        "front_back_rad": 0.0,
+        "tail_output_rad": 5.475901163620733e-07
+      }
+    },
+    "03": {
+      "name": "03  ·  Klann 八足蜘蛛",
+      "animated_nodes": 39,
+      "drivers": 74,
+      "motors": [
+        "8883",
+        "8883"
+      ],
+      "peak_hub_rpm": [
+        150.002,
+        150.002
+      ],
+      "max_matrix_error_vs_actions": 4.76837158203125e-06,
+      "action_seam_matrix_error": 4.76837158203125e-06,
+      "clock_matrix_error": 0.0,
+      "mesh_ground_extrema_mm": [
+        -1.8596649169921875e-05,
+        1.049041748046875e-05
+      ],
+      "mesh_ground_min_frame": 117,
+      "max_errors": {
+        "左_8_40_rad": 2.130071386829968e-06,
+        "右_8_40_rad": 7.949273452823036e-07
+      }
+    },
+    "04": {
+      "name": "04  ·  42065 履带赛车",
+      "animated_nodes": 91,
+      "drivers": 462,
+      "motors": [
+        "8883",
+        "8883"
+      ],
+      "peak_hub_rpm": [
+        61.233,
+        61.233
+      ],
+      "max_matrix_error_vs_actions": 0.0,
+      "action_seam_matrix_error": 0.0,
+      "clock_matrix_error": 0.0,
+      "mesh_ground_extrema_mm": [
+        -1.9073486328125e-06,
+        -1.6689300537109375e-06
+      ],
+      "mesh_ground_min_frame": 88,
+      "max_errors": {
+        "左_motor_sprocket_rad": 0.0,
+        "右_motor_sprocket_rad": 0.0,
+        "track_pitch_mm": 7.62939453125e-06,
+        "track_pin_gap_mm": 9.085750207304955e-06
+      },
+      "remote_AB_sign_31_91_151_211": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1
+        ]
+      ]
+    },
+    "05": {
+      "name": "05  ·  Walker1 四足",
+      "animated_nodes": 48,
+      "drivers": 117,
+      "motors": [
+        "8882"
+      ],
+      "peak_hub_rpm": [
+        205.883
+      ],
+      "max_matrix_error_vs_actions": 4.76837158203125e-07,
+      "action_seam_matrix_error": 4.76837158203125e-07,
+      "clock_matrix_error": 0.0,
+      "mesh_ground_extrema_mm": [
+        -5.7220458984375e-06,
+        4.76837158203125e-06
+      ],
+      "mesh_ground_min_frame": 7,
+      "max_errors": {
+        "crank_6_35_rad": 8.037260315063577e-07,
+        "crank_sync_rad": 0.0,
+        "crank_radius_mm": 1.846657161408416e-06,
+        "input_rad": 6.439293542825908e-15
+      }
+    },
+    "06": {
+      "name": "06  ·  直线连杆仪",
+      "animated_nodes": 10,
+      "drivers": 27,
+      "motors": [
+        "88004"
+      ],
+      "peak_hub_rpm": [
+        14.309
+      ],
+      "max_matrix_error_vs_actions": 4.76837158203125e-07,
+      "action_seam_matrix_error": 4.76837158203125e-07,
+      "clock_matrix_error": 0.0,
+      "mesh_ground_extrema_mm": [
+        -4.76837158203125e-07,
+        -4.76837158203125e-07
+      ],
+      "mesh_ground_min_frame": 1,
+      "max_errors": {
+        "link_pin_gap_mm": 2.9045019871111325e-05,
+        "line_deviation_mm": 0.0,
+        "stroke_law_mm": 6.143971901906298e-06
+      },
+      "pointer_stroke_mm": 128.0
+    },
+    "07": {
+      "name": "07  ·  42052 共轴直升机",
+      "animated_nodes": 21,
+      "drivers": 24,
+      "motors": [
+        "8883"
+      ],
+      "peak_hub_rpm": [
+        329.83
+      ],
+      "max_matrix_error_vs_actions": 0.0,
+      "action_seam_matrix_error": 0.0,
+      "clock_matrix_error": 0.0,
+      "mesh_ground_extrema_mm": [
+        0.40039634704589844,
+        55.38882064819336
+      ],
+      "mesh_ground_min_frame": 1,
+      "max_errors": {
+        "top": 1.3623918810878877e-06,
+        "bottom": 1.3623918810878877e-06,
+        "worm": 6.357828780778618e-06,
+        "reel": 7.947285975973273e-07
+      }
+    },
+    "08": {
+      "name": "08  ·  42042 履带起重机",
+      "animated_nodes": 28,
+      "drivers": 32,
+      "motors": [
+        "88003"
+      ],
+      "peak_hub_rpm": [
+        360.001
+      ],
+      "max_matrix_error_vs_actions": 0.0,
+      "action_seam_matrix_error": 0.0,
+      "clock_matrix_error": 0.0,
+      "mesh_ground_extrema_mm": [
+        0.0,
+        0.0
+      ],
+      "mesh_ground_min_frame": 1,
+      "max_errors": {
+        "drum": 0.0
+      }
+    },
+    "09": {
+      "name": "09  ·  42055 斗轮挖掘机",
+      "animated_nodes": 164,
+      "drivers": 357,
+      "motors": [
+        "8882"
+      ],
+      "peak_hub_rpm": [
+        102.857
+      ],
+      "max_matrix_error_vs_actions": 0.0,
+      "action_seam_matrix_error": 0.0,
+      "clock_matrix_error": 0.0,
+      "mesh_ground_extrema_mm": [
+        -4.76837158203125e-07,
+        -4.76837158203125e-07
+      ],
+      "mesh_ground_min_frame": 1,
+      "max_errors": {
+        "ring": 9.653115085050956e-08,
+        "shafts": 2.701083488432232e-06
+      }
+    },
+    "11": {
+      "name": "11  ·  8275 遥控推土机",
+      "animated_nodes": 150,
+      "drivers": 587,
+      "motors": [
+        "8882",
+        "8882",
+        "8883",
+        "8883"
+      ],
+      "peak_hub_rpm": [
+        54.953,
+        54.953,
+        294.859,
+        177.039
+      ],
+      "max_matrix_error_vs_actions": 0.0,
+      "action_seam_matrix_error": 0.0,
+      "clock_matrix_error": 0.0,
+      "mesh_ground_extrema_mm": [
+        -7.62939453125e-06,
+        1.9073486328125e-06
+      ],
+      "mesh_ground_min_frame": 1,
+      "max_errors": {
+        "shafts_rad": 1.8077860275411695e-06,
+        "A_pitch_mm": 7.62939453125e-06,
+        "A_link_gap_mm": 1.100864028558135e-05,
+        "B_pitch_mm": 7.62939453125e-06,
+        "B_link_gap_mm": 1.100864028558135e-05,
+        "blade_error_mm": 2.9563547911948262e-06,
+        "ripper_error_mm": 2.0668092304276797e-06
+      }
+    },
+    "12": {
+      "name": "12  ·  Insect 六足步行机",
+      "animated_nodes": 116,
+      "drivers": 289,
+      "motors": [
+        "88003"
+      ],
+      "peak_hub_rpm": [
+        192.002
+      ],
+      "max_matrix_error_vs_actions": 4.76837158203125e-07,
+      "action_seam_matrix_error": 4.76837158203125e-07,
+      "clock_matrix_error": 0.0,
+      "mesh_ground_extrema_mm": [
+        -1.52587890625e-05,
+        1.1444091796875e-05
+      ],
+      "mesh_ground_min_frame": 77,
+      "max_errors": {
+        "shaft_rad": 1.0172526032192764e-05,
+        "crank_rad": 4.5034620477224507e-07,
+        "leg_rad": 1.3102657532397533e-07,
+        "cross_rad": 4.81636553750775e-07,
+        "chain_pin_mm": 9.647062865441149e-06,
+        "chain_heading_rad": 7.503022785293467e-07
+      }
+    }
+  },
+  "contact_display": {
+    "probes": 22,
+    "frames": 241,
+    "independent_clock_pass": true,
+    "tolerance_mm": 0.1
+  },
+  "motors": {
+    "8883": 10,
+    "88004": 2,
+    "8882": 4,
+    "88003": 2
+  },
+  "motor_count": 18,
+  "LDraw_mesh_instances": 9180,
+  "animated_nodes": 687,
+  "gallery_isolation_pass": true,
+  "auto_run_disabled": true,
+  "tested_speed_values": [
+    0,
+    -1,
+    2,
+    0.5,
+    1
+  ],
+  "assets": 11
+}

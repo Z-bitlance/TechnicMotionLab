@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="812" viewBox="0 0 1240 812">
+<title>Klann 八足 · 逐帧着地时序</title>
+<desc>8 秒循环。8 行彩条表示相应橡胶足垫最低点与地面距离小于 0.1 毫米，折线为曲轴中心投影到近地顶点凸包边缘的距离。</desc>
+<style>text{font-family:"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="1240" height="812" fill="#fcfdfb"/>
+<text x="48.0" y="54.0" font-size="30" fill="#172E3E" font-weight="700" text-anchor="start">KLANN   /   八足着地时序</text>
+<text x="48.0" y="87.0" font-size="16" fill="#526A79" font-weight="500" text-anchor="start">足垫最低点离地小于 0.1 mm 时标为着地    ·    采样 30 fps    ·    8 秒循环</text>
+<text x="1190.0" y="54.0" font-size="15" fill="#008178" font-weight="700" text-anchor="end">TECHNIC   /   MOTION LAB</text>
+<rect x="851.00" y="75.00" width="20.00" height="11.00" rx="2" fill="#008178"/>
+<text x="879.0" y="87.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="start">左路着地</text>
+<rect x="966.00" y="75.00" width="20.00" height="11.00" rx="2" fill="#305476"/>
+<text x="994.0" y="87.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="start">右路着地</text>
+<rect x="1081.00" y="75.00" width="20.00" height="11.00" rx="2" fill="#D45F27"/>
+<text x="1109.0" y="87.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="start">三足着地</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="48.00,110.00 1190.00,110.00"/>
+<rect x="168.00" y="130.00" width="315.00" height="36.00" rx="0" fill="#E6EFF0"/>
+<text x="325.5" y="154.0" font-size="16" fill="#305476" font-weight="600" text-anchor="middle">两侧同速</text>
+<rect x="483.00" y="130.00" width="378.00" height="36.00" rx="0" fill="#F8EEE5"/>
+<text x="672.0" y="154.0" font-size="16" fill="#D45F27" font-weight="600" text-anchor="middle">右路减速、反转、恢复</text>
+<rect x="861.00" y="130.00" width="315.00" height="36.00" rx="0" fill="#E6EFF0"/>
+<text x="1018.5" y="154.0" font-size="16" fill="#305476" font-weight="600" text-anchor="middle">两侧同速</text>
+<text x="48.0" y="153.0" font-size="16" fill="#172E3E" font-weight="700" text-anchor="start">步态</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="168.00,169.00 168.00,487.00"/>
+<text x="168.0" y="511.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="middle">0 s</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="294.00,169.00 294.00,487.00"/>
+<text x="294.0" y="511.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="middle">1 s</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="420.00,169.00 420.00,487.00"/>
+<text x="420.0" y="511.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="middle">2 s</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="546.00,169.00 546.00,487.00"/>
+<text x="546.0" y="511.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="middle">3 s</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="672.00,169.00 672.00,487.00"/>
+<text x="672.0" y="511.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="middle">4 s</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="798.00,169.00 798.00,487.00"/>
+<text x="798.0" y="511.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="middle">5 s</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="924.00,169.00 924.00,487.00"/>
+<text x="924.0" y="511.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="middle">6 s</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="1050.00,169.00 1050.00,487.00"/>
+<text x="1050.0" y="511.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="middle">7 s</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="1176.00,169.00 1176.00,487.00"/>
+<text x="1176.0" y="511.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="middle">8 s</text>
+<text x="48.0" y="200.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="start">06</text>
+<text x="78.0" y="200.0" font-size="16" fill="#008178" font-weight="600" text-anchor="start">左内前足</text>
+<rect x="168.00" y="184.00" width="1008.00" height="20.00" rx="0" fill="#EBF0F0"/>
+<rect x="256.20" y="184.00" width="126.00" height="20.00" rx="1.6" fill="#008178"/>
+<rect x="512.40" y="184.00" width="117.60" height="20.00" rx="1.6" fill="#008178"/>
+<rect x="768.60" y="184.00" width="29.40" height="20.00" rx="1.6" fill="#008178"/>
+<rect x="802.20" y="184.00" width="84.00" height="20.00" rx="1.6" fill="#008178"/>
+<rect x="1012.20" y="184.00" width="126.00" height="20.00" rx="1.6" fill="#008178"/>
+<text x="48.0" y="234.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="start">07</text>
+<text x="78.0" y="234.0" font-size="16" fill="#008178" font-weight="600" text-anchor="start">左内后足</text>
+<rect x="168.00" y="218.00" width="1008.00" height="20.00" rx="0" fill="#EBF0F0"/>
+<rect x="252.00" y="218.00" width="126.00" height="20.00" rx="1.6" fill="#008178"/>
+<rect x="504.00" y="218.00" width="75.60" height="20.00" rx="1.6" fill="#008178"/>
+<rect x="609.00" y="218.00" width="21.00" height="20.00" rx="1.6" fill="#008178"/>
+<rect x="756.00" y="218.00" width="126.00" height="20.00" rx="1.6" fill="#008178"/>
+<rect x="1008.00" y="218.00" width="126.00" height="20.00" rx="1.6" fill="#008178"/>
+<text x="48.0" y="268.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="start">08</text>
+<text x="78.0" y="268.0" font-size="16" fill="#008178" font-weight="600" text-anchor="start">左外前足</text>
+<rect x="168.00" y="252.00" width="1008.00" height="20.00" rx="0" fill="#EBF0F0"/>
+<rect x="168.00" y="252.00" width="88.20" height="20.00" rx="1.6" fill="#008178"/>
+<rect x="382.20" y="252.00" width="121.80" height="20.00" rx="1.6" fill="#008178"/>
+<rect x="642.60" y="252.00" width="33.60" height="20.00" rx="1.6" fill="#008178"/>
+<rect x="705.60" y="252.00" width="50.40" height="20.00" rx="1.6" fill="#008178"/>
+<rect x="886.20" y="252.00" width="126.00" height="20.00" rx="1.6" fill="#008178"/>
+<rect x="1138.20" y="252.00" width="37.80" height="20.00" rx="1.6" fill="#008178"/>
+<text x="48.0" y="302.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="start">09</text>
+<text x="78.0" y="302.0" font-size="16" fill="#008178" font-weight="600" text-anchor="start">左外后足</text>
+<rect x="168.00" y="286.00" width="1008.00" height="20.00" rx="0" fill="#EBF0F0"/>
+<rect x="168.00" y="286.00" width="84.00" height="20.00" rx="1.6" fill="#008178"/>
+<rect x="378.00" y="286.00" width="126.00" height="20.00" rx="1.6" fill="#008178"/>
+<rect x="630.00" y="286.00" width="88.20" height="20.00" rx="1.6" fill="#008178"/>
+<rect x="739.20" y="286.00" width="21.00" height="20.00" rx="1.6" fill="#008178"/>
+<rect x="882.00" y="286.00" width="126.00" height="20.00" rx="1.6" fill="#008178"/>
+<rect x="1134.00" y="286.00" width="42.00" height="20.00" rx="1.6" fill="#008178"/>
+<text x="48.0" y="346.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="start">10</text>
+<text x="78.0" y="346.0" font-size="16" fill="#305476" font-weight="600" text-anchor="start">右内前足</text>
+<rect x="168.00" y="330.00" width="1008.00" height="20.00" rx="0" fill="#EBF0F0"/>
+<rect x="168.00" y="330.00" width="88.20" height="20.00" rx="1.6" fill="#305476"/>
+<rect x="382.20" y="330.00" width="130.20" height="20.00" rx="1.6" fill="#305476"/>
+<rect x="579.60" y="330.00" width="63.00" height="20.00" rx="1.6" fill="#305476"/>
+<rect x="672.00" y="330.00" width="33.60" height="20.00" rx="1.6" fill="#305476"/>
+<rect x="886.20" y="330.00" width="126.00" height="20.00" rx="1.6" fill="#305476"/>
+<rect x="1138.20" y="330.00" width="37.80" height="20.00" rx="1.6" fill="#305476"/>
+<text x="48.0" y="380.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="start">11</text>
+<text x="78.0" y="380.0" font-size="16" fill="#305476" font-weight="600" text-anchor="start">右内后足</text>
+<rect x="168.00" y="364.00" width="1008.00" height="20.00" rx="0" fill="#EBF0F0"/>
+<rect x="168.00" y="364.00" width="84.00" height="20.00" rx="1.6" fill="#305476"/>
+<rect x="378.00" y="364.00" width="134.40" height="20.00" rx="1.6" fill="#305476"/>
+<rect x="571.20" y="364.00" width="37.80" height="20.00" rx="1.6" fill="#305476"/>
+<rect x="630.00" y="364.00" width="88.20" height="20.00" rx="1.6" fill="#305476"/>
+<rect x="882.00" y="364.00" width="126.00" height="20.00" rx="1.6" fill="#305476"/>
+<rect x="1134.00" y="364.00" width="42.00" height="20.00" rx="1.6" fill="#305476"/>
+<text x="48.0" y="414.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="start">12</text>
+<text x="78.0" y="414.0" font-size="16" fill="#305476" font-weight="600" text-anchor="start">右外前足</text>
+<rect x="168.00" y="398.00" width="1008.00" height="20.00" rx="0" fill="#EBF0F0"/>
+<rect x="256.20" y="398.00" width="126.00" height="20.00" rx="1.6" fill="#305476"/>
+<rect x="718.20" y="398.00" width="50.40" height="20.00" rx="1.6" fill="#305476"/>
+<rect x="793.80" y="398.00" width="92.40" height="20.00" rx="1.6" fill="#305476"/>
+<rect x="1012.20" y="398.00" width="126.00" height="20.00" rx="1.6" fill="#305476"/>
+<text x="48.0" y="448.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="start">13</text>
+<text x="78.0" y="448.0" font-size="16" fill="#305476" font-weight="600" text-anchor="start">右外后足</text>
+<rect x="168.00" y="432.00" width="1008.00" height="20.00" rx="0" fill="#EBF0F0"/>
+<rect x="252.00" y="432.00" width="126.00" height="20.00" rx="1.6" fill="#305476"/>
+<rect x="512.40" y="432.00" width="58.80" height="20.00" rx="1.6" fill="#305476"/>
+<rect x="718.20" y="432.00" width="21.00" height="20.00" rx="1.6" fill="#305476"/>
+<rect x="756.00" y="432.00" width="46.20" height="20.00" rx="1.6" fill="#305476"/>
+<rect x="831.60" y="432.00" width="50.40" height="20.00" rx="1.6" fill="#305476"/>
+<rect x="1008.00" y="432.00" width="126.00" height="20.00" rx="1.6" fill="#305476"/>
+<text x="48.0" y="477.0" font-size="16" fill="#172E3E" font-weight="600" text-anchor="start">着地足数</text>
+<rect x="168.00" y="462.00" width="1008.00" height="19.00" rx="0" fill="#D9E4E6"/>
+<rect x="504.00" y="462.00" width="168.00" height="19.00" rx="1" fill="#D45F27"/>
+<rect x="676.20" y="462.00" width="79.80" height="19.00" rx="1" fill="#D45F27"/>
+<rect x="760.20" y="462.00" width="33.60" height="19.00" rx="1" fill="#D45F27"/>
+<rect x="798.00" y="462.00" width="33.60" height="19.00" rx="1" fill="#D45F27"/>
+<text x="48.0" y="553.0" font-size="21" fill="#172E3E" font-weight="700" text-anchor="start">曲轴中心的投影边距</text>
+<text x="1190.0" y="553.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="end">近地顶点凸包   /   mm</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="168.00,693.00 1176.00,693.00"/>
+<text x="146.0" y="698.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="end">0</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="168.00,663.50 1176.00,663.50"/>
+<text x="146.0" y="668.5" font-size="14" fill="#526A79" font-weight="500" text-anchor="end">25</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="168.00,634.00 1176.00,634.00"/>
+<text x="146.0" y="639.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="end">50</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="168.00,604.50 1176.00,604.50"/>
+<text x="146.0" y="609.5" font-size="14" fill="#526A79" font-weight="500" text-anchor="end">75</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="168.00,575.00 1176.00,575.00"/>
+<text x="146.0" y="580.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="end">100</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="168.00,575.00 168.00,693.00"/>
+<text x="168.0" y="715.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="middle">0 s</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="294.00,575.00 294.00,693.00"/>
+<text x="294.0" y="715.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="middle">1 s</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="420.00,575.00 420.00,693.00"/>
+<text x="420.0" y="715.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="middle">2 s</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="546.00,575.00 546.00,693.00"/>
+<text x="546.0" y="715.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="middle">3 s</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="672.00,575.00 672.00,693.00"/>
+<text x="672.0" y="715.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="middle">4 s</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="798.00,575.00 798.00,693.00"/>
+<text x="798.0" y="715.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="middle">5 s</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="924.00,575.00 924.00,693.00"/>
+<text x="924.0" y="715.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="middle">6 s</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="1050.00,575.00 1050.00,693.00"/>
+<text x="1050.0" y="715.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="middle">7 s</text>
+<polyline fill="none" stroke="#D9E4E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" points="1176.00,575.00 1176.00,693.00"/>
+<text x="1176.0" y="715.0" font-size="14" fill="#526A79" font-weight="500" text-anchor="middle">8 s</text>
+<polyline fill="none" stroke="#305476" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="170.10,606.94 174.30,600.53 178.50,593.91 182.70,587.14 186.90,585.04 191.10,586.75 195.30,588.47 199.50,590.18 203.70,593.91 207.90,600.53 212.10,606.94 216.30,613.00 220.50,618.60 224.70,623.61 228.90,627.92 233.10,631.42 237.30,630.71 241.50,632.35 245.70,632.98 249.90,632.60 254.10,635.32 258.30,632.60 262.50,632.98 266.70,632.35 270.90,630.71 275.10,631.42 279.30,627.92 283.50,623.61 287.70,618.60 291.90,613.00 296.10,606.94 300.30,600.53 304.50,593.91 308.70,587.14 312.90,585.04 317.10,586.75 321.30,588.47 325.50,590.18 329.70,593.91 333.90,600.53 338.10,606.94 342.30,613.00 346.50,618.60 350.70,623.61 354.90,627.92 359.10,631.42 363.30,630.71 367.50,632.35 371.70,632.98 375.90,632.60 380.10,635.32 384.30,632.60 388.50,632.98 392.70,632.35 396.90,630.71 401.10,631.42 405.30,627.92 409.50,623.61 413.70,618.60 417.90,613.00 422.10,606.94 426.30,600.53 430.50,593.91 434.70,587.14 438.90,585.04 443.10,586.75 447.30,588.47 451.50,590.18 455.70,593.91 459.90,600.53 464.10,606.94 468.30,613.00 472.50,618.60 476.70,623.61 480.90,627.92 485.10,631.42 489.30,630.65 493.50,632.21 497.70,632.90 501.90,632.82 506.10,676.66 510.30,677.43 514.50,634.26 518.70,632.82 522.90,632.00 527.10,632.49 531.30,630.43 535.50,627.85 539.70,624.86 543.90,621.54 548.10,617.98 552.30,619.30 556.50,622.42 560.70,625.72 564.90,629.20 569.10,632.87 573.30,690.19 577.50,692.38 581.70,687.63 585.90,685.47 590.10,683.46 594.30,681.63 598.50,680.07 602.70,678.83 606.90,678.00 611.10,677.73 615.30,677.87 619.50,678.33 623.70,679.13 627.90,680.32 632.10,650.10 636.30,646.29 640.50,642.66 644.70,676.17 648.90,674.87 653.10,673.70 657.30,672.61 661.50,671.61 665.70,670.69 669.90,669.90 674.10,606.94 678.30,626.40 682.50,626.01 686.70,625.85 690.90,625.90 695.10,626.16 699.30,626.63 703.50,627.33 707.70,675.19 711.90,677.95 716.10,681.02 720.30,667.15 724.50,664.63 728.70,662.73 732.90,661.42 737.10,660.70 741.30,660.38 745.50,660.24 749.70,660.58 753.90,661.43 758.10,687.78 762.30,685.98 766.50,684.57 770.70,633.33 774.90,633.91 779.10,634.87 783.30,636.14 787.50,637.70 791.70,639.53 795.90,587.83 800.10,690.38 804.30,691.57 808.50,688.76 812.70,685.81 816.90,682.74 821.10,679.58 825.30,676.34 829.50,673.03 833.70,598.73 837.90,603.94 842.10,609.20 846.30,614.36 850.50,619.30 854.70,623.89 858.90,627.98 863.10,631.42 867.30,630.71 871.50,632.35 875.70,632.98 879.90,632.60 884.10,635.32 888.30,632.60 892.50,632.98 896.70,632.35 900.90,630.71 905.10,631.42 909.30,627.92 913.50,623.61 917.70,618.60 921.90,613.00 926.10,606.94 930.30,600.53 934.50,593.91 938.70,587.14 942.90,585.04 947.10,586.75 951.30,588.47 955.50,590.18 959.70,593.91 963.90,600.53 968.10,606.94 972.30,613.00 976.50,618.60 980.70,623.61 984.90,627.92 989.10,631.42 993.30,630.71 997.50,632.35 1001.70,632.98 1005.90,632.60 1010.10,635.32 1014.30,632.60 1018.50,632.98 1022.70,632.35 1026.90,630.71 1031.10,631.42 1035.30,627.92 1039.50,623.61 1043.70,618.60 1047.90,613.00 1052.10,606.94 1056.30,600.53 1060.50,593.91 1064.70,587.14 1068.90,585.04 1073.10,586.75 1077.30,588.47 1081.50,590.18 1085.70,593.91 1089.90,600.53 1094.10,606.94 1098.30,613.00 1102.50,618.60 1106.70,623.61 1110.90,627.92 1115.10,631.42 1119.30,630.71 1123.50,632.35 1127.70,632.98 1131.90,632.60 1136.10,635.32 1140.30,632.60 1144.50,632.98 1148.70,632.35 1152.90,630.71 1157.10,631.42 1161.30,627.92 1165.50,623.61 1169.70,618.60 1173.90,613.00"/>
+<circle cx="577.5" cy="692.4" r="5.5" fill="#D45F27" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="48.0" y="758.0" font-size="17" fill="#172E3E" font-weight="600" text-anchor="start">最小边距 0.53 mm    ·    第 98 帧    ·    三足着地 75 帧，四足着地 165 帧</text>
+<text x="48.0" y="787.0" font-size="15" fill="#526A79" font-weight="500" text-anchor="start">边距取曲轴中心竖直投影至接地多边形边界的最短距离。实际重心、摩擦和动态稳定性需要另行验证。</text>
+</svg>

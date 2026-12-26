@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>02 · 双足行走器 | Technic Motion Lab</title>
+<style>
+:root{--dark:#142A40;--accent:#8B5304;--color:#E79A10}
+*{box-sizing:border-box}
+body{margin:0;font:500 15px 'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif;color:var(--dark);background:#e8edf3;min-height:100dvh;display:flex;align-items:center;justify-content:center}
+main{width:min(1280px,100%,max(860px,calc((100dvh - 92px)*1.56)));margin:auto}
+.panel{overflow-x:auto;box-shadow:0 9px 26px rgb(22 45 64 / .045);border-radius:20px}
+#sheet{width:100%;min-width:835px;height:auto;display:block}
+a:hover text{fill:var(--accent);text-decoration:underline}
+.controls,.control,.auto{display:flex;align-items:center;gap:12px;white-space:nowrap}
+.controls{margin:10px 0;background:white;border:1px solid #dce4ed;gap:18px;padding:12px 18px;border-radius:16px}
+.control{flex:1;min-width:0}
+button{font:inherit;font-weight:650;background:white;border:1px solid #c8d3e0;padding:7px 22px;border-radius:9px;color:var(--dark);cursor:pointer}
+button:hover{filter:brightness(.95)}
+#play{background:var(--color);border-color:var(--color);color:#142A40}
+input[type=range]{flex:1;min-width:50px;accent-color:var(--color);cursor:ew-resize}
+.auto,input[type=checkbox]{cursor:pointer;accent-color:var(--color);gap:6px}
+input[type=checkbox]{width:17px;height:17px}
+output{width:41px;text-align:right;font-variant-numeric:tabular-nums;color:var(--accent);font-weight:700}
+@media(max-width:760px){.controls{flex-wrap:wrap;gap:12px 16px;margin:10px}.control{order:-1;flex:1 0 100%}#home{margin-left:auto}.panel{border-radius:0}}
+@media print{@page{size:landscape;margin:5mm}body{display:block;background:white}main{width:100%}#sheet{min-width:0}.panel{box-shadow:none;overflow:visible}.controls{display:none}}
+</style>
+<link rel="icon" href="../../assets/icon.svg"></head>
+<body>
+<main>
+ <div class="panel"><svg xmlns="http://www.w3.org/2000/svg" width="1280" height="820" viewBox="0 0 1280 820" role="img" aria-label="双足行走器机构图" id="sheet">
+<title>双足行走器 · 传动与步态</title>
+<desc>Brick Experiment Channel 设计。按本模型的传动次序和支点孔距绘制。每个 Technic 孔距等于 8 毫米。</desc>
+<style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Arial",sans-serif}.num{font-family:Arial,sans-serif;font-variant-numeric:tabular-nums}.dashed{stroke-dasharray:4 5}</style>
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+<circle cx="1" cy="1" r="1.1" fill="#E7ECF1"/>
+</pattern>
+<marker id="arr" markerWidth="7" markerHeight="7" refX="5.7" refY="3.5" orient="auto-start-reverse">
+<path d="M0 0 L7 3.5 0 7 z" fill="#6C8394"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="1280" height="820" rx="20" fill="#F2F5F8" stroke="none"/>
+<rect x="36" y="32" width="66" height="65" rx="16" fill="#E79A10" stroke="none"/>
+<text x="69" y="75" fill="#142A40" font-size="32" font-weight="700" text-anchor="middle" class="num">02</text>
+<text x="123" y="60" fill="#142A40" font-size="32" font-weight="700" text-anchor="start">双足行走器</text>
+<text x="124" y="89" fill="#536B7B" font-size="15" font-weight="600" text-anchor="start" letter-spacing="1">TWIN CRANK    /    双蜗杆与独立转向</text>
+<text x="1242" y="42" fill="#536B7B" font-size="14" font-weight="500" text-anchor="end">原型设计</text>
+<a href="https://brickexperimentchannel.wordpress.com/2025/09/28/5-lego-walkers/" target="_blank" rel="noreferrer">
+<text x="1242" y="69" fill="#142A40" font-size="20" font-weight="700" text-anchor="end">Brick Experiment Channel ↗</text>
+</a>
+<text x="1242" y="93" fill="#536B7B" font-size="14" font-weight="500" text-anchor="end">MOC-218691  ·  BuWizz 版本</text>
+<rect x="36" y="124" width="1208" height="150" rx="18" fill="white" stroke="#DCE3EB"/>
+<text x="60" y="154" fill="#142A40" font-size="19" font-weight="700" text-anchor="start">电机与传动</text>
+<text x="1220" y="154" fill="#536B7B" font-size="14" font-weight="500" text-anchor="end">转速比以电机输出轴为基准</text>
+<rect x="60" y="166" width="216" height="39" rx="10" fill="#FFF5DE" stroke="none"/>
+<rect x="73" y="174.5" width="29" height="22" rx="5" fill="#CDD6DD" stroke="none"/>
+<rect x="74" y="177.5" width="7" height="16" rx="2" fill="#6D8195" stroke="none"/>
+<rect x="97" y="179.5" width="12" height="12" rx="2" fill="#FF7D26" stroke="none"/>
+<rect x="105" y="182.5" width="10" height="6" rx="1" fill="#142A40" stroke="none"/>
+<line x1="85" y1="179.5" x2="85" y2="191.5" stroke="#8FA5B7" stroke-width="2"/>
+<line x1="90" y1="179.5" x2="90" y2="191.5" stroke="#8FA5B7" stroke-width="2"/>
+<text x="122" y="191" fill="#142A40" font-size="16" font-weight="650" text-anchor="start">M1  ·  PF M 8883</text>
+<path d="M283 181.5 l5 4 -5 4" fill="none" stroke="#8198A9" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="296" y="166" width="216" height="39" rx="10" fill="#FFF5DE" stroke="none"/>
+<polygon fill="#E79A10" points="330.24,183.50 331.96,184.42 331.55,186.62 329.57,186.95 329.00,188.12 330.03,189.78 328.57,191.48 326.70,190.77 325.62,191.50 325.68,193.45 323.57,194.20 322.30,192.65 321.00,192.74 320.08,194.46 317.88,194.05 317.55,192.07 316.38,191.50 314.72,192.53 313.02,191.07 313.73,189.20 313.00,188.12 311.05,188.18 310.30,186.07 311.85,184.80 311.76,183.50 310.04,182.58 310.45,180.38 312.43,180.05 313.00,178.88 311.97,177.22 313.43,175.52 315.30,176.23 316.38,175.50 316.32,173.55 318.43,172.80 319.70,174.35 321.00,174.26 321.92,172.54 324.12,172.95 324.45,174.93 325.62,175.50 327.28,174.47 328.98,175.93 328.27,177.80 329.00,178.88 330.95,178.82 331.70,180.93 330.15,182.20"/>
+<circle cx="321" cy="183.5" r="4.95" fill="white" stroke="none" stroke-width="1"/>
+<circle cx="321" cy="183.5" r="2.42" fill="#142A40" stroke="none" stroke-width="1"/>
+<polygon fill="#142A40" points="341.88,189.50 342.94,190.38 342.36,192.43 340.94,192.69 340.16,193.66 340.29,195.03 338.42,196.07 337.24,195.25 336.00,195.38 335.12,196.44 333.07,195.86 332.81,194.44 331.84,193.66 330.47,193.79 329.43,191.92 330.25,190.74 330.12,189.50 329.06,188.62 329.64,186.57 331.06,186.31 331.84,185.34 331.71,183.97 333.58,182.93 334.76,183.75 336.00,183.62 336.88,182.56 338.93,183.14 339.19,184.56 340.16,185.34 341.53,185.21 342.57,187.08 341.75,188.26"/>
+<circle cx="336" cy="189.5" r="3.15" fill="white" stroke="none" stroke-width="1"/>
+<circle cx="336" cy="189.5" r="1.54" fill="#142A40" stroke="none" stroke-width="1"/>
+<text x="358" y="191" fill="#142A40" font-size="16" font-weight="650" text-anchor="start">20 齿 → 20 齿</text>
+<path d="M519 181.5 l5 4 -5 4" fill="none" stroke="#8198A9" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="532" y="166" width="216" height="39" rx="10" fill="#FFF5DE" stroke="none"/>
+<line x1="546" y1="185.5" x2="580" y2="185.5" stroke="#142A40" stroke-width="4"/>
+<line x1="550" y1="177.5" x2="554" y2="193.5" stroke="#E79A10" stroke-width="4" stroke-linecap="round"/>
+<line x1="556" y1="177.5" x2="560" y2="193.5" stroke="#E79A10" stroke-width="4" stroke-linecap="round"/>
+<line x1="562" y1="177.5" x2="566" y2="193.5" stroke="#E79A10" stroke-width="4" stroke-linecap="round"/>
+<line x1="568" y1="177.5" x2="572" y2="193.5" stroke="#E79A10" stroke-width="4" stroke-linecap="round"/>
+<line x1="574" y1="177.5" x2="578" y2="193.5" stroke="#E79A10" stroke-width="4" stroke-linecap="round"/>
+<text x="594" y="191" fill="#142A40" font-size="16" font-weight="650" text-anchor="start">双蜗杆并联</text>
+<path d="M755 181.5 l5 4 -5 4" fill="none" stroke="#8198A9" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="768" y="166" width="216" height="39" rx="10" fill="#FFF5DE" stroke="none"/>
+<polygon fill="#E79A10" points="802.24,183.50 803.96,184.42 803.55,186.62 801.57,186.95 801.00,188.12 802.03,189.78 800.57,191.48 798.70,190.77 797.62,191.50 797.68,193.45 795.57,194.20 794.30,192.65 793.00,192.74 792.08,194.46 789.88,194.05 789.55,192.07 788.38,191.50 786.72,192.53 785.02,191.07 785.73,189.20 785.00,188.12 783.05,188.18 782.30,186.07 783.85,184.80 783.76,183.50 782.04,182.58 782.45,180.38 784.43,180.05 785.00,178.88 783.97,177.22 785.43,175.52 787.30,176.23 788.38,175.50 788.32,173.55 790.43,172.80 791.70,174.35 793.00,174.26 793.92,172.54 796.12,172.95 796.45,174.93 797.62,175.50 799.28,174.47 800.98,175.93 800.27,177.80 801.00,178.88 802.95,178.82 803.70,180.93 802.15,182.20"/>
+<circle cx="793" cy="183.5" r="4.95" fill="white" stroke="none" stroke-width="1"/>
+<circle cx="793" cy="183.5" r="2.42" fill="#142A40" stroke="none" stroke-width="1"/>
+<polygon fill="#142A40" points="813.88,189.50 814.94,190.38 814.36,192.43 812.94,192.69 812.16,193.66 812.29,195.03 810.42,196.07 809.24,195.25 808.00,195.38 807.12,196.44 805.07,195.86 804.81,194.44 803.84,193.66 802.47,193.79 801.43,191.92 802.25,190.74 802.12,189.50 801.06,188.62 801.64,186.57 803.06,186.31 803.84,185.34 803.71,183.97 805.58,182.93 806.76,183.75 808.00,183.62 808.88,182.56 810.93,183.14 811.19,184.56 812.16,185.34 813.53,185.21 814.57,187.08 813.75,188.26"/>
+<circle cx="808" cy="189.5" r="3.15" fill="white" stroke="none" stroke-width="1"/>
+<circle cx="808" cy="189.5" r="1.54" fill="#142A40" stroke="none" stroke-width="1"/>
+<text x="830" y="191" fill="#142A40" font-size="16" font-weight="650" text-anchor="start">两只 24 齿蜗轮</text>
+<path d="M991 181.5 l5 4 -5 4" fill="none" stroke="#8198A9" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1004" y="166" width="216" height="39" rx="10" fill="#FFF5DE" stroke="none"/>
+<line x1="1027" y1="190.5" x2="1043" y2="180.5" stroke="#E79A10" stroke-width="12" stroke-linecap="round"/>
+<circle cx="1027" cy="190.5" r="3" fill="white" stroke="none" stroke-width="1"/>
+<circle cx="1043" cy="180.5" r="3" fill="white" stroke="none" stroke-width="1"/>
+<text x="1066" y="191" fill="#142A40" font-size="16" font-weight="650" text-anchor="start">同相曲柄   1∶24</text>
+<rect x="60" y="215" width="216" height="39" rx="10" fill="#EFF3F8" stroke="none"/>
+<rect x="73" y="223.5" width="29" height="22" rx="5" fill="#CDD6DD" stroke="none"/>
+<rect x="74" y="226.5" width="7" height="16" rx="2" fill="#6D8195" stroke="none"/>
+<rect x="97" y="228.5" width="12" height="12" rx="2" fill="#FF7D26" stroke="none"/>
+<rect x="105" y="231.5" width="10" height="6" rx="1" fill="#142A40" stroke="none"/>
+<line x1="85" y1="228.5" x2="85" y2="240.5" stroke="#8FA5B7" stroke-width="2"/>
+<line x1="90" y1="228.5" x2="90" y2="240.5" stroke="#8FA5B7" stroke-width="2"/>
+<text x="122" y="240" fill="#142A40" font-size="16" font-weight="650" text-anchor="start">M2  ·  PF M 8883</text>
+<path d="M283 230.5 l5 4 -5 4" fill="none" stroke="#8198A9" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="296" y="215" width="216" height="39" rx="10" fill="#EFF3F8" stroke="none"/>
+<polygon fill="#6986AC" points="330.24,232.50 331.96,233.42 331.55,235.62 329.57,235.95 329.00,237.12 330.03,238.78 328.57,240.48 326.70,239.77 325.62,240.50 325.68,242.45 323.57,243.20 322.30,241.65 321.00,241.74 320.08,243.46 317.88,243.05 317.55,241.07 316.38,240.50 314.72,241.53 313.02,240.07 313.73,238.20 313.00,237.12 311.05,237.18 310.30,235.07 311.85,233.80 311.76,232.50 310.04,231.58 310.45,229.38 312.43,229.05 313.00,227.88 311.97,226.22 313.43,224.52 315.30,225.23 316.38,224.50 316.32,222.55 318.43,221.80 319.70,223.35 321.00,223.26 321.92,221.54 324.12,221.95 324.45,223.93 325.62,224.50 327.28,223.47 328.98,224.93 328.27,226.80 329.00,227.88 330.95,227.82 331.70,229.93 330.15,231.20"/>
+<circle cx="321" cy="232.5" r="4.95" fill="white" stroke="none" stroke-width="1"/>
+<circle cx="321" cy="232.5" r="2.42" fill="#142A40" stroke="none" stroke-width="1"/>
+<polygon fill="#142A40" points="341.88,238.50 342.94,239.38 342.36,241.43 340.94,241.69 340.16,242.66 340.29,244.03 338.42,245.07 337.24,244.25 336.00,244.38 335.12,245.44 333.07,244.86 332.81,243.44 331.84,242.66 330.47,242.79 329.43,240.92 330.25,239.74 330.12,238.50 329.06,237.62 329.64,235.57 331.06,235.31 331.84,234.34 331.71,232.97 333.58,231.93 334.76,232.75 336.00,232.62 336.88,231.56 338.93,232.14 339.19,233.56 340.16,234.34 341.53,234.21 342.57,236.08 341.75,237.26"/>
+<circle cx="336" cy="238.5" r="3.15" fill="white" stroke="none" stroke-width="1"/>
+<circle cx="336" cy="238.5" r="1.54" fill="#142A40" stroke="none" stroke-width="1"/>
+<text x="358" y="240" fill="#142A40" font-size="16" font-weight="650" text-anchor="start">12 齿 → 12 齿</text>
+<path d="M519 230.5 l5 4 -5 4" fill="none" stroke="#8198A9" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="532" y="215" width="216" height="39" rx="10" fill="#EFF3F8" stroke="none"/>
+<polygon fill="#6986AC" points="566.24,232.50 567.96,233.42 567.55,235.62 565.57,235.95 565.00,237.12 566.03,238.78 564.57,240.48 562.70,239.77 561.62,240.50 561.68,242.45 559.57,243.20 558.30,241.65 557.00,241.74 556.08,243.46 553.88,243.05 553.55,241.07 552.38,240.50 550.72,241.53 549.02,240.07 549.73,238.20 549.00,237.12 547.05,237.18 546.30,235.07 547.85,233.80 547.76,232.50 546.04,231.58 546.45,229.38 548.43,229.05 549.00,227.88 547.97,226.22 549.43,224.52 551.30,225.23 552.38,224.50 552.32,222.55 554.43,221.80 555.70,223.35 557.00,223.26 557.92,221.54 560.12,221.95 560.45,223.93 561.62,224.50 563.28,223.47 564.98,224.93 564.27,226.80 565.00,227.88 566.95,227.82 567.70,229.93 566.15,231.20"/>
+<circle cx="557" cy="232.5" r="4.95" fill="white" stroke="none" stroke-width="1"/>
+<circle cx="557" cy="232.5" r="2.42" fill="#142A40" stroke="none" stroke-width="1"/>
+<polygon fill="#142A40" points="577.88,238.50 578.94,239.38 578.36,241.43 576.94,241.69 576.16,242.66 576.29,244.03 574.42,245.07 573.24,244.25 572.00,244.38 571.12,245.44 569.07,244.86 568.81,243.44 567.84,242.66 566.47,242.79 565.43,240.92 566.25,239.74 566.12,238.50 565.06,237.62 565.64,235.57 567.06,235.31 567.84,234.34 567.71,232.97 569.58,231.93 570.76,232.75 572.00,232.62 572.88,231.56 574.93,232.14 575.19,233.56 576.16,234.34 577.53,234.21 578.57,236.08 577.75,237.26"/>
+<circle cx="572" cy="238.5" r="3.15" fill="white" stroke="none" stroke-width="1"/>
+<circle cx="572" cy="238.5" r="1.54" fill="#142A40" stroke="none" stroke-width="1"/>
+<text x="594" y="240" fill="#142A40" font-size="16" font-weight="650" text-anchor="start">8 齿 → 24 齿</text>
+<path d="M755 230.5 l5 4 -5 4" fill="none" stroke="#8198A9" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="768" y="215" width="216" height="39" rx="10" fill="#EFF3F8" stroke="none"/>
+<circle cx="799" cy="234.5" r="12" fill="none" stroke="#6986AC" stroke-width="2"/>
+<line x1="799" y1="234.5" x2="807" y2="243.5" stroke="#142A40" stroke-width="5"/>
+<circle cx="799" cy="234.5" r="3" fill="#142A40" stroke="none" stroke-width="1"/>
+<circle cx="807" cy="243.5" r="4" fill="#6986AC" stroke="none" stroke-width="1"/>
+<text x="830" y="240" fill="#142A40" font-size="16" font-weight="650" text-anchor="start">尾轴   1∶3</text>
+<path d="M991 230.5 l5 4 -5 4" fill="none" stroke="#8198A9" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1004" y="215" width="216" height="39" rx="10" fill="#EFF3F8" stroke="none"/>
+<circle cx="1035" cy="234.5" r="12" fill="none" stroke="#6986AC" stroke-width="2"/>
+<line x1="1035" y1="234.5" x2="1043" y2="243.5" stroke="#142A40" stroke-width="5"/>
+<circle cx="1035" cy="234.5" r="3" fill="#142A40" stroke="none" stroke-width="1"/>
+<circle cx="1043" cy="243.5" r="4" fill="#6986AC" stroke="none" stroke-width="1"/>
+<text x="1066" y="240" fill="#142A40" font-size="16" font-weight="650" text-anchor="start">尾拨接地转向</text>
+<rect x="36" y="294" width="774" height="428" rx="18" fill="white" stroke="#DCE3EB"/>
+<rect x="830" y="294" width="414" height="428" rx="18" fill="white" stroke="#DCE3EB"/>
+<text x="60" y="330" fill="#142A40" font-size="20" font-weight="700" text-anchor="start">侧视图   ·   平行足板</text>
+<text x="1220" y="329" fill="#536B7B" font-size="15" font-weight="500" text-anchor="end">1 L = 8 mm</text>
+<text x="854" y="330" fill="#142A40" font-size="20" font-weight="700" text-anchor="start">关键尺寸</text>
+<rect x="58" y="349" width="730" height="302" rx="9" fill="url(#dots)" stroke="none"/>
+<line x1="58" y1="649" x2="786" y2="649" stroke="#8FA5B5" stroke-width="1.8"/>
+<line x1="58" y1="667" x2="786" y2="667" stroke="#DCE3EB" stroke-width="1"/>
+<g id="motion">
+<polyline points="278.2,639.95 271.56903434401903,639.95 264.9562437039883,639.95 258.37975327940273,639.95 251.85758877338986,639.95 245.4076269855106,639.95 239.04754681269415,639.95 232.79478079261045,639.95 226.66646732229609,639.95 220.6794036829994,639.95 214.85,639.95 209.1942342635961,639.95 203.72760853454363,639.95 198.46510645398558,639.95 193.42115217433266,639.95 188.60957082366443,639.95 184.04355061201417,639.95 179.73560668340176,639.95 175.69754681269413,639.95 171.94043904131476,639.95 168.47458134051163,639.95 165.30947338533377,639.95 162.45379051668243,639.95 159.91535996280453,639.95 157.70113938540402,639.95 155.817197809175,639.95 154.26869898702682,639.95 153.05988724659602,634.4302467205972 152.1940758568398,627.8537562960117 151.67363794659548,621.240965655981 151.5,614.61 151.67363794659548,607.979034344019 152.19407585683973,601.3662437039883 153.05988724659602,594.7897532794027 154.26869898702682,588.2675887733899 155.817197809175,581.8176269855106 157.70113938540402,575.4575468126942 159.91535996280453,569.2047807926104 162.45379051668243,563.0764673222961 165.30947338533377,557.0894036829994 168.47458134051158,551.26 171.94043904131473,545.6042342635961 175.69754681269413,540.1376085345437 179.73560668340176,534.8751064539856 184.0435506120141,529.8311521743327 188.6095708236644,525.0195708236645 193.42115217433263,520.4535506120142 198.4651064539856,516.1456066834018 203.7276085345436,512.1075468126942 209.194234263596,508.35043904131476 214.85,504.8845813405116 220.6794036829994,501.7194733853338 226.6664673222961,498.86379051668246 232.79478079261045,496.32535996280455 239.04754681269412,494.11113938540404 245.40762698551063,492.22719780917504 251.85758877338986,490.6786989870268 258.37975327940273,489.46988724659604 264.9562437039883,488.60407585683976 271.56903434401903,488.0836379465955 278.19999999999993,487.90999999999997 284.83096565598095,488.0836379465955 291.44375629601166,488.60407585683976 298.02024672059724,489.46988724659604 304.54241122661006,490.6786989870268 310.9923730144893,492.22719780917504 317.3524531873058,494.11113938540404 323.6052192073895,496.32535996280455 329.7335326777039,498.86379051668246 335.72059631700057,501.7194733853338 341.54999999999995,504.8845813405116 347.2057657364039,508.35043904131476 352.6723914654563,512.1075468126942 357.93489354601434,516.1456066834018 362.97884782566734,520.4535506120142 367.7904291763356,525.0195708236644 372.35644938798583,529.8311521743326 376.66439331659814,534.8751064539856 380.7024531873058,540.1376085345437 384.4595609586852,545.604234263596 387.92541865948834,551.26 391.0905266146662,557.0894036829994 393.9462094833175,563.076467322296 396.48464003719545,569.2047807926106 398.69886061459596,575.4575468126941 400.58280219082496,581.8176269855106 402.13130101297315,588.2675887733899 403.34011275340396,594.7897532794027 404.20592414316025,601.3662437039882 404.7263620534045,607.979034344019 404.9,614.61 404.7263620534045,621.240965655981 404.20592414316025,627.8537562960116 403.34011275340396,634.4302467205972 402.13130101297315,639.95 400.58280219082496,639.95 398.69886061459596,639.95 396.4846400371955,639.95 393.94620948331755,639.95 391.0905266146662,639.95 387.9254186594884,639.95 384.45956095868524,639.95 380.7024531873059,639.95 376.66439331659825,639.95 372.35644938798583,639.95 367.7904291763356,639.95 362.97884782566734,639.95 357.93489354601445,639.95 352.67239146545637,639.95 347.20576573640403,639.95 341.54999999999995,639.95 335.7205963170006,639.95 329.73353267770386,639.95 323.6052192073896,639.95 317.35245318730585,639.95 310.9923730144894,639.95 304.54241122661006,639.95 298.02024672059724,639.95 291.44375629601166,639.95 284.830965655981,639.95 278.20000000000016,639.95" fill="none" stroke="#CBD6DF" stroke-width="1.7" stroke-dasharray="4 5"/>
+<polyline points="567.8,639.95 561.169034344019,639.95 554.5562437039883,639.95 547.9797532794028,639.95 541.45758877339,639.95 535.0076269855106,639.95 528.6475468126941,639.95 522.3947807926105,639.95 516.2664673222961,639.95 510.27940368299943,639.95 504.45,639.95 498.7942342635961,639.95 493.32760853454363,639.95 488.0651064539856,639.95 483.02115217433266,639.95 478.2095708236644,639.95 473.64355061201417,639.95 469.3356066834018,639.95 465.2975468126942,639.95 461.5404390413148,639.95 458.0745813405116,639.95 454.9094733853338,639.95 452.05379051668245,639.95 449.51535996280455,639.95 447.30113938540404,639.95 445.41719780917504,639.95 443.86869898702685,639.95 442.65988724659604,634.4302467205972 441.79407585683975,627.8537562960117 441.2736379465955,621.240965655981 441.1,614.61 441.2736379465955,607.979034344019 441.79407585683975,601.3662437039883 442.65988724659604,594.7897532794027 443.86869898702685,588.2675887733899 445.41719780917504,581.8176269855106 447.30113938540404,575.4575468126942 449.51535996280455,569.2047807926104 452.05379051668245,563.0764673222961 454.9094733853338,557.0894036829994 458.0745813405116,551.26 461.54043904131476,545.6042342635961 465.2975468126942,540.1376085345437 469.33560668340175,534.8751064539856 473.6435506120141,529.8311521743327 478.2095708236644,525.0195708236645 483.02115217433266,520.4535506120142 488.0651064539856,516.1456066834018 493.32760853454363,512.1075468126942 498.7942342635961,508.35043904131476 504.45,504.8845813405116 510.27940368299943,501.7194733853338 516.2664673222962,498.86379051668246 522.3947807926105,496.32535996280455 528.6475468126941,494.11113938540404 535.0076269855107,492.22719780917504 541.45758877339,490.6786989870268 547.9797532794028,489.46988724659604 554.5562437039883,488.60407585683976 561.169034344019,488.0836379465955 567.8,487.90999999999997 574.4309656559809,488.0836379465955 581.0437562960117,488.60407585683976 587.6202467205973,489.46988724659604 594.1424112266101,490.6786989870268 600.5923730144893,492.22719780917504 606.9524531873059,494.11113938540404 613.2052192073895,496.32535996280455 619.3335326777039,498.86379051668246 625.3205963170005,501.7194733853338 631.15,504.8845813405116 636.8057657364039,508.35043904131476 642.2723914654564,512.1075468126942 647.5348935460144,516.1456066834018 652.5788478256674,520.4535506120142 657.3904291763356,525.0195708236644 661.9564493879858,529.8311521743326 666.2643933165982,534.8751064539856 670.3024531873059,540.1376085345437 674.0595609586852,545.604234263596 677.5254186594884,551.26 680.6905266146662,557.0894036829994 683.5462094833175,563.076467322296 686.0846400371954,569.2047807926106 688.2988606145959,575.4575468126941 690.182802190825,581.8176269855106 691.7313010129732,588.2675887733899 692.940112753404,594.7897532794027 693.8059241431602,601.3662437039882 694.3263620534045,607.979034344019 694.5,614.61 694.3263620534045,621.240965655981 693.8059241431603,627.8537562960116 692.940112753404,634.4302467205972 691.7313010129732,639.95 690.182802190825,639.95 688.2988606145959,639.95 686.0846400371955,639.95 683.5462094833176,639.95 680.6905266146662,639.95 677.5254186594884,639.95 674.0595609586853,639.95 670.3024531873059,639.95 666.2643933165982,639.95 661.9564493879858,639.95 657.3904291763356,639.95 652.5788478256674,639.95 647.5348935460145,639.95 642.2723914654564,639.95 636.805765736404,639.95 631.15,639.95 625.3205963170006,639.95 619.3335326777039,639.95 613.2052192073896,639.95 606.9524531873059,639.95 600.5923730144893,639.95 594.1424112266101,639.95 587.6202467205973,639.95 581.0437562960117,639.95 574.430965655981,639.95 567.8000000000002,639.95" fill="none" stroke="#CBD6DF" stroke-width="1.7" stroke-dasharray="4 5"/>
+<line x1="278.2" y1="380" x2="567.8" y2="380" stroke="#6C8394" stroke-width="1.2" stroke-linecap="round" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<line x1="278.2" y1="373" x2="278.2" y2="528.080539984774" stroke="#A4B7C6" stroke-width="1" stroke-linecap="round" class="dashed"/>
+<line x1="567.8" y1="373" x2="567.8" y2="528.080539984774" stroke="#A4B7C6" stroke-width="1" stroke-linecap="round" class="dashed"/>
+<rect x="352" y="366" width="142" height="27" rx="5" fill="#FFFFFF" stroke="none"/>
+<text x="423" y="385" font-size="15" font-weight="600" fill="#536B7B" text-anchor="middle">轴距 16 L</text>
+<g transform="rotate(0 423 528.080539984774)">
+<rect x="242" y="497.3105399847739" width="362" height="65.16000000000001" rx="5" fill="#142A40" stroke="none"/>
+<rect x="242" y="497.3105399847739" width="362" height="47.965" rx="5" fill="#E79A10" stroke="none"/>
+<rect x="305.35" y="464.73053998477394" width="121.27000000000001" height="47.06" rx="7" fill="#95A9B9" stroke="#142A40"/>
+<rect x="318.02" y="470.1605399847739" width="97.74000000000001" height="36.2" rx="5" fill="#D5DFE6" stroke="none"/>
+<text x="366.89" y="492.96653998477393" font-size="14" font-weight="700" fill="#142A40" text-anchor="middle">PF  M</text>
+<rect x="462.82" y="454.95653998477394" width="141.18" height="56.11000000000001" rx="7" fill="#142A40" stroke="none"/>
+<rect x="471.87" y="460.56753998477393" width="123.08000000000001" height="43.440000000000005" rx="4" fill="#29455E" stroke="none"/>
+<text x="533.41" y="487.7175399847739" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">BuWizz</text>
+<line x1="254.67" y1="528.080539984774" x2="591.33" y2="528.080539984774" stroke="#142A40" stroke-width="17.4" stroke-linecap="round"/>
+<line x1="254.67" y1="528.080539984774" x2="591.33" y2="528.080539984774" stroke="#586E80" stroke-width="16" stroke-linecap="round"/>
+<circle cx="272.38894736842104" cy="528.080539984774" r="3.68" fill="#FFFFFF" stroke="#586E80" stroke-width="0.85"/>
+<circle cx="290.1078947368421" cy="528.080539984774" r="3.68" fill="#FFFFFF" stroke="#586E80" stroke-width="0.85"/>
+<circle cx="307.82684210526315" cy="528.080539984774" r="3.68" fill="#FFFFFF" stroke="#586E80" stroke-width="0.85"/>
+<circle cx="325.5457894736842" cy="528.080539984774" r="3.68" fill="#FFFFFF" stroke="#586E80" stroke-width="0.85"/>
+<circle cx="343.26473684210526" cy="528.080539984774" r="3.68" fill="#FFFFFF" stroke="#586E80" stroke-width="0.85"/>
+<circle cx="360.98368421052635" cy="528.080539984774" r="3.68" fill="#FFFFFF" stroke="#586E80" stroke-width="0.85"/>
+<circle cx="378.7026315789474" cy="528.080539984774" r="3.68" fill="#FFFFFF" stroke="#586E80" stroke-width="0.85"/>
+<circle cx="396.4215789473684" cy="528.080539984774" r="3.68" fill="#FFFFFF" stroke="#586E80" stroke-width="0.85"/>
+<circle cx="414.1405263157895" cy="528.080539984774" r="3.68" fill="#FFFFFF" stroke="#586E80" stroke-width="0.85"/>
+<circle cx="431.85947368421057" cy="528.080539984774" r="3.68" fill="#FFFFFF" stroke="#586E80" stroke-width="0.85"/>
+<circle cx="449.5784210526316" cy="528.080539984774" r="3.68" fill="#FFFFFF" stroke="#586E80" stroke-width="0.85"/>
+<circle cx="467.2973684210527" cy="528.080539984774" r="3.68" fill="#FFFFFF" stroke="#586E80" stroke-width="0.85"/>
+<circle cx="485.0163157894737" cy="528.080539984774" r="3.68" fill="#FFFFFF" stroke="#586E80" stroke-width="0.85"/>
+<circle cx="502.7352631578948" cy="528.080539984774" r="3.68" fill="#FFFFFF" stroke="#586E80" stroke-width="0.85"/>
+<circle cx="520.4542105263158" cy="528.080539984774" r="3.68" fill="#FFFFFF" stroke="#586E80" stroke-width="0.85"/>
+<circle cx="538.1731578947368" cy="528.080539984774" r="3.68" fill="#FFFFFF" stroke="#586E80" stroke-width="0.85"/>
+<circle cx="555.892105263158" cy="528.080539984774" r="3.68" fill="#FFFFFF" stroke="#586E80" stroke-width="0.85"/>
+<circle cx="573.611052631579" cy="528.080539984774" r="3.68" fill="#FFFFFF" stroke="#586E80" stroke-width="0.85"/>
+<line x1="214.85" y1="528.080539984774" x2="242" y2="528.080539984774" stroke="#142A40" stroke-width="7" stroke-linecap="round"/>
+<line x1="214.85" y1="528.080539984774" x2="214.85" y2="486.83053998477396" stroke="#E79A10" stroke-width="9" stroke-linecap="round"/>
+<circle cx="214.85" cy="528.080539984774" r="6" fill="#142A40" stroke="none" stroke-width="1"/>
+<circle cx="214.85" cy="528.080539984774" r="4.32" fill="#ECF2F7" stroke="none" stroke-width="1"/>
+<circle cx="214.85" cy="528.080539984774" r="2.0999999999999996" fill="#586E80" stroke="none" stroke-width="1"/>
+<circle cx="214.85" cy="486.83053998477396" r="4" fill="#142A40" stroke="none" stroke-width="1"/>
+<line x1="242.905" y1="560.470539984774" x2="603.095" y2="560.470539984774" stroke="#586E80" stroke-width="4" stroke-linecap="round"/>
+<line x1="278.2" y1="528.080539984774" x2="218.71795299502764" y2="639.9499999999999" stroke="#142A40" stroke-width="9.4" stroke-linecap="round"/>
+<line x1="278.2" y1="528.080539984774" x2="218.71795299502764" y2="639.9499999999999" stroke="#E79A10" stroke-width="8" stroke-linecap="round"/>
+<line x1="271.4020517708603" y1="540.8656211293712" x2="225.51590122416732" y2="627.1649188554027" stroke="#FFD876" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="278.2" y1="528.080539984774" x2="269.7025647135754" y2="544.0618914155204" stroke="#142A40" stroke-width="14.4" stroke-linecap="round"/>
+<line x1="278.2" y1="528.080539984774" x2="269.7025647135754" y2="544.0618914155204" stroke="#586E80" stroke-width="13" stroke-linecap="round"/>
+<line x1="227.21538828145222" y1="623.9686485692534" x2="218.71795299502764" y2="639.9499999999999" stroke="#142A40" stroke-width="14.4" stroke-linecap="round"/>
+<line x1="227.21538828145222" y1="623.9686485692534" x2="218.71795299502764" y2="639.9499999999999" stroke="#142A40" stroke-width="13" stroke-linecap="round"/>
+<circle cx="278.2" cy="528.080539984774" r="8" fill="#142A40" stroke="none" stroke-width="1"/>
+<circle cx="278.2" cy="528.080539984774" r="5.76" fill="#ECF2F7" stroke="none" stroke-width="1"/>
+<circle cx="278.2" cy="528.080539984774" r="2.8" fill="#586E80" stroke="none" stroke-width="1"/>
+<line x1="567.8" y1="528.080539984774" x2="508.31795299502767" y2="639.9499999999999" stroke="#142A40" stroke-width="9.4" stroke-linecap="round"/>
+<line x1="567.8" y1="528.080539984774" x2="508.31795299502767" y2="639.9499999999999" stroke="#E79A10" stroke-width="8" stroke-linecap="round"/>
+<line x1="561.0020517708604" y1="540.8656211293712" x2="515.1159012241674" y2="627.1649188554027" stroke="#FFD876" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="567.8" y1="528.080539984774" x2="559.3025647135754" y2="544.0618914155204" stroke="#142A40" stroke-width="14.4" stroke-linecap="round"/>
+<line x1="567.8" y1="528.080539984774" x2="559.3025647135754" y2="544.0618914155204" stroke="#586E80" stroke-width="13" stroke-linecap="round"/>
+<line x1="516.8153882814522" y1="623.9686485692534" x2="508.31795299502767" y2="639.9499999999999" stroke="#142A40" stroke-width="14.4" stroke-linecap="round"/>
+<line x1="516.8153882814522" y1="623.9686485692534" x2="508.31795299502767" y2="639.9499999999999" stroke="#142A40" stroke-width="13" stroke-linecap="round"/>
+<circle cx="567.8" cy="528.080539984774" r="8" fill="#142A40" stroke="none" stroke-width="1"/>
+<circle cx="567.8" cy="528.080539984774" r="5.76" fill="#ECF2F7" stroke="none" stroke-width="1"/>
+<circle cx="567.8" cy="528.080539984774" r="2.8" fill="#586E80" stroke="none" stroke-width="1"/>
+<rect x="173.46795299502762" y="630.9" width="398.20000000000005" height="18.1" rx="5" fill="#142A40" stroke="none"/>
+<circle cx="182.51795299502763" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="200.61795299502762" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="218.71795299502762" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="236.8179529950276" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="254.91795299502763" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="273.0179529950276" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="291.1179529950276" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="309.21795299502764" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="327.31795299502767" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="345.41795299502763" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="363.5179529950276" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="381.6179529950276" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="399.71795299502764" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="417.81795299502767" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="435.9179529950277" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="454.0179529950276" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="472.1179529950276" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="490.21795299502764" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="508.31795299502767" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="526.4179529950277" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="544.5179529950276" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<circle cx="562.6179529950276" cy="639.9499999999999" r="4.3" fill="#C9D7E0" stroke="none" stroke-width="1"/>
+<line x1="177.46795299502762" y1="646.9999999999999" x2="567.6679529950277" y2="646.9999999999999" stroke="#007C6B" stroke-width="4" stroke-linecap="round"/>
+<circle cx="218.71795299502764" cy="639.9499999999999" r="7.8" fill="#142A40" stroke="none" stroke-width="1"/>
+<circle cx="218.71795299502764" cy="639.9499999999999" r="5.616" fill="#ECF2F7" stroke="none" stroke-width="1"/>
+<circle cx="218.71795299502764" cy="639.9499999999999" r="2.73" fill="#586E80" stroke="none" stroke-width="1"/>
+<circle cx="508.31795299502767" cy="639.9499999999999" r="7.8" fill="#142A40" stroke="none" stroke-width="1"/>
+<circle cx="508.31795299502767" cy="639.9499999999999" r="5.616" fill="#ECF2F7" stroke="none" stroke-width="1"/>
+<circle cx="508.31795299502767" cy="639.9499999999999" r="2.73" fill="#586E80" stroke="none" stroke-width="1"/>
+</g>
+<text x="63" y="380" font-size="15" font-weight="700" fill="#8B5304" text-anchor="start">7 L 曲柄</text>
+<text x="63" y="403" font-size="13" font-weight="500" fill="#536B7B" text-anchor="start">6 L 轴与两端圆眼</text>
+<text x="63" y="424" font-size="13" font-weight="500" fill="#536B7B" text-anchor="start">虚线为足踝轨迹</text>
+</g>
+<g id="status">
+<rect x="642" y="309" width="144" height="30" rx="15" fill="#E3F6F2" stroke="none"/>
+<circle cx="659" cy="324" r="4" fill="#007C6B" stroke="none" stroke-width="1"/>
+<text x="672" y="329" font-size="14" font-weight="650" fill="#006C62" text-anchor="start">双足支承</text>
+<text x="60" y="695" font-size="16" font-weight="550" fill="#142A40" text-anchor="start">曲柄  28°</text>
+<text x="187" y="695" font-size="16" font-weight="550" fill="#142A40" text-anchor="start">两轴平均高度  53.4 mm</text>
+<text x="418" y="695" font-size="16" font-weight="550" fill="#142A40" text-anchor="start">足板离地  0.0 mm</text>
+</g>
+<text x="667" y="694" fill="#536B7B" font-size="14" font-weight="600" text-anchor="start">前进</text>
+<line x1="709" y1="689" x2="764" y2="689" stroke="#6C8394" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="854" y1="348" x2="1220" y2="348" stroke="#DCE3EB" stroke-width="1"/>
+<text x="854" y="379" fill="#536B7B" font-size="16" font-weight="500" text-anchor="start">前后轴距</text>
+<text x="1220" y="379" fill="#142A40" font-size="20" font-weight="650" text-anchor="end">16 L  ·  128 mm</text>
+<line x1="854" y1="400" x2="1220" y2="400" stroke="#DCE3EB" stroke-width="1"/>
+<text x="854" y="431" fill="#536B7B" font-size="16" font-weight="500" text-anchor="start">曲柄半径</text>
+<text x="1220" y="431" fill="#142A40" font-size="20" font-weight="650" text-anchor="end">7 L  ·  56 mm</text>
+<line x1="854" y1="452" x2="1220" y2="452" stroke="#DCE3EB" stroke-width="1"/>
+<text x="854" y="483" fill="#536B7B" font-size="16" font-weight="500" text-anchor="start">机架底橇</text>
+<text x="1220" y="483" fill="#142A40" font-size="20" font-weight="650" text-anchor="end">20 × 6 L</text>
+<line x1="854" y1="504" x2="1220" y2="504" stroke="#DCE3EB" stroke-width="1"/>
+<text x="854" y="535" fill="#536B7B" font-size="16" font-weight="500" text-anchor="start">每圈理论步长</text>
+<text x="1220" y="535" fill="#8B5304" font-size="20" font-weight="650" text-anchor="end">109.74 mm</text>
+<rect x="850" y="568" width="374" height="133" rx="14" fill="#FFF5DE" stroke="none"/>
+<text x="870" y="600" fill="#8B5304" font-size="18" font-weight="700" text-anchor="start">尾拨何时能转向？</text>
+<text x="870" y="629" fill="#142A40" font-size="16" font-weight="500" text-anchor="start">双足撑高机身时，尾拨可能悬空。</text>
+<text x="870" y="654" fill="#142A40" font-size="16" font-weight="500" text-anchor="start">当底橇落地，尾拨扫过地面，</text>
+<text x="870" y="679" fill="#142A40" font-size="16" font-weight="500" text-anchor="start">就能把机尾推向一侧。</text>
+<text x="38" y="760" fill="#142A40" font-size="15" font-weight="700" text-anchor="start">重构依据</text>
+<text x="129" y="760" fill="#536B7B" font-size="15" font-weight="500" text-anchor="start">依作者的照片、轨迹图与公开演示推定孔距，未核对原 CAD。底橇、支架与尾拨按本模型补全。</text>
+<text x="38" y="791" fill="#142A40" font-size="15" font-weight="700" text-anchor="start">适用范围</text>
+<text x="129" y="791" fill="#536B7B" font-size="15" font-weight="500" text-anchor="start">每圈指曲柄一圈。步长来自平地无滑支承计算，实机受摩擦、结构间隙和负载影响。</text>
+<text x="1243" y="789" fill="#536B7B" font-size="14" font-weight="700" text-anchor="end" class="num" letter-spacing="2">TECHNIC   /   02</text>
+</svg></div>
+ <div class="controls" role="group" aria-label="步态控制">
+ <button id="play" type="button">播放</button>
+ <div class="control"><label for="angle">曲柄角</label><input type="range" id="angle" min="0" max="360" step=".1" value="28"><output id="angleView" for="angle"></output></div>
+ 
+ <div class="control"><label for="tail">尾轴角</label><input type="range" id="tail" min="0" max="360" step=".1" value="0"><output id="tailView" for="tail">0°</output></div>
+ <label class="auto"><input type="checkbox" id="auto" checked>自动拨尾</label>
+ <button id="home" type="button">复位</button>
+ </div>
+</main>
+<script>
+'use strict';
+const two=true,clr='#E79A10',light='#FFF5DE',accent='#8B5304';
+const $=id=>document.getElementById(id);
+const dark='#142A40', muted='#536B7B', mint='#007C6B',silver='#A4B7C6',slate='#586E80',white='#FFFFFF';
+const {PI,cos,sin,sqrt,atan2}=Math;
+const tau=PI*2;
+const line=(x,y,X,Y,c,w=1,opts='')=> '<line x1="'+x+'" y1="'+y+'" x2="'+X+'" y2="'+Y+'" stroke="'+c+'" stroke-width="'+w+'" stroke-linecap="round" '+opts+'/>';
+const box=(x,y,w,h,c,r=6,stroke='none')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+c+'" stroke="'+stroke+'"/>';
+const circle=(x,y,r,c,stroke='none',w=1)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="'+stroke+'" stroke-width="'+w+'"/>';
+const text=(x,y,s,n=16,c=dark,wt=550,al='start')=>'<text x="'+x+'" y="'+y+'" font-size="'+n+'" font-weight="'+wt+'" fill="'+c+'" text-anchor="'+al+'">'+s+'</text>';
+function arm(a,b,c,n,w=14,holes=true){
+ let r=line(...a,...b,dark,w+1.4)+line(...a,...b,c,w);
+ if(holes)for(let i=1;i<n;i++)r+=circle(a[0]+i*(b[0]-a[0])/n,a[1]+i*(b[1]-a[1])/n,.23*w,white,slate,.85);
+ return r;
+}
+const pin=(p,r=7)=>circle(...p,r,dark)+circle(...p,r*.72,'#ECF2F7')+circle(...p,r*.35,slate);
+function status(label,x,y,a,b){
+ $('status').innerHTML=box(642,309,144,30,'#E3F6F2',15)+circle(659,324,4,mint)+text(672,329,label,14,'#006C62',650)+text(60,695,'曲柄  '+Math.round(a)+'°',16)+text(187,695,(two?'两轴平均高度  ':'曲轴高度  ')+(x*8).toFixed(1)+' mm',16)+text(418,695,b+'  '+Math.max(0,y*8).toFixed(1)+' mm',16);
+}
+function biped(t,d){
+ const sc=18.1,x0=423,y0=649;
+ const F=-7*sin(t),V=-7*cos(t),sole=V-.5,front=F+10.45;
+ const phase=Math.max(0,Math.min(1,(t/tau-.4)*5));
+ const phi=$('auto').checked?tau*phase*phase*(3-2*phase):Number($('tail').value)*PI/180;
+ $('tail').value=phi*180/PI;$('tailView').value=Math.round(phi*180/PI)+'°';
+ const S=sin(phi),C=cos(phi);
+ let slope=0,u=-11.5,v=2.5*C+Math.min(-.45*S,1.45*S);
+ for(let [x,k] of [[-11.5,.45],[-11.327785,.415755],[-11.181805,.318195],[-11.084245,.172215],[-11.05,0]]){
+   for(let y of [-k,1+k]){
+     const z=y*S+2.5*C,need=Math.min((-1.9-z)/(10-x),(sole-z)/(front-x));
+     if(need>slope){slope=need;u=x;v=z}
+   }
+ }
+ const c=1/sqrt(1+slope*slope),s=c*slope,footgap=sole+1.9-(front-10)*slope;
+ const h=c*(1.9+10*slope-Math.min(0,footgap));
+ const up=footgap<0,P=X=>x0+X*sc,Z=z=>y0-(h+z)*sc;
+ let htm='';
+ // Envelope of each ankle viewed from the moving chassis centreline.
+ for(let x of [-8,8]){
+  let pts=[];
+  for(let j=0;j<=120;j++){
+   const p=tau*j/120, v=-7*cos(p);
+   pts.push(P(x-7*sin(p))+','+(y0-(Math.max(1.9,.5-v)+v)*sc));
+  }
+  htm+='<polyline points="'+pts.join(' ')+'" fill="none" stroke="#CBD6DF" stroke-width="1.7" stroke-dasharray="4 5"/>';
+ }
+ htm+=line(P(-8),380,P(8),380,'#6C8394',1.2,'marker-start="url(#arr)" marker-end="url(#arr)"');
+ for(let x of [-8,8]) htm+=line(P(x),373,P(x),Z(0),silver,1,'class="dashed"');
+ htm+=box(352,366,142,27,white,5)+text(423,385,'轴距 16 L',15,muted,600,'middle');
+ htm+='<g transform="rotate('+Math.atan(slope)*180/PI+' '+x0+' '+Z(0)+')">';
+ htm+=box(P(-10),Z(1.7),20*sc,3.6*sc,dark,5)+box(P(-10),Z(1.7),20*sc,2.65*sc,clr,5);
+ htm+=box(P(-6.5),Z(3.5),6.7*sc,2.6*sc,'#95A9B9',7,dark)+box(P(-5.8),Z(3.2),5.4*sc,2*sc,'#D5DFE6',5)+text(P(-3.1),Z(1.94),'PF  M',14,dark,700,'middle');
+ htm+=box(P(2.2),Z(4.04),7.8*sc,3.1*sc,dark,7)+box(P(2.7),Z(3.73),6.8*sc,2.4*sc,'#29455E',4)+text(P(6.1),Z(2.23),'BuWizz',15,white,600,'middle');
+ htm+=arm([P(-9.3),Z(0)],[P(9.3),Z(0)],slate,19,16);
+ // Tail shown in axial projection. At rest the tip points upwards.
+ const tailDown=slope>1e-9,tip=Z(v)+(v<0?-4:4);
+ htm+=line(P(-11.5),Z(0),P(-10),Z(0),dark,7)+line(P(-11.5),Z(0),P(u),tip,clr,9)+pin([P(-11.5),Z(0)],6)+circle(P(u),tip,4,tailDown?mint:dark);
+ htm+=line(P(-9.95),Z(-1.9)-2,P(9.95),Z(-1.9)-2,up?slate:mint,4);
+ for(let x of [-8,8]){
+  const a=[P(x),Z(0)],b=[P(x+F),Z(V)];
+  const near=k=>[P(x+F*k/7),Z(V*k/7)];
+  htm+=arm(a,b,clr,7,8,false)+line(...near(.8),...near(6.2),'#FFD876',2.5);
+  htm+=arm(a,near(1),slate,1,13,false)+arm(near(6),b,dark,1,13,false)+pin(a,8);
+ }
+ const left=P(F-10.5),right=P(F+11.5),center=Z(V);
+ htm+=box(left,center-.5*sc,22*sc,sc,dark,5);
+ for(let i=0;i<22;i++) htm+=circle(left+sc*(i+.5),center,4.3,'#C9D7E0');
+ htm+=line(left+4,center+sc*.5-2,right-4,center+sc*.5-2,up?mint:slate,4);
+ for(let x of [-8,8]) htm+=pin([P(x+F),center],7.8);
+ htm+='</g>';
+ htm+=text(63,380,'7 L 曲柄',15,accent,700)+text(63,403,'6 L 轴与两端圆眼',13,muted,500)+text(63,424,'虚线为足踝轨迹',13,muted,500);
+ $('motion').innerHTML=htm;status(tailDown?'尾拨触地':up?'双足支承':'底橇支承',h,h+c*sole-s*front,d,'足板离地');
+}
+function walker(t,d){
+ const sc=19.2,x0=510,y0=649;
+ function leg(side){
+  const C=[side*cos(t),-side*sin(t)];
+  const wx=2-C[0],wz=4-C[1],q=wx*wx+wz*wz,f=.5+6/q,g=sqrt(16/q-f*f);
+  const D=[wx*f-wz*g,wz*f+wx*g],T=[C[0]+D[0],C[1]+D[1]];
+  const e=[1-T[0]/2,2-T[1]/2],E=(a,t)=>[a[0]+t*e[0],a[1]+t*e[1]];
+  const A=E([C[0]-1.5*D[0],C[1]-1.5*D[1]],-1);
+  return {U:[2,4],C,T,B:E(C,2),K:E(C,-2),A,e,F:E(A,1),H:E(A,-1),low:A[1]-1.9*e[0]-2*Math.abs(e[1])};
+ }
+ const back=leg(1),front=leg(-1);
+ const h=-Math.min(back.low,front.low),left=back.low<front.low;
+ const X=x=>x0+x*sc,Z=z=>y0-(h+z)*sc;
+ let htm=line(248,367,248,632,'#DFE6EE');
+ htm+=text(72,383,'俯视触点',16,dark,650)+text(72,406,'绿色为支承足',14,muted);
+ htm+=box(102,445,95,51,'#DCE5EE',10)+line(113,470,185,470,'#A4B5C5',3);
+ for(let j of [-1,1]) for(let k of [-1,1]){
+  const x=149+46*j,y=470+40*k,active=(j*k<0)===left;
+  htm+=box(x-22,y-12,44,24,active?mint:'#DCE6EF',7)+text(x,y+5,(j>0?'前':'后')+(k>0?'右':'左'),12,active?white:muted,650,'middle');
+ }
+ htm+=line(94,543,186,543,'#6C8394',1.5,'marker-end="url(#arr)"');
+ htm+=line(78,581,102,581,clr,8)+text(115,586,'主腿与曲柄',14,muted);
+ htm+=line(78,614,102,614,slate,8)+text(115,619,'摇杆与连杆',14,muted);
+ for(let sign of [-1,1]) htm+=arm([X(sign*5),Z(0)],[X(sign*5+2),Z(4)],'#CAD6E0',4,13);
+ htm+=arm([X(-5),Z(0)],[X(5),Z(0)],'#A8BCCB',10,16)+arm([X(-3),Z(4)],[X(7),Z(4)],'#A8BCCB',10,15);
+ for(let sign of [-1,1]){
+  const v=sign===-1?back:front, P=p=>[X(5*sign+p[0]),Z(p[1])],O=P([0,0]);
+  const {U,C,T,B,K,A,e,F,H}=v;
+  const attached=h+v.low<1e-8;
+  htm+=circle(...O,sc,'none','#A8BCCB',1.25);
+  htm+=arm(P(U),P(B),slate,4,11)+arm(P(T),P(F),clr,10,13)+arm(P(K),P(H),slate,6,11);
+  htm+=arm(P(B),P(K),'#96B3CD',4,10)+arm(P(U),P(T),slate,2,12)+arm(O,P(C),clr,1,13);
+  const foot=P(A),deg=-atan2(e[1],e[0])*180/PI;
+  htm+='<g transform="translate('+foot[0]+' '+foot[1]+') rotate('+deg+')">';
+  htm+=box(-sc*2,-sc*.5,sc*4,sc*1.28,dark,5)+box(-sc*2,sc*.71,sc*4,1.19*sc,attached?mint:'#BACBD8',4);
+  htm+=line(-sc*1.8,sc*1.54,sc*1.8,sc*1.54,attached?'#84D7C3':'#DCE5ED',2);
+  htm+='</g>';
+  for(let p of [U,T,B,K,F,H])htm+=pin(P(p),5.2);
+  htm+=pin(O,6.4)+pin(P(C),5.5);
+ }
+ $('motion').innerHTML=htm;status(left?'前左＋后右':'前右＋后左',h,h+Math.max(back.low,front.low),d,'摆动足离地');
+}
+let run=false,clock=0,handle=0;
+function draw(v){let n=Number(v);(two?biped:walker)(n*PI/180,n);$('angle').value=n;$('angleView').value=Math.round(n)+'°'}
+function frame(t){if(!run)return;const old=Number($('angle').value);if(clock)draw((old+(t-clock)*.045)%360);clock=t;handle=requestAnimationFrame(frame)}
+function play(){run=!run;$('play').textContent=run?'暂停':'播放';clock=0;cancelAnimationFrame(handle);if(run)handle=requestAnimationFrame(frame)}
+$('play').onclick=play;
+document.addEventListener('visibilitychange',()=>{clock=0});
+$('angle').oninput=e=>{if(run)play();draw(e.target.value)};
+if(two){
+ $('tail').oninput=()=>{if(run)play();$('auto').checked=false;draw($('angle').value)};
+ $('auto').onchange=()=>draw($('angle').value)
+}
+$('home').onclick=()=>{if(run)play();if(two)$('auto').checked=true;draw(two?28:56)};
+draw(two?28:56);
+
+</script>
+</body>
+</html>

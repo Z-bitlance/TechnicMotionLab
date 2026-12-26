@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klann 长腿机械蜘蛛 V3 · DIY Walkers · 乐高科技组运动工坊</title><link rel="icon" href="../assets/icon.svg"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/notes.css"></head>
+<body><header class="notebar"><div class="wrap">
+<a href="../index.html#home" class="mark"><b>TECHNIC  /  运动工坊</b></a>
+<a href="../index.html#03">← 回到 Klann 八足蜘蛛</a>
+<a href="../index.html#lab">遥控试验</a>
+<a href="https://github.com/Z-bitlance/TechnicMotionLab" rel="noreferrer">GitHub ↗</a></div></header>
+<main class="wrap manual"><aside><details open><summary>工坊手册　/　09</summary><nav><a href="start.html">乐高科技组运动工坊</a><a href="physics.html">电机与接地模型</a><a href="benchfit.html">逐轴校正与跑偏试验</a><a href="pods.html">可拆装控制模块</a><a href="pods-dozer.html">四通道推土机装配</a><a href="pods-insect.html">六足机模块与线束</a><a href="car.html">01　遥控车底盘</a><a href="biped.html">02　双足行走器</a><a href="spider.html" aria-current="page">03　Klann 八足蜘蛛</a><a href="tracked.html">04　42065 履带赛车</a><a href="walker.html">05　Walker1 四足</a><a href="straight.html">06　直线连杆仪</a><a href="heli.html">07　42052 共轴直升机</a><a href="crane.html">08　42042 履带起重机</a><a href="bucket.html">09　42055 斗轮挖掘机</a><a href="dozer.html">11　8275 遥控推土机</a><a href="insect.html">12　Insect 六足步行机</a><a href="biped-drive.html">双足与四足的实时步态</a><a href="spider-drive.html">八足蜘蛛的实时步态</a><a href="dozer-tools.html">前铲与松土器</a><a href="catalog.html">32 份静态装配</a><a href="intake.html">如何读装配文件</a><a href="src-api.html">数据格式与下载</a></nav></details></aside>
+<article class="sheet"><div class="eyebrow">TECHNIC　/　FIELD NOTES　·　09</div>
+<h1>Klann 长腿机械蜘蛛 V3 · DIY Walkers</h1>
+<ul class="notetoc"><li><a href="#s0">看哪些传动细节</a></li><li><a href="#s1">原作和重构的边界</a></li><li><a href="#s2">运动求解</a></li><li><a href="#s3">验证与限制</a></li></ul><p class="minor">本章记录 Blender 工程的建模与核验过程。网页可查看影片、图解和数据，场景操作需在桌面工坊进行。</p><p><a href="../research/spider/Klann-drive-cycle.mp4">8 秒差速与单足联动</a> · <a href="../research/spider/Klann-cutaway.mp4">2 秒单圈拆看</a> · <a href="../research/spider/leg_motion.svg">连杆尺寸与足端轨迹</a> · <a href="../research/spider/contacts.svg">八足着地时序</a> · <a href="../research/spider/contacts.csv" download="">逐帧数据</a> · <a href="../research/spider/kinematics.json">验证结果</a></p>
+<p>两台 LEGO Power Functions M 电机各带一侧的四条腿。每侧的黄色 8 齿轮驱动灰色 40 齿轮，灰轮与两副相差半圈的黄绿色曲柄同轴。每副曲柄用一根销轴同时牵引前、后两根深灰耦杆。青色上下摇杆约束膝部，带黑色橡胶垫的足端沿封闭曲线摆动。</p>
+ <h2 id="s0">看哪些传动细节</h2>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>时刻或分组</th>
+<th>建议观察</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>第 1 帧与第 31 帧</td>
+<td>先由左外侧与右内侧四足着地。曲柄转半圈后，换成左内侧与右外侧四足着地。</td>
+</tr>
+<tr>
+<td>第 76 到 166 帧</td>
+<td>左路保持匀速，右路减速、反转再恢复。第 121 帧附近，两路曲柄转向相反。</td>
+</tr>
+<tr>
+<td>第 167 到 240 帧</td>
+<td>两路恢复同速。第 241 帧用于检查与第 1 帧衔接，播放范围为 1 到 240 帧，30 fps。</td>
+</tr>
+<tr>
+<td>01 至 03</td>
+<td>支架、电池与红外接收器、黄铜支杆。隐藏 01 可看清横向曲轴。</td>
+</tr>
+<tr>
+<td>04 和 05</td>
+<td>左右两套电机、轴套、减速齿轮与曲轴。每侧支架内有一根输入轴。</td>
+</tr>
+<tr>
+<td>06 至 13</td>
+<td>左内、左外、右内、右外四对足，均按前足、后足排序。拆看视频右图选用组 10 的右内前足。</td>
+</tr>
+</tbody></table></div>
+<p><a href="../research/spider/Klann-drive-cycle.mp4">8 秒视频</a>同步显示右路电机与曲柄的转速大小、步态方向及八足着地数量。进度条的橙色段是右路调速阶段。<a href="../research/spider/Klann-cutaway.mp4">2 秒视频</a>截取首个匀速周期。两段视频均从独立 Blender 文件渲染。左图保留传动链与曲柄，右图移去遮挡的外架和其他腿。橙色虚线分别表示曲柄销与足端中心相对机架的轨迹。</p>
+ <h2 id="s1">原作和重构的边界</h2>
+<div class="tableScroll"><table>
+<thead>
+<tr>
+<th>可查资料</th>
+<th>本模型的采用方式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a rel="noreferrer" target="_blank" href="https://www.diywalkers.com/klanns-spider-ev3-long-legs.html">DIY Walkers 长腿 V3 搭建页</a></td>
+<td>选作者的 Power Functions 版本。两台 8883 M 电机、下挂 8881 AA 电池盒、8884 红外接收器、四根外径 3/16 英寸且长 15 英寸的黄铜管，换算为 Ø4.7625 × 381 mm。作者手持的 8885 遥控器不在机架上，场景未建手柄。</td>
+</tr>
+<tr>
+<td><a rel="noreferrer" target="_blank" href="https://www.diywalkers.com/klann-linkage-optimizer.html">Klann 连杆优化器</a></td>
+<td>作者明确标出 V3 采用放大两倍的 4/4/7 三角形。照此使用 8/8/14 孔距的下腿三角形，15 孔胫梁的首尾间距为 14，折角约 28.96°。下摇杆采用搭建页可核对的 5 孔梁。</td>
+</tr>
+<tr>
+<td><a rel="noreferrer" target="_blank" href="https://makezine.com/article/technology/robotics/lego-mindstorms-trot-robots/">Ben Vagle 在 Make 的实机记录</a></td>
+<td>早期版本的内外腿组相差 180°。这里保留同侧反相，两路电机初相也错开 180°，形成交替支承。</td>
+</tr>
+<tr>
+<td><a rel="noreferrer" target="_blank" href="https://www.diywalkers.com/klanns-linkage-plans.html">早期 Klann 图纸</a>与<a rel="noreferrer" target="_blank" href="https://www.diywalkers.com/blog/frame-triangles-and-the-power-of-pythagoras">作者的框架几何笔记</a></td>
+<td>参考曲柄半径 3 个孔距的归一化方案及旧版上下支点高差 +7、−2。支点横坐标、其余孔位和侧向分层按本次闭环几何拟合。</td>
+</tr>
+<tr>
+<td><a rel="noreferrer" target="_blank" href="https://scratch.mit.edu/projects/197997463/">DIY Walkers 的公开 Scratch 优化器</a>及<a rel="noreferrer" target="_blank" href="https://www.diywalkers.com/python-linkage-simulator.html">Python 模拟器页面</a></td>
+<td>可供独立比较。原站部分大图与源码压缩包直连受限，未逐孔核对原版 CAD。未找到覆盖整机和全部图片的明确开源授权。此处保留资料链接、自编求解器与自绘图。</td>
+</tr>
+<tr>
+<td><a rel="noreferrer" target="_blank" href="https://brickexperimentchannel.wordpress.com/2025/09/28/5-lego-walkers/">Brick Experiment Channel 的另一款八足机</a>与<a rel="noreferrer" target="_blank" href="https://brickexperimentchannel.wordpress.com/wp-content/uploads/2025/09/walker_8_legged_klann_linkage.jpg">其连杆尺寸图</a></td>
+<td>作为不同尺寸与动力布局的对照资料，建模依据采用上述 DIY Walkers 长腿方案。</td>
+</tr>
+</tbody></table></div>
+<p><strong>本次重构的选择</strong>包括 8T 和 40T 的 5∶1 单级减速、两片 32449 薄梁拼成的曲柄片、6/8/10 孔距三角支架、黄铜管 0.4 mm 示意壁厚、定位环、橡胶垫、接线走向和配色。原作者搭建页还展示了用成对的 3×5 凸轮加强曲柄的做法。本文尺寸和运动数据来自公开说明、几何计算及场景回读，未进行实体测量。</p>
+<p>两台 8883 均按 LDraw 58120 的 59143c01 机身与 47157 旋转轴套拆分，电池盒和接收器使用 58119、58123，插头使用 58124c01。显示电线用四根并行曲线表示。电源、接收器和导线只展示外观与连接关系。</p>
+ <h2 id="s2">运动求解</h2>
+<p><img loading="lazy" src="../research/spider/leg_motion.svg" alt="单足机构与机架坐标系内的足迹"></p>
+<p>以机架 X 轴朝前，Y 轴朝左，Z 轴朝上。前足在 XZ 平面中用相邻轴孔间距作单位，1 L = 8 mm。后足对称布置，与前足共用曲柄销。下列编号对应上图和建模脚本。</p>
+<ol>
+<li>令曲轴中心 O = (0, 0)，固定支点 A = (3, 7)、B = (7, −2)。曲柄销 C = 3(cos θ, sin θ)。</li>
+<li>以 C、B 为圆心，分别取半径 7、4，在 C 指向 B 的左侧取交点 E。沿 CE 延长至膝点 K，EK = 6。</li>
+<li>以 A、K 为圆心，分别取半径 6、10，在 A 指向 K 的左侧取交点 H。沿 HK 延长至 D，KD = 8。将 KD 的单位向量顺时针转 arccos(7/8)，从 K 沿该方向走 14 个孔距到足端 F。</li>
+<li>电机与曲柄反向转动，演示转速分别为 150 和 30 rpm。8 齿轮初相偏移半个齿距，保证与 40 齿轮齿槽对应。每个整数帧重新求交并记录各刚体位姿。</li>
+<li>从八个足端的下凸包估计支承平面，再用实际橡胶垫网格修正接触高度。机架随步态起伏和倾斜，平面位置和航向保持不变。差速段演示两路电机的换向关系，未模拟整机滑转或转弯半径。</li>
+</ol>
+ <h2 id="s3">验证与限制</h2>
+<p><img loading="lazy" src="../research/spider/contacts.svg" alt="接触次序和支承边距"></p>
+<ul>
+<li>每圈按 0.1° 采样 3,600 个角度，前后两足均能闭合。机架坐标系中的前足中心轨迹跨度为水平 109.39 mm、竖向 44.61 mm。实际步长还会受到机架运动和脚底滑动影响。</li>
+<li>Blender 回读第 1 到 241 帧，每帧核对 124 处梁孔、足垫或曲柄位置。最大位置残差约 0.000216 mm，最大齿轮相位残差约 0.0000107 rad。这些数值用于检查计算和关键帧精度，实物装配误差另计。</li>
+<li>以足垫最低顶点离地小于 0.1 mm 判定接触。240 个播放帧中，165 帧四足着地，75 帧三足着地。第 98 帧，曲轴中心的竖直投影距近地顶点凸包边缘仅 0.53 mm。这个边距对判定阈值敏感，不能据此推断真实重心、负载或动态稳定性。</li>
+<li>对 135 个主要结构网格做包围盒筛选和 3,907 次三角网格相交检查，未发现意外穿插。销、轴、套筒、黄铜管、定制定位环、插头与线缆等配合件不在此筛查范围内。动画仅作运动学演示，未仿真扭矩、摩擦、弯曲、间隙或电控时延。</li>
+<li><a href="../research/spider/contacts.csv" download="">逐帧 CSV</a>中转速按本帧到下一帧的角度差计算，八足列为各足垫最低顶点到地面的毫米数。绝对值小于 0.001 mm 的微小负数来自浮点误差。</li>
+</ul>
+ 
+
+
+
+<footer class="spaced"><a href="biped.html">‹　02　双足行走器</a><a href="tracked.html">›　04　42065 履带赛车</a></footer></article></main>
+<script>
+const d=document.querySelector('aside details')
+if(innerWidth<860)d.open=false
+for(const img of document.querySelectorAll('article img')){
+ if(!img.closest('a')){let link=document.createElement('a');link.href=img.getAttribute('src');img.replaceWith(link);link.append(img)}
+}
+</script></body></html>

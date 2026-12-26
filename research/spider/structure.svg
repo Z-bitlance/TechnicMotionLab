@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="820" viewBox="0 0 1280 820" role="img" aria-labelledby="title desc">
+<title id="title">03 · Klann 八足蜘蛛结构卡</title>
+<desc id="desc">依据 DIY Walkers 长腿 V3 重构。两台 LEGO 8883 分别驱动一侧，八齿对四十齿，曲柄半径二十四毫米。左图为首帧右内前腿的精确闭环和一周足迹，右图列出模拟运动与尺寸。单击右上角可打开原作者的搭建页。</desc>
+<style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums} .en{font-family:"Arial",sans-serif} a:hover text{fill:#007572}</style>
+<rect x="0" y="0" width="1280" height="820" rx="20" fill="#F2F5F8" stroke="none" stroke-width="1"/>
+<rect x="36" y="32" width="34" height="22" rx="5" fill="#008B89" stroke="none" stroke-width="1"/>
+<text class="en" x="53.00" y="48.00" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">03</text>
+<text class="en" x="82.00" y="48.00" font-size="13" font-weight="700" fill="#536B7B" text-anchor="start" letter-spacing="1.15">TECHNIC MOTION LAB    /    KLANN SPIDER</text>
+<text x="36.00" y="96.00" font-size="32" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">Klann 八足蜘蛛</text>
+<text class="en" x="1242.00" y="52.00" font-size="16" font-weight="650" fill="#142A40" text-anchor="end" letter-spacing="0">DIY Walkers   ·   Klann’s Mechanical Spider V3</text>
+<a xlink:href="https://www.diywalkers.com/klanns-spider-ev3-long-legs.html" target="_blank">
+<text x="1242.00" y="87.00" font-size="15" font-weight="550" fill="#008B89" text-anchor="end" letter-spacing="0">长腿版搭建资料   ↗    diywalkers.com</text>
+</a>
+<rect x="36" y="124" width="1208" height="150" rx="20" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1"/>
+<rect x="36" y="294" width="774" height="428" rx="20" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1"/>
+<rect x="830" y="294" width="414" height="428" rx="20" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1"/>
+<text x="62.00" y="156.00" font-size="17" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">两路独立传动</text>
+<text x="1218.00" y="155.00" font-size="14" font-weight="450" fill="#536B7B" text-anchor="end" letter-spacing="0">一台电机带一侧四条腿</text>
+<rect x="66" y="192" width="66" height="42" rx="9" fill="#D4DEE6" stroke="#AABDC9" stroke-width="1"/>
+<rect x="66" y="209" width="66" height="25" rx="7" fill="#657C8C" stroke="none" stroke-width="1"/>
+<rect x="69" y="212" width="63" height="5" rx="0" fill="#657C8C" stroke="none" stroke-width="1"/>
+<rect x="119" y="190" width="14" height="46" rx="4" fill="#9CAEBB" stroke="none" stroke-width="1"/>
+<rect x="134" y="207" width="18" height="11" rx="2" fill="#F2A443" stroke="none" stroke-width="1"/>
+<circle cx="77.00" cy="201.00" r="4" fill="#A1B4C0" stroke="none" stroke-width="1"/>
+<circle cx="77.00" cy="201.00" r="2.6" fill="#F5F9FB" stroke="none" stroke-width="1"/>
+<circle cx="91.00" cy="201.00" r="4" fill="#A1B4C0" stroke="none" stroke-width="1"/>
+<circle cx="91.00" cy="201.00" r="2.6" fill="#F5F9FB" stroke="none" stroke-width="1"/>
+<path d="M79.00 217.00 L79.00 226.00" fill="none" stroke="#3C596B" stroke-width="2" stroke-linecap="round"/>
+<path d="M87.00 217.00 L87.00 226.00" fill="none" stroke="#3C596B" stroke-width="2" stroke-linecap="round"/>
+<path d="M95.00 217.00 L95.00 226.00" fill="none" stroke="#3C596B" stroke-width="2" stroke-linecap="round"/>
+<path d="M103.00 217.00 L103.00 226.00" fill="none" stroke="#3C596B" stroke-width="2" stroke-linecap="round"/>
+<path d="M111.00 217.00 L111.00 226.00" fill="none" stroke="#3C596B" stroke-width="2" stroke-linecap="round"/>
+<text class="en" x="169.00" y="209.00" font-size="22" font-weight="700" fill="#142A40" text-anchor="start" letter-spacing="0">2 × PF M</text>
+<text x="169.00" y="233.00" font-size="15" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">8883 电机</text>
+<path d="M290.00 214.00 L325.00 214.00" fill="none" stroke="#A4BAC6" stroke-width="2" stroke-linecap="round"/>
+<polyline points="319.00,209.00 325.00,214.00 319.00,219.00" fill="none" stroke="#A4BAC6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="364.80,212.01 365.05,212.75 368.73,212.90 368.73,215.10 365.05,215.25 364.80,215.99 364.45,216.68 366.95,219.39 365.39,220.95 362.68,218.45 361.99,218.80 361.25,219.05 361.10,222.73 358.90,222.73 358.75,219.05 358.01,218.80 357.32,218.45 354.61,220.95 353.05,219.39 355.55,216.68 355.20,215.99 354.95,215.25 351.27,215.10 351.27,212.90 354.95,212.75 355.20,212.01 355.55,211.32 353.05,208.61 354.61,207.05 357.32,209.55 358.01,209.20 358.75,208.95 358.90,205.27 361.10,205.27 361.25,208.95 361.99,209.20 362.68,209.55 365.39,207.05 366.95,208.61 364.45,211.32" fill="#D98A25" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="360.00" cy="214.00" r="2.3" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="435.20,214.00 435.19,214.99 438.75,215.96 438.60,217.81 434.93,218.21 434.79,219.19 434.62,220.17 437.99,221.69 437.56,223.49 433.87,223.31 433.58,224.26 433.25,225.20 436.34,227.22 435.63,228.93 432.02,228.18 431.58,229.07 431.12,229.95 433.85,232.43 432.88,234.01 429.43,232.70 428.86,233.51 428.27,234.31 430.57,237.19 429.37,238.60 426.17,236.76 425.48,237.48 424.76,238.17 426.60,241.37 425.19,242.57 422.31,240.27 421.51,240.86 420.70,241.43 422.01,244.88 420.43,245.85 417.95,243.12 417.07,243.58 416.18,244.02 416.93,247.63 415.22,248.34 413.20,245.25 412.26,245.58 411.31,245.87 411.49,249.56 409.69,249.99 408.17,246.62 407.19,246.79 406.21,246.93 405.81,250.60 403.96,250.75 402.99,247.19 402.00,247.20 401.01,247.19 400.04,250.75 398.19,250.60 397.79,246.93 396.81,246.79 395.83,246.62 394.31,249.99 392.51,249.56 392.69,245.87 391.74,245.58 390.80,245.25 388.78,248.34 387.07,247.63 387.82,244.02 386.93,243.58 386.05,243.12 383.57,245.85 381.99,244.88 383.30,241.43 382.49,240.86 381.69,240.27 378.81,242.57 377.40,241.37 379.24,238.17 378.52,237.48 377.83,236.76 374.63,238.60 373.43,237.19 375.73,234.31 375.14,233.51 374.57,232.70 371.12,234.01 370.15,232.43 372.88,229.95 372.42,229.07 371.98,228.18 368.37,228.93 367.66,227.22 370.75,225.20 370.42,224.26 370.13,223.31 366.44,223.49 366.01,221.69 369.38,220.17 369.21,219.19 369.07,218.21 365.40,217.81 365.25,215.96 368.81,214.99 368.80,214.00 368.81,213.01 365.25,212.04 365.40,210.19 369.07,209.79 369.21,208.81 369.38,207.83 366.01,206.31 366.44,204.51 370.13,204.69 370.42,203.74 370.75,202.80 367.66,200.78 368.37,199.07 371.98,199.82 372.42,198.93 372.88,198.05 370.15,195.57 371.12,193.99 374.57,195.30 375.14,194.49 375.73,193.69 373.43,190.81 374.63,189.40 377.83,191.24 378.52,190.52 379.24,189.83 377.40,186.63 378.81,185.43 381.69,187.73 382.49,187.14 383.30,186.57 381.99,183.12 383.57,182.15 386.05,184.88 386.93,184.42 387.82,183.98 387.07,180.37 388.78,179.66 390.80,182.75 391.74,182.42 392.69,182.13 392.51,178.44 394.31,178.01 395.83,181.38 396.81,181.21 397.79,181.07 398.19,177.40 400.04,177.25 401.01,180.81 402.00,180.80 402.99,180.81 403.96,177.25 405.81,177.40 406.21,181.07 407.19,181.21 408.17,181.38 409.69,178.01 411.49,178.44 411.31,182.13 412.26,182.42 413.20,182.75 415.22,179.66 416.93,180.37 416.18,183.98 417.07,184.42 417.95,184.88 420.43,182.15 422.01,183.12 420.70,186.57 421.51,187.14 422.31,187.73 425.19,185.43 426.60,186.63 424.76,189.83 425.48,190.52 426.17,191.24 429.37,189.40 430.57,190.81 428.27,193.69 428.86,194.49 429.43,195.30 432.88,193.99 433.85,195.57 431.12,198.05 431.58,198.93 432.02,199.82 435.63,199.07 436.34,200.78 433.25,202.80 433.58,203.74 433.87,204.69 437.56,204.51 437.99,206.31 434.62,207.83 434.79,208.81 434.93,209.79 438.60,210.19 438.75,212.04 435.19,213.01" fill="#008B89" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="422.65" cy="214.00" r="7.56" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="402.00" cy="234.65" r="7.56" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="381.35" cy="214.00" r="7.56" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="402.00" cy="193.35" r="7.56" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="402.00" cy="214.00" r="5" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<path d="M402.00 212.00 L402.00 216.00" fill="none" stroke="#008B89" stroke-width="2" stroke-linecap="round"/>
+<path d="M400.00 214.00 L404.00 214.00" fill="none" stroke="#008B89" stroke-width="2" stroke-linecap="round"/>
+<text x="459.00" y="209.00" font-size="21" font-weight="700" fill="#142A40" text-anchor="start" letter-spacing="0">8T → 40T</text>
+<text x="459.00" y="233.00" font-size="15" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">反向减速 5∶1</text>
+<path d="M580.00 214.00 L615.00 214.00" fill="none" stroke="#A4BAC6" stroke-width="2" stroke-linecap="round"/>
+<polyline points="609.00,209.00 615.00,214.00 609.00,219.00" fill="none" stroke="#A4BAC6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="678.00" cy="214.00" r="32" fill="none" stroke="#C8D8DC" stroke-width="1.5"/>
+<path d="M658.00 234.00 L678.00 214.00" fill="none" stroke="#485F71" stroke-width="10" stroke-linecap="round"/>
+<path d="M678.00 214.00 L698.00 194.00" fill="none" stroke="#008B89" stroke-width="10" stroke-linecap="round"/>
+<circle cx="658.00" cy="234.00" r="7" fill="#142A40" stroke="none" stroke-width="1"/>
+<circle cx="658.00" cy="234.00" r="3.4" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="678.00" cy="214.00" r="7" fill="#008B89" stroke="none" stroke-width="1"/>
+<circle cx="678.00" cy="214.00" r="3.4" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="698.00" cy="194.00" r="7" fill="#008B89" stroke="none" stroke-width="1"/>
+<circle cx="698.00" cy="194.00" r="3.4" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="733.00" y="209.00" font-size="20" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">双曲柄</text>
+<text x="733.00" y="233.00" font-size="15" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">内外错相 180°</text>
+<path d="M876.00 214.00 L911.00 214.00" fill="none" stroke="#A4BAC6" stroke-width="2" stroke-linecap="round"/>
+<polyline points="905.00,209.00 911.00,214.00 905.00,219.00" fill="none" stroke="#A4BAC6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="948.00" cy="202.00" r="7.5" fill="#008B89" stroke="#008B89" stroke-width="2"/>
+<circle cx="948.00" cy="202.00" r="2.25" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="948.00" cy="225.00" r="7.5" fill="#FFFFFF" stroke="#ABBFCA" stroke-width="2"/>
+<circle cx="968.00" cy="202.00" r="7.5" fill="#FFFFFF" stroke="#ABBFCA" stroke-width="2"/>
+<circle cx="968.00" cy="225.00" r="7.5" fill="#008B89" stroke="#008B89" stroke-width="2"/>
+<circle cx="968.00" cy="225.00" r="2.25" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="988.00" cy="202.00" r="7.5" fill="#008B89" stroke="#008B89" stroke-width="2"/>
+<circle cx="988.00" cy="202.00" r="2.25" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="988.00" cy="225.00" r="7.5" fill="#FFFFFF" stroke="#ABBFCA" stroke-width="2"/>
+<circle cx="1008.00" cy="202.00" r="7.5" fill="#FFFFFF" stroke="#ABBFCA" stroke-width="2"/>
+<circle cx="1008.00" cy="225.00" r="7.5" fill="#008B89" stroke="#008B89" stroke-width="2"/>
+<circle cx="1008.00" cy="225.00" r="2.25" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1041.00" y="209.00" font-size="20" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">八足交替支承</text>
+<text x="1041.00" y="233.00" font-size="15" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">左右差速可转向</text>
+<text x="62.00" y="334.00" font-size="20" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">右内前足的闭环</text>
+<text x="423.00" y="334.00" font-size="14" font-weight="450" fill="#536B7B" text-anchor="end" letter-spacing="0">首帧 · 侧视图</text>
+<path d="M447.00 319.00 L447.00 697.00" fill="none" stroke="#DCE3EB" stroke-width="1" stroke-linecap="round"/>
+<polygon points="124.00,502.00 162.10,413.10 212.90,527.40" fill="#EFF4F7" stroke="#C5D4DE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g stroke-dasharray="4 4">
+<circle cx="124.00" cy="502.00" r="38.1" fill="none" stroke="#B8CBD4" stroke-width="1.4"/>
+</g>
+<polygon points="375.92,656.66 375.99,657.37 376.01,658.05 376.00,658.70 375.93,659.31 375.83,659.89 375.68,660.44 375.49,660.96 375.26,661.45 374.99,661.91 374.68,662.35 374.33,662.76 373.94,663.14 373.52,663.51 373.06,663.84 372.56,664.16 372.03,664.45 371.46,664.73 370.87,664.98 370.24,665.21 369.58,665.43 368.90,665.63 368.18,665.82 367.44,665.98 366.67,666.14 365.87,666.27 365.05,666.40 364.21,666.51 363.34,666.61 362.45,666.70 361.54,666.77 360.61,666.84 359.66,666.89 358.69,666.94 357.69,666.98 356.69,667.00 355.66,667.03 354.61,667.04 353.55,667.04 352.48,667.04 351.38,667.03 350.28,667.02 349.15,667.00 348.02,666.98 346.87,666.95 345.70,666.92 344.53,666.88 343.34,666.85 342.13,666.80 340.92,666.76 339.69,666.71 338.45,666.66 337.20,666.61 335.94,666.56 334.67,666.50 333.39,666.45 332.10,666.39 330.79,666.34 329.48,666.28 328.16,666.22 326.83,666.17 325.49,666.11 324.14,666.06 322.79,666.00 321.42,665.95 320.05,665.90 318.67,665.84 317.28,665.80 315.89,665.75 314.48,665.70 313.07,665.66 311.66,665.61 310.23,665.57 308.81,665.54 307.37,665.50 305.93,665.47 304.48,665.44 303.03,665.41 301.58,665.38 300.11,665.36 298.65,665.34 297.18,665.32 295.71,665.30 294.23,665.29 292.75,665.28 291.26,665.27 289.78,665.26 288.29,665.26 286.80,665.26 285.30,665.26 283.81,665.26 282.31,665.27 280.82,665.28 279.32,665.29 277.82,665.31 276.32,665.32 274.83,665.34 273.33,665.36 271.84,665.38 270.35,665.40 268.86,665.43 267.37,665.46 265.89,665.48 264.40,665.51 262.93,665.54 261.46,665.58 259.99,665.61 258.53,665.64 257.07,665.68 255.62,665.71 254.18,665.75 252.75,665.79 251.32,665.82 249.90,665.86 248.50,665.90 247.10,665.93 245.71,665.97 244.33,666.00 242.97,666.04 241.61,666.07 240.27,666.11 238.95,666.14 237.64,666.17 236.34,666.20 235.06,666.22 233.79,666.25 232.54,666.27 231.31,666.29 230.10,666.31 228.90,666.33 227.73,666.34 226.57,666.35 225.44,666.36 224.32,666.36 223.23,666.36 222.16,666.36 221.12,666.35 220.10,666.34 219.10,666.32 218.13,666.30 217.18,666.27 216.26,666.24 215.37,666.21 214.50,666.17 213.66,666.12 212.85,666.07 212.06,666.01 211.31,665.94 210.59,665.87 209.89,665.79 209.23,665.70 208.59,665.61 207.99,665.51 207.41,665.40 206.87,665.28 206.36,665.15 205.87,665.02 205.42,664.88 205.01,664.72 204.62,664.56 204.26,664.39 203.94,664.21 203.64,664.03 203.38,663.83 203.15,663.62 202.94,663.40 202.77,663.18 202.63,662.94 202.52,662.69 202.44,662.44 202.38,662.17 202.36,661.89 202.36,661.61 202.39,661.31 202.45,661.01 202.54,660.69 202.65,660.37 202.79,660.03 202.96,659.69 203.15,659.34 203.37,658.98 203.61,658.61 203.87,658.23 204.16,657.84 204.48,657.45 204.81,657.04 205.17,656.63 205.55,656.21 205.96,655.78 206.38,655.35 206.83,654.91 207.30,654.46 207.78,654.00 208.29,653.54 208.82,653.07 209.37,652.59 209.93,652.11 210.52,651.62 211.13,651.13 211.75,650.63 212.39,650.12 213.06,649.61 213.74,649.10 214.43,648.57 215.15,648.05 215.88,647.52 216.63,646.98 217.40,646.44 218.18,645.89 218.98,645.34 219.80,644.78 220.64,644.22 221.49,643.65 222.36,643.08 223.24,642.50 224.14,641.92 225.06,641.34 225.99,640.75 226.93,640.15 227.90,639.55 228.87,638.95 229.87,638.34 230.88,637.73 231.90,637.11 232.93,636.49 233.98,635.86 235.05,635.22 236.13,634.59 237.22,633.94 238.32,633.29 239.44,632.64 240.56,631.98 241.70,631.32 242.86,630.65 244.02,629.98 245.19,629.30 246.37,628.62 247.57,627.93 248.77,627.24 249.98,626.55 251.20,625.85 252.42,625.14 253.65,624.43 254.89,623.72 256.13,623.01 257.38,622.29 258.63,621.57 259.89,620.84 261.15,620.12 262.41,619.39 263.67,618.66 264.93,617.93 266.19,617.20 267.45,616.47 268.71,615.74 269.97,615.01 271.23,614.28 272.48,613.56 273.72,612.84 274.96,612.12 276.20,611.41 277.43,610.70 278.65,610.00 279.86,609.31 281.07,608.63 282.27,607.95 283.46,607.28 284.64,606.63 285.81,605.98 286.97,605.35 288.13,604.73 289.27,604.13 290.40,603.54 291.52,602.96 292.63,602.41 293.73,601.87 294.82,601.35 295.91,600.85 296.98,600.37 298.04,599.92 299.10,599.48 300.14,599.07 301.18,598.68 302.21,598.32 303.24,597.99 304.26,597.68 305.27,597.40 306.28,597.15 307.29,596.92 308.29,596.73 309.29,596.57 310.30,596.43 311.30,596.34 312.30,596.27 313.30,596.24 314.31,596.24 315.32,596.27 316.33,596.35 317.35,596.46 318.38,596.60 319.41,596.79 320.46,597.01 321.51,597.27 322.57,597.57 323.64,597.91 324.72,598.29 325.81,598.71 326.91,599.17 328.02,599.68 329.15,600.23 330.29,600.82 331.43,601.45 332.59,602.13 333.77,602.85 334.95,603.61 336.14,604.42 337.34,605.27 338.55,606.16 339.77,607.09 341.00,608.07 342.23,609.08 343.46,610.13 344.70,611.23 345.94,612.35 347.17,613.52 348.41,614.72 349.64,615.94 350.86,617.20 352.08,618.49 353.28,619.80 354.47,621.13 355.65,622.48 356.81,623.84 357.95,625.22 359.07,626.61 360.17,628.01 361.24,629.40 362.28,630.80 363.30,632.19 364.28,633.58 365.24,634.95 366.16,636.31 367.04,637.65 367.89,638.98 368.70,640.28 369.48,641.55 370.21,642.80 370.90,644.02 371.55,645.21 372.16,646.36 372.72,647.48 373.24,648.57 373.72,649.62 374.15,650.63 374.54,651.60 374.88,652.54 375.18,653.44 375.43,654.30 375.64,655.12 375.80,655.91" fill="#FDF4E4" stroke="#D98A25" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="306.87,489.49 365.73,572.31 326.83,666.17" fill="#F2F8E1" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M143.05 469.00 L306.87 489.49" fill="none" stroke="#4C6477" stroke-width="10" stroke-linecap="round"/>
+<circle cx="155.65" cy="470.58" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="168.25" cy="472.16" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="180.86" cy="473.73" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="193.46" cy="475.31" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="206.06" cy="476.88" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="218.66" cy="478.46" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="231.26" cy="480.04" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="243.86" cy="481.61" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="256.47" cy="483.19" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="269.07" cy="484.76" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="281.67" cy="486.34" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="294.27" cy="487.91" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<path d="M162.10 413.10 L233.31 385.97" fill="none" stroke="#008B89" stroke-width="9" stroke-linecap="round"/>
+<circle cx="173.97" cy="408.58" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="185.84" cy="404.06" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="197.70" cy="399.53" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="209.57" cy="395.01" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="221.44" cy="390.49" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<path d="M212.90 527.40 L231.26 480.04" fill="none" stroke="#008B89" stroke-width="9" stroke-linecap="round"/>
+<circle cx="217.49" cy="515.56" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="222.08" cy="503.72" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="226.67" cy="491.88" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<path d="M233.31 385.97 L306.87 489.49" fill="none" stroke="#008B89" stroke-width="9" stroke-linecap="round"/>
+<circle cx="240.66" cy="396.32" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="248.02" cy="406.67" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="255.38" cy="417.02" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="262.73" cy="427.38" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="270.09" cy="437.73" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="277.45" cy="448.08" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="284.80" cy="458.43" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="292.16" cy="468.79" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="299.52" cy="479.14" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<path d="M306.87 489.49 L365.73 572.31" fill="none" stroke="#008B89" stroke-width="9" stroke-linecap="round"/>
+<circle cx="314.23" cy="499.84" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="321.59" cy="510.19" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="328.94" cy="520.55" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="336.30" cy="530.90" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="343.66" cy="541.25" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="351.02" cy="551.60" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="358.37" cy="561.96" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<path d="M365.73 572.31 L326.83 666.17" fill="none" stroke="#008B89" stroke-width="9" stroke-linecap="round"/>
+<circle cx="360.87" cy="584.04" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="356.00" cy="595.77" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="351.14" cy="607.50" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="346.28" cy="619.24" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="341.42" cy="630.97" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="336.56" cy="642.70" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="331.69" cy="654.43" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<path d="M306.87 489.49 L326.83 666.17" fill="none" stroke="#82B525" stroke-width="10" stroke-linecap="round"/>
+<circle cx="308.30" cy="502.11" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="309.73" cy="514.73" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="311.15" cy="527.35" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="312.58" cy="539.97" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="314.00" cy="552.59" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="315.43" cy="565.21" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="316.85" cy="577.83" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="318.28" cy="590.45" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="319.70" cy="603.07" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="321.13" cy="615.69" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="322.55" cy="628.31" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="323.98" cy="640.93" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="325.41" cy="653.55" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<path d="M124.00 502.00 L143.05 469.00" fill="none" stroke="#D98A25" stroke-width="10" stroke-linecap="round"/>
+<circle cx="130.35" cy="491.00" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="136.70" cy="480.00" r="1.72" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<circle cx="124.00" cy="502.00" r="5.8" fill="#FFFFFF" stroke="#142A40" stroke-width="2"/>
+<circle cx="124.00" cy="502.00" r="2.4" fill="#142A40" stroke="none" stroke-width="1"/>
+<circle cx="162.10" cy="413.10" r="5.8" fill="#FFFFFF" stroke="#142A40" stroke-width="2"/>
+<circle cx="162.10" cy="413.10" r="2.4" fill="#142A40" stroke="none" stroke-width="1"/>
+<circle cx="212.90" cy="527.40" r="5.8" fill="#FFFFFF" stroke="#142A40" stroke-width="2"/>
+<circle cx="212.90" cy="527.40" r="2.4" fill="#142A40" stroke="none" stroke-width="1"/>
+<circle cx="143.05" cy="469.00" r="5.8" fill="#FFFFFF" stroke="#142A40" stroke-width="2"/>
+<circle cx="143.05" cy="469.00" r="2.4" fill="#839CAA" stroke="none" stroke-width="1"/>
+<circle cx="231.26" cy="480.04" r="5.8" fill="#FFFFFF" stroke="#142A40" stroke-width="2"/>
+<circle cx="231.26" cy="480.04" r="2.4" fill="#839CAA" stroke="none" stroke-width="1"/>
+<circle cx="306.87" cy="489.49" r="5.8" fill="#FFFFFF" stroke="#142A40" stroke-width="2"/>
+<circle cx="306.87" cy="489.49" r="2.4" fill="#839CAA" stroke="none" stroke-width="1"/>
+<circle cx="233.31" cy="385.97" r="5.8" fill="#FFFFFF" stroke="#142A40" stroke-width="2"/>
+<circle cx="233.31" cy="385.97" r="2.4" fill="#839CAA" stroke="none" stroke-width="1"/>
+<circle cx="365.73" cy="572.31" r="5.8" fill="#FFFFFF" stroke="#142A40" stroke-width="2"/>
+<circle cx="365.73" cy="572.31" r="2.4" fill="#839CAA" stroke="none" stroke-width="1"/>
+<circle cx="326.83" cy="666.17" r="5.8" fill="#FFFFFF" stroke="#142A40" stroke-width="2"/>
+<circle cx="326.83" cy="666.17" r="2.4" fill="#839CAA" stroke="none" stroke-width="1"/>
+<circle cx="326.83" cy="666.17" r="11" fill="#142A40" stroke="none" stroke-width="1"/>
+<circle cx="326.83" cy="666.17" r="6" fill="#A2B7C3" stroke="none" stroke-width="1"/>
+<circle cx="326.83" cy="666.17" r="3" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text class="en" x="109.00" y="510.00" font-size="14" font-weight="700" fill="#142A40" text-anchor="middle" letter-spacing="0">O</text>
+<text class="en" x="150.10" y="404.10" font-size="14" font-weight="700" fill="#142A40" text-anchor="middle" letter-spacing="0">A</text>
+<text class="en" x="210.90" y="549.40" font-size="14" font-weight="700" fill="#142A40" text-anchor="middle" letter-spacing="0">B</text>
+<text class="en" x="129.05" y="461.00" font-size="14" font-weight="700" fill="#142A40" text-anchor="middle" letter-spacing="0">C</text>
+<text class="en" x="232.26" y="467.04" font-size="14" font-weight="700" fill="#142A40" text-anchor="middle" letter-spacing="0">E</text>
+<text class="en" x="322.87" y="485.49" font-size="14" font-weight="700" fill="#142A40" text-anchor="middle" letter-spacing="0">K</text>
+<text class="en" x="234.31" y="372.97" font-size="14" font-weight="700" fill="#142A40" text-anchor="middle" letter-spacing="0">H</text>
+<text class="en" x="382.73" y="575.31" font-size="14" font-weight="700" fill="#142A40" text-anchor="middle" letter-spacing="0">D</text>
+<text class="en" x="339.83" y="688.17" font-size="14" font-weight="700" fill="#142A40" text-anchor="middle" letter-spacing="0">F</text>
+<path d="M63.00 601.00 L81.00 601.00" fill="none" stroke="#D98A25" stroke-width="3" stroke-linecap="round"/>
+<text x="93.00" y="606.00" font-size="14" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">F 点轨迹</text>
+<text x="62.00" y="641.00" font-size="13" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">相对机架</text>
+<text x="62.00" y="663.00" font-size="13" font-weight="550" fill="#142A40" text-anchor="start" letter-spacing="0">水平 109.39 mm</text>
+<text x="62.00" y="685.00" font-size="13" font-weight="550" fill="#142A40" text-anchor="start" letter-spacing="0">竖向 44.61 mm</text>
+<text x="470.00" y="334.00" font-size="19" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">杆长与支点</text>
+<text class="en" x="786.00" y="333.00" font-size="14" font-weight="500" fill="#536B7B" text-anchor="end" letter-spacing="0">1 L = 8 mm</text>
+<rect x="471" y="364" width="4" height="15" rx="2" fill="#D98A25" stroke="none" stroke-width="1"/>
+<text x="485.00" y="377.00" font-size="15" font-weight="500" fill="#142A40" text-anchor="start" letter-spacing="0">曲柄  OC</text>
+<text x="785.00" y="377.00" font-size="15" font-weight="600" fill="#142A40" text-anchor="end" letter-spacing="0">3 L  ·  24 mm</text>
+<path d="M472.00 390.00 L785.00 390.00" fill="none" stroke="#ECF0F4" stroke-width="1" stroke-linecap="round"/>
+<rect x="471" y="404" width="4" height="15" rx="2" fill="#4C6477" stroke="none" stroke-width="1"/>
+<text x="485.00" y="417.00" font-size="15" font-weight="500" fill="#142A40" text-anchor="start" letter-spacing="0">耦杆  CE + EK</text>
+<text x="785.00" y="417.00" font-size="15" font-weight="600" fill="#142A40" text-anchor="end" letter-spacing="0">7 + 6 L  ·  104 mm</text>
+<path d="M472.00 430.00 L785.00 430.00" fill="none" stroke="#ECF0F4" stroke-width="1" stroke-linecap="round"/>
+<rect x="471" y="444" width="4" height="15" rx="2" fill="#008B89" stroke="none" stroke-width="1"/>
+<text x="485.00" y="457.00" font-size="15" font-weight="500" fill="#142A40" text-anchor="start" letter-spacing="0">下摇杆  BE</text>
+<text x="785.00" y="457.00" font-size="15" font-weight="600" fill="#142A40" text-anchor="end" letter-spacing="0">4 L  ·  32 mm</text>
+<path d="M472.00 470.00 L785.00 470.00" fill="none" stroke="#ECF0F4" stroke-width="1" stroke-linecap="round"/>
+<rect x="471" y="484" width="4" height="15" rx="2" fill="#008B89" stroke="none" stroke-width="1"/>
+<text x="485.00" y="497.00" font-size="15" font-weight="500" fill="#142A40" text-anchor="start" letter-spacing="0">上摇杆  AH</text>
+<text x="785.00" y="497.00" font-size="15" font-weight="600" fill="#142A40" text-anchor="end" letter-spacing="0">6 L  ·  48 mm</text>
+<path d="M472.00 510.00 L785.00 510.00" fill="none" stroke="#ECF0F4" stroke-width="1" stroke-linecap="round"/>
+<rect x="471" y="524" width="4" height="15" rx="2" fill="#008B89" stroke="none" stroke-width="1"/>
+<text x="485.00" y="537.00" font-size="15" font-weight="500" fill="#142A40" text-anchor="start" letter-spacing="0">股梁  HK</text>
+<text x="785.00" y="537.00" font-size="15" font-weight="600" fill="#142A40" text-anchor="end" letter-spacing="0">10 L  ·  80 mm</text>
+<path d="M472.00 550.00 L785.00 550.00" fill="none" stroke="#ECF0F4" stroke-width="1" stroke-linecap="round"/>
+<rect x="471" y="564" width="4" height="15" rx="2" fill="#82B525" stroke="none" stroke-width="1"/>
+<text x="485.00" y="577.00" font-size="15" font-weight="500" fill="#142A40" text-anchor="start" letter-spacing="0">膝部  KD / DF / KF</text>
+<text x="785.00" y="577.00" font-size="15" font-weight="600" fill="#142A40" text-anchor="end" letter-spacing="0">8 / 8 / 14 L</text>
+<rect x="470" y="604" width="316" height="94" rx="10" fill="#F2F6F8" stroke="none" stroke-width="1"/>
+<text x="486.00" y="629.00" font-size="14" font-weight="600" fill="#142A40" text-anchor="start" letter-spacing="0">以曲轴 O 为原点，单位为孔距</text>
+<text class="en" x="486.00" y="654.00" font-size="15" font-weight="600" fill="#142A40" text-anchor="start" letter-spacing="0">A = (3, 7)</text>
+<text class="en" x="605.00" y="654.00" font-size="15" font-weight="600" fill="#142A40" text-anchor="start" letter-spacing="0">B = (7, −2)</text>
+<text x="486.00" y="679.00" font-size="14" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">前后足共用曲柄销 C。</text>
+<text x="855.00" y="334.00" font-size="20" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">整机与步态</text>
+<text x="856.00" y="377.00" font-size="15" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">黄铜支杆</text>
+<text x="1217.00" y="377.00" font-size="16" font-weight="600" fill="#142A40" text-anchor="end" letter-spacing="0">4 × Ø4.76 × 381 mm</text>
+<path d="M856.00 390.00 L1218.00 390.00" fill="none" stroke="#ECF0F4" stroke-width="1" stroke-linecap="round"/>
+<text x="856.00" y="417.00" font-size="15" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">演示转速</text>
+<text x="1217.00" y="417.00" font-size="16" font-weight="600" fill="#142A40" text-anchor="end" letter-spacing="0">150 → 30 rpm</text>
+<path d="M856.00 430.00 L1218.00 430.00" fill="none" stroke="#ECF0F4" stroke-width="1" stroke-linecap="round"/>
+<text x="856.00" y="457.00" font-size="15" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">曲轴离地高度</text>
+<text x="1217.00" y="457.00" font-size="16" font-weight="600" fill="#142A40" text-anchor="end" letter-spacing="0">106 至 111 mm</text>
+<path d="M856.00 470.00 L1218.00 470.00" fill="none" stroke="#ECF0F4" stroke-width="1" stroke-linecap="round"/>
+<text x="856.00" y="497.00" font-size="15" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">曲柄每圈行程</text>
+<text x="1217.00" y="497.00" font-size="16" font-weight="600" fill="#142A40" text-anchor="end" letter-spacing="0">约 228 mm</text>
+<path d="M856.00 510.00 L1218.00 510.00" fill="none" stroke="#ECF0F4" stroke-width="1" stroke-linecap="round"/>
+<text x="856.00" y="537.00" font-size="15" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">平地扫掠包络</text>
+<text x="1217.00" y="537.00" font-size="16" font-weight="600" fill="#142A40" text-anchor="end" letter-spacing="0">约 365 × 392 × 220 mm</text>
+<path d="M856.00 550.00 L1218.00 550.00" fill="none" stroke="#ECF0F4" stroke-width="1" stroke-linecap="round"/>
+<text x="856.00" y="577.00" font-size="15" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">满装质量估计</text>
+<text x="1217.00" y="577.00" font-size="16" font-weight="600" fill="#142A40" text-anchor="end" letter-spacing="0">724 g · 含 6 节 AA</text>
+<rect x="854" y="604" width="366" height="94" rx="10" fill="#E5F6F5" stroke="none" stroke-width="1"/>
+<text x="871.00" y="631.00" font-size="16" font-weight="650" fill="#007472" text-anchor="start" letter-spacing="0">八个足垫逐点求解</text>
+<text x="871.00" y="655.00" font-size="14" font-weight="500" fill="#142A40" text-anchor="start" letter-spacing="0">直行时，曲柄每半圈交换支撑足。</text>
+<text x="871.00" y="677.00" font-size="14" font-weight="500" fill="#142A40" text-anchor="start" letter-spacing="0">转向时，左右电机可独立减速和反转。</text>
+<circle cx="43.00" cy="757.00" r="4.3" fill="#008B89" stroke="none" stroke-width="1"/>
+<text x="57.00" y="763.00" font-size="15" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">原作依据</text>
+<text x="149.00" y="763.00" font-size="15" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">双 M 电机、AA 电池盒、红外接收器、黄铜支杆和 8 / 8 / 14 下腿三角形。</text>
+<circle cx="43.00" cy="790.00" r="4.3" fill="#D98A25" stroke="none" stroke-width="1"/>
+<text x="57.00" y="796.00" font-size="15" font-weight="650" fill="#142A40" text-anchor="start" letter-spacing="0">重构与估算</text>
+<text x="149.00" y="796.00" font-size="15" font-weight="500" fill="#536B7B" text-anchor="start" letter-spacing="0">齿轮选型与支点位置按闭环拟合。包络、步长和质量来自计算，未进行实机测量。</text>
+<a xlink:href="../../notes/spider-drive.html" target="_blank">
+<text x="1242.00" y="795.00" font-size="15" font-weight="600" fill="#008B89" text-anchor="end" letter-spacing="0">运动核验  ↗</text>
+</a>
+</svg>

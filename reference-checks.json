@@ -1,0 +1,201 @@
+{
+  "scenes": 32,
+  "sets": 26,
+  "motors": 65,
+  "LDraw_mesh_instances": 51240,
+  "external_dependencies": 0,
+  "results": [
+    {
+      "key": "R01",
+      "motor_meshes": 2,
+      "LDraw_mesh_instances": 389,
+      "status": "PASS"
+    },
+    {
+      "key": "R02",
+      "motor_meshes": 2,
+      "LDraw_mesh_instances": 421,
+      "status": "PASS"
+    },
+    {
+      "key": "R03",
+      "motor_meshes": 2,
+      "LDraw_mesh_instances": 140,
+      "status": "PASS"
+    },
+    {
+      "key": "R04",
+      "motor_meshes": 2,
+      "LDraw_mesh_instances": 504,
+      "status": "PASS"
+    },
+    {
+      "key": "R05",
+      "motor_meshes": 1,
+      "LDraw_mesh_instances": 2090,
+      "status": "PASS"
+    },
+    {
+      "key": "R06",
+      "motor_meshes": 1,
+      "LDraw_mesh_instances": 1661,
+      "status": "PASS"
+    },
+    {
+      "key": "R07",
+      "motor_meshes": 4,
+      "LDraw_mesh_instances": 1398,
+      "status": "PASS"
+    },
+    {
+      "key": "R08",
+      "motor_meshes": 1,
+      "LDraw_mesh_instances": 1257,
+      "status": "PASS"
+    },
+    {
+      "key": "R09",
+      "motor_meshes": 4,
+      "LDraw_mesh_instances": 1569,
+      "status": "PASS"
+    },
+    {
+      "key": "R10",
+      "motor_meshes": 1,
+      "LDraw_mesh_instances": 1401,
+      "status": "PASS"
+    },
+    {
+      "key": "R11",
+      "motor_meshes": 1,
+      "LDraw_mesh_instances": 1238,
+      "status": "PASS"
+    },
+    {
+      "key": "R12",
+      "motor_meshes": 1,
+      "LDraw_mesh_instances": 2823,
+      "status": "PASS"
+    },
+    {
+      "key": "R13",
+      "motor_meshes": 1,
+      "LDraw_mesh_instances": 2683,
+      "status": "PASS"
+    },
+    {
+      "key": "R14",
+      "motor_meshes": 1,
+      "LDraw_mesh_instances": 1041,
+      "status": "PASS"
+    },
+    {
+      "key": "R15",
+      "motor_meshes": 1,
+      "LDraw_mesh_instances": 1978,
+      "status": "PASS"
+    },
+    {
+      "key": "R16",
+      "motor_meshes": 1,
+      "LDraw_mesh_instances": 3838,
+      "status": "PASS"
+    },
+    {
+      "key": "R17",
+      "motor_meshes": 2,
+      "LDraw_mesh_instances": 365,
+      "status": "PASS"
+    },
+    {
+      "key": "R18",
+      "motor_meshes": 1,
+      "LDraw_mesh_instances": 1099,
+      "status": "PASS"
+    },
+    {
+      "key": "R19",
+      "motor_meshes": 2,
+      "LDraw_mesh_instances": 1953,
+      "status": "PASS"
+    },
+    {
+      "key": "R20",
+      "motor_meshes": 1,
+      "LDraw_mesh_instances": 1044,
+      "status": "PASS"
+    },
+    {
+      "key": "R21",
+      "motor_meshes": 1,
+      "LDraw_mesh_instances": 4101,
+      "status": "PASS"
+    },
+    {
+      "key": "R22",
+      "motor_meshes": 2,
+      "LDraw_mesh_instances": 330,
+      "status": "PASS"
+    },
+    {
+      "key": "R23",
+      "motor_meshes": 3,
+      "LDraw_mesh_instances": 949,
+      "status": "PASS"
+    },
+    {
+      "key": "R24",
+      "motor_meshes": 7,
+      "LDraw_mesh_instances": 4146,
+      "status": "PASS"
+    },
+    {
+      "key": "R25",
+      "motor_meshes": 2,
+      "LDraw_mesh_instances": 461,
+      "status": "PASS"
+    },
+    {
+      "key": "R26",
+      "motor_meshes": 1,
+      "LDraw_mesh_instances": 2138,
+      "status": "PASS"
+    },
+    {
+      "key": "R27",
+      "motor_meshes": 3,
+      "LDraw_mesh_instances": 3288,
+      "status": "PASS"
+    },
+    {
+      "key": "R28",
+      "motor_meshes": 2,
+      "LDraw_mesh_instances": 369,
+      "status": "PASS"
+    },
+    {
+      "key": "R29",
+      "motor_meshes": 3,
+      "LDraw_mesh_instances": 2141,
+      "status": "PASS"
+    },
+    {
+      "key": "R30",
+      "motor_meshes": 4,
+      "LDraw_mesh_instances": 3870,
+      "status": "PASS"
+    },
+    {
+      "key": "R31",
+      "motor_meshes": 2,
+      "LDraw_mesh_instances": 380,
+      "status": "PASS"
+    },
+    {
+      "key": "R32",
+      "motor_meshes": 3,
+      "LDraw_mesh_instances": 175,
+      "status": "PASS"
+    }
+  ]
+}

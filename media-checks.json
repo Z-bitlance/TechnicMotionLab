@@ -1,0 +1,312 @@
+{
+  "format": "H.264 • MP4",
+  "frames": 10470,
+  "files": [
+    {
+      "path": "motion/00.mp4",
+      "size": 2890139,
+      "width": 1600,
+      "height": 1000,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "2ab9e30adca8fb9183399c13a1c0e91997b06976289da2b851acb8602dfbb144"
+    },
+    {
+      "path": "motion/01.mp4",
+      "size": 1574247,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "2e81a94528c6eeb2d5dd524fcf08658512783013f27ddd3e94e4af35c764a62f"
+    },
+    {
+      "path": "motion/02.mp4",
+      "size": 1501650,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "c1b5a5affd7202b939126f74c5ab1c7b924c2a197521c04f5c904153643b28fd"
+    },
+    {
+      "path": "motion/03.mp4",
+      "size": 2883768,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "5f0439e53b7e55d52783d8c4fe59efd4aac79c0dd489f546773f57fe9cdd3ba7"
+    },
+    {
+      "path": "motion/04.mp4",
+      "size": 2009596,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "13b9fcda02a0ec8ee1557e3127f351f9b5de01cc58c74ebce93ff67435afedd3"
+    },
+    {
+      "path": "motion/05.mp4",
+      "size": 1692567,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "7c32de13425ee1c9519314890cb7f575a44141800f8f81adc6d85e3883487059"
+    },
+    {
+      "path": "motion/06.mp4",
+      "size": 1266444,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "fff0bc241594f92e14e9e9fd866eb2c28e17df17258408238a81619d6612dcb6"
+    },
+    {
+      "path": "motion/07.mp4",
+      "size": 1793963,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "c1bfc6738fa135439964d6f4791bb28b496a6bdb53b26b14e1ec86e759661c6b"
+    },
+    {
+      "path": "motion/08.mp4",
+      "size": 1494499,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "24b47ff278f594899e9f20c0b5b9d6ce5d27a21da4b549aba53f303a904222e8"
+    },
+    {
+      "path": "motion/09.mp4",
+      "size": 2366642,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "12c1fe0d35d786dc3ac52f1d9dcd5af322159825b7864a1b03154968e910f325"
+    },
+    {
+      "path": "motion/10.mp4",
+      "size": 2765313,
+      "width": 1600,
+      "height": 1000,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "c884cdb28b763ab042f6f35250af31c9ed3ba8d60872707fee2fc265fa27ea4f"
+    },
+    {
+      "path": "motion/11.mp4",
+      "size": 2159379,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "8963ee6af951c7f3164f8b62b15182f51023f08a44037b95c258ae69cd61e43e"
+    },
+    {
+      "path": "motion/12.mp4",
+      "size": 2000922,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "0bc95c3748dde0d88dd9bc26d8f9aa2a7b190146aca4e0c707e17c8d050e798d"
+    },
+    {
+      "path": "motion/20.mp4",
+      "size": 2904165,
+      "width": 1600,
+      "height": 1000,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "645f60c5d0a365c242adaa0dac08792023a25252c34c51b8c9b7988ff17e6c20"
+    },
+    {
+      "path": "research/car/RC-drivetrain.mp4",
+      "size": 3209986,
+      "width": 1600,
+      "height": 900,
+      "fps": 60.0,
+      "frames": 480,
+      "sha256": "30c36e133cf6a9d98e5187cf5033bc968c9ae21268bfd43a0c3f81346639a455"
+    },
+    {
+      "path": "research/dozer/Drive-cutaway.mp4",
+      "size": 6739792,
+      "width": 1600,
+      "height": 900,
+      "fps": 30.0,
+      "frames": 930,
+      "sha256": "c3df0142b428cbd9998273113236c6694fdbb4612e7320013a6e742c7ee376e4"
+    },
+    {
+      "path": "research/spider/Klann-cutaway.mp4",
+      "size": 488320,
+      "width": 1600,
+      "height": 900,
+      "fps": 30.0,
+      "frames": 60,
+      "sha256": "ef646875b67eeb7e4ac209b75bfba384672181b0a296d721468d88474ec87ed0"
+    },
+    {
+      "path": "research/spider/Klann-drive-cycle.mp4",
+      "size": 2041774,
+      "width": 1600,
+      "height": 900,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "a5cae097177df32c37dca9edfee4c84ccbf7bc4e9388697929d2f21ad7fd0fb0"
+    },
+    {
+      "path": "tour.mp4",
+      "size": 17376310,
+      "width": 1600,
+      "height": 900,
+      "fps": 30.0,
+      "frames": 1800,
+      "sha256": "e30ad1ef0845732a4c5d3496f27403e06b71e2b3ae24609a09d2c379eaa62f2e"
+    },
+    {
+      "path": "trials/01.mp4",
+      "size": 2225407,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "e75b69c95902b3843812fdf4334ee8fdabe06a2a9e74dfea059bf1dec1200fe8"
+    },
+    {
+      "path": "trials/02.mp4",
+      "size": 2222657,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "9bd15374fc2ec5e41d0498a724d3736100d3df0e3d4fb81a80afe67e4ef3b1f2"
+    },
+    {
+      "path": "trials/03.mp4",
+      "size": 3236213,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "62f0298b8485c3407644b4f221e31f85663e7880acdebac8291fb7d1845d4ebf"
+    },
+    {
+      "path": "trials/04.mp4",
+      "size": 3172455,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "59573d78ac750b3743ef5ad82a360eecebb078e6780f17755b918c3339ba70d6"
+    },
+    {
+      "path": "trials/05.mp4",
+      "size": 2344922,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "36b96f4d6cb3b7c8794e3d3cd5240b76bd14ca84e2749eeec50c601422e1454d"
+    },
+    {
+      "path": "trials/06.mp4",
+      "size": 1329541,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "4d5dfed6586fa7d9019fc07ac223ec4d7d29e67441f53106453e9b14df3204b1"
+    },
+    {
+      "path": "trials/07.mp4",
+      "size": 2023318,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "dc931e1ffbc11fc4b5265908edfb3dace49e7d9043120f9d351e9493b4a5b1de"
+    },
+    {
+      "path": "trials/08.mp4",
+      "size": 1647186,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "f9c5ae57cc08597e19ca33b52d7e63235c78517157f36dba14f312803f01b2df"
+    },
+    {
+      "path": "trials/09.mp4",
+      "size": 2193265,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "ffd019ed595b6b102c4f01706c02c7a53ba73fd79c4241ef051956c1edafebb0"
+    },
+    {
+      "path": "trials/11.mp4",
+      "size": 2946396,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "503443dc74a93443fe0ba0135dbdd21de84c27b2600b3ff3fe543d552a866c22"
+    },
+    {
+      "path": "trials/12.mp4",
+      "size": 2568623,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "91aef049edacf705477643fa73126e75af3ad75ae30972b4a96d305aed227481"
+    },
+    {
+      "path": "trials/13.mp4",
+      "size": 2598762,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "63bea7856f70ae758809fc03158bdf541b263ae3e45f3ff6122d1f20514deab1"
+    },
+    {
+      "path": "trials/14.mp4",
+      "size": 3057636,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "30fabb3f29e1ca71a1190e859212c2b179050be4bb470409f1a31b3d51676353"
+    },
+    {
+      "path": "trials/15.mp4",
+      "size": 2645361,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "115866c77d245a156421f18e834a872b3a7a142910819bd9f5b6b5ea4addf14e"
+    },
+    {
+      "path": "trials/16.mp4",
+      "size": 2161927,
+      "width": 1280,
+      "height": 800,
+      "fps": 30.0,
+      "frames": 240,
+      "sha256": "954b876770e73881161314bcaae70db8a28db2d7bb8c63dd570efea530352b89"
+    }
+  ]
+}

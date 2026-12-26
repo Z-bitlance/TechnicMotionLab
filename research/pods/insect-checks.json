@@ -1,0 +1,129 @@
+{
+  "input": "dynamic.blend",
+  "blender": "5.3.1",
+  "autoexec": false,
+  "support": "12  机身 · 三组支承",
+  "coarse_threshold_mm": 0.024,
+  "controller": {
+    "RF": {
+      "objects": 25,
+      "mass_g": 67.0,
+      "removed_g": 192.0,
+      "body_mm": [
+        64.0,
+        32.0,
+        30.4
+      ],
+      "max_mount_error_mm": 1.52587890625e-05,
+      "routes": {
+        "A": {
+          "strand_spacing_mm": 1.127034,
+          "bend_radius_mm": 3.46224,
+          "guide_clearance_lower_bound_mm": 0.4667,
+          "length_mm": 168.63
+        },
+        "B": {
+          "strand_spacing_mm": 1.127034,
+          "bend_radius_mm": 3.46224,
+          "guide_clearance_lower_bound_mm": 0.4667,
+          "length_mm": 168.63
+        },
+        "C": {
+          "strand_spacing_mm": 1.127041,
+          "bend_radius_mm": 3.26322,
+          "guide_clearance_lower_bound_mm": 0.4667,
+          "length_mm": 120.665
+        },
+        "D": {
+          "strand_spacing_mm": 1.127041,
+          "bend_radius_mm": 3.26322,
+          "guide_clearance_lower_bound_mm": 0.4667,
+          "length_mm": 120.665
+        }
+      }
+    },
+    "ESP": {
+      "objects": 27,
+      "mass_g": 71.0,
+      "removed_g": 192.0,
+      "body_mm": [
+        64.0,
+        32.0,
+        31.2
+      ],
+      "max_mount_error_mm": 1.52587890625e-05,
+      "routes": {
+        "A": {
+          "strand_spacing_mm": 1.129574,
+          "bend_radius_mm": 27.291,
+          "guide_clearance_lower_bound_mm": 0.856,
+          "length_mm": 106.391
+        },
+        "B": {
+          "strand_spacing_mm": 1.129574,
+          "bend_radius_mm": 27.291,
+          "guide_clearance_lower_bound_mm": 0.856,
+          "length_mm": 106.391
+        }
+      },
+      "lid_samples": {
+        "A": 101,
+        "B": 101
+      }
+    }
+  },
+  "removed": [
+    "12  8881 · AA 电池盒  ·  58119",
+    "12  8881 · PF 插头  ·  58124c01",
+    "12  L → 8881 · 线芯 1",
+    "12  L → 8881 · 线芯 2",
+    "12  L → 8881 · 线芯 3",
+    "12  L → 8881 · 线芯 4"
+  ],
+  "retained_pin_lines": [
+    634,
+    635,
+    636,
+    637,
+    638,
+    639
+  ],
+  "retained_beam_lines": [
+    641,
+    642
+  ],
+  "dock_origin_L": [
+    8.0,
+    0.0,
+    4.820000171661377
+  ],
+  "frames": 241,
+  "static_meshes": 232,
+  "moving_meshes": 411,
+  "assignments": 6,
+  "sign_combinations": 12,
+  "wire_diameter_mm": 0.868,
+  "vertical_withdrawal_clear": [
+    "RF",
+    "ESP"
+  ],
+  "broad_tests": 5361282,
+  "narrow_candidates": 42,
+  "mount_error_L": 2.86102294921875e-06,
+  "expected_contacts": {
+    "8881 retained pin": 12,
+    "motor cable socket": 6
+  },
+  "unexpected_contacts": [],
+  "post_reload_assignments": 6,
+  "live_clone": {
+    "module_selections": 6,
+    "port_selections": 18,
+    "motor_and_handset_trials": 36,
+    "total_mass_g": {
+      "RF": 525.0,
+      "ESP": 529.0
+    },
+    "untouched_originals": 688
+  }
+}

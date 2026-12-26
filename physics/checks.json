@@ -1,0 +1,115 @@
+{
+  "calibration": {
+    "M": {
+      "anchors": 5,
+      "absolute_error": 5.551115123125783e-17,
+      "curve_samples": 9100
+    },
+    "L": {
+      "anchors": 6,
+      "absolute_error": 5.684341886080802e-14,
+      "curve_samples": 9100
+    },
+    "XL": {
+      "anchors": 5,
+      "absolute_error": 1.7763568394002505e-15,
+      "curve_samples": 9100
+    }
+  },
+  "solver_Hz": 240,
+  "bus": {
+    "stress_cases": 16896,
+    "max_iterations": 18,
+    "mean_iterations": 4.092684659090909,
+    "worst_error_V": 1.9285994738993395e-06
+  },
+  "servo": {
+    "samples": [
+      {
+        "travel_deg": 90,
+        "torque_Ncm": 0.0,
+        "first_motion_s": 0.12083333333333333,
+        "travel_including_delay_s": 0.2375,
+        "public_approx_s": 0.25,
+        "peak_A": 0.18,
+        "back_driven": false
+      },
+      {
+        "travel_deg": 180,
+        "torque_Ncm": 0.0,
+        "first_motion_s": 0.12083333333333333,
+        "travel_including_delay_s": 0.35833333333333334,
+        "public_approx_s": 0.36,
+        "peak_A": 0.18,
+        "back_driven": false
+      },
+      {
+        "travel_deg": 180,
+        "torque_Ncm": 8.5,
+        "first_motion_s": 0.12083333333333333,
+        "travel_including_delay_s": 0.39166666666666666,
+        "public_approx_s": null,
+        "peak_A": 0.6007500000000001,
+        "back_driven": false
+      },
+      {
+        "travel_deg": 180,
+        "torque_Ncm": 12.8,
+        "first_motion_s": 0.12083333333333333,
+        "travel_including_delay_s": 1.7291666666666667,
+        "public_approx_s": 1.7,
+        "peak_A": 0.8136000000000001,
+        "back_driven": true
+      }
+    ],
+    "overload_pulse_s": 0.2000000000000002,
+    "joystick_cases": 9090
+  },
+  "route_tests": 140,
+  "dozer_heights_mm": {
+    "lower": [
+      6.984316355430039,
+      0.0
+    ],
+    "upper": [
+      53.29456077263477,
+      28.68849354283718
+    ]
+  },
+  "dozer_two_vs_four_bus_V": [
+    7.252490367152375,
+    7.165802075037493
+  ],
+  "dozer_16_deg_5s_low_vs_high_mm": [
+    208.28420329478956,
+    663.9770068735801
+  ],
+  "guard_ms": 200,
+  "link_timeout_ms": 600,
+  "deadzone": 0.1,
+  "pointer_positions_mm": [
+    -64.0,
+    -51.0383,
+    -40.2139,
+    -30.8208,
+    -22.3946,
+    -14.6076,
+    -7.2111,
+    0.0,
+    7.2111,
+    14.6076,
+    22.3946,
+    30.8208,
+    40.2139,
+    51.0383,
+    64.0
+  ],
+  "split_yaw_deg": -10.811254825105284,
+  "post_contact_x_m": 0.6359999997493909,
+  "static_hold_and_combined_grip_7_models": true,
+  "biped_14_deg_12s_dx_m": 0.11130668130457377,
+  "drive_voltage_and_pwm_monotonic": true,
+  "winch_limits_servo_overload_and_xl_stall": true,
+  "deterministic_at_30_fps": true,
+  "bus5V": true
+}

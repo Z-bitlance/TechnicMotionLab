@@ -1,0 +1,10 @@
+{
+  "straight_samples": 2400,
+  "metres_per_crank_turn": 0.22772713632389405,
+  "metres_per_motor_radian": 0.00724877988442193,
+  "seconds_per_pose_and_increment": 0.00025847180583336165,
+  "random_pad_checks": 12000,
+  "max_minimum_contact_gap_m": 4.718447854656915e-14,
+  "least_contacts_at_0_1mm": 3,
+  "reverse_increment_residual": 0.0
+}
